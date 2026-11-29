@@ -4,7 +4,7 @@
   "inicio": "2026-11-23",
   "fim": "2026-11-29",
   "titulo": "23 a 29 nov 2026",
-  "atualizadoEm": "2026-11-27",
+  "atualizadoEm": "2026-11-29",
   "itens": [
    {
     "id": "GA1",
@@ -3118,7 +3118,7 @@
     "textoLegal": null,
     "tendenciaDetalhe": {
      "descricao": "Proposta do PS aprovada na especialidade a 20 nov, com o apoio do Chega, revoga a taxa reduzida de 10% criada pelo Governo para \"rendas moderadas\" até 2.300 euros. O Orçamento foi aprovado em votação final global a 24 nov. A taxa de 10% estava em vigor desde este ano.",
-     "sinal": "Público/Lusa (20 nov), idealista/news (20 e 25 nov: fundos preocupados com a reversão), ECO (24 nov, votação final). TikTok: @europa.a.vista, 59 gostos (há 4 dias). Atualização 27 nov: Governo recusa aplicar a mudança do IRS nas rendas (ECO, 25 nov).",
+     "sinal": "Público/Lusa (20 nov), idealista/news (20 e 25 nov: fundos preocupados com a reversão), ECO (24 nov, votação final). TikTok: @europa.a.vista, 59 gostos (há 4 dias). Atualização 27 nov: Governo recusa aplicar a mudança do IRS nas rendas (ECO, 25 nov). Atualização 29 nov: o Governo não vai recorrer ao Tribunal Constitucional e mantém que não aplica as normas que considera invadirem as suas competências; espera a promulgação do Orçamento (idealista/news, 27 nov).",
      "comoAdaptar": "Uma só ideia para senhorios: com o imposto sobre as rendas a subir, é altura de comparar o que a casa rende arrendada com o que vale à venda. Oferta: avaliação gratuita."
     },
     "videos": [
@@ -3147,6 +3147,10 @@
      {
       "nome": "ECO, 25/11/2026: Montenegro recusa aplicar \"IVA zero\" e alterar IRS das rendas",
       "url": "https://eco.sapo.pt/2026/11/25/montenegro-recusa-aplicar-iva-zero-e-alterar-irs-das-rendas/"
+     },
+     {
+      "nome": "idealista/news, 27/11/2026: OE2027: Montenegro não vai recorrer ao TC e espera promulgação de Seguro",
+      "url": "https://www.idealista.pt/news/financas/fiscalidade/2026/11/27/79233-oe2027-montenegro-nao-vai-recorrer-ao-tc-e-espera-promulgacao-de-seguro"
      }
     ]
    },
@@ -3397,6 +3401,163 @@
      {
       "nome": "ECO, 26/11/2026: Crédito à habitação cresce 11,2% em outubro e supera 121 mil milhões de euros",
       "url": "https://eco.sapo.pt/2026/11/26/credito-a-habitacao-cresce-112-em-outubro-e-supera-121-mil-milhoes-de-euros"
+     }
+    ]
+   },
+   {
+    "id": "GA6",
+    "categoria": "lead",
+    "tipo": "angariacao",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "medio",
+    "nome": "Até 300 mil: a faixa mais procurada",
+    "tendencia": "Manchete de dados: em 27 dos 50 concelhos mais procurados para comprar casa, o preço mediano fica abaixo dos 300 mil euros, o limite da isenção de IMT Jovem mantida em 2027",
+    "porqueFunciona": "Junta um dado fresco do idealista ao tema que os jovens estão a ver no TikTok esta semana. Dá ao proprietário uma razão concreta e positiva para vender agora, com preço no título como pede a metodologia.",
+    "adicionadoEm": "2026-11-29",
+    "copy": {
+     "titulo": "Tem casa em [Concelho] até 300 mil euros? Está na faixa que os compradores mais procuram.",
+     "subtitulo": null,
+     "corpo": [
+      "Em 27 dos 50 concelhos mais procurados do país, as casas estão abaixo dos 300 mil euros, o limite da isenção de IMT para jovens em 2027. Saiba quanto vale a sua. Clique em \"Saber mais\" e peça a sua avaliação gratuita, sem compromisso."
+     ],
+     "textoCompleto": "Tem casa em [Concelho] até 300 mil euros? Está na faixa que os compradores mais procuram.\n\nEm 27 dos 50 concelhos mais procurados do país, as casas estão abaixo dos 300 mil euros, o limite da isenção de IMT para jovens em 2027. Saiba quanto vale a sua. Clique em \"Saber mais\" e peça a sua avaliação gratuita, sem compromisso.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "Vai vender casa em [Concelho]? Abaixo dos 300 mil euros, os jovens compradores estão à procura.",
+     "palavras": 60,
+     "limitePalavras": 65
+    },
+    "gravacao": {
+     "cena": "plano frontal num local reconhecível de [Concelho]. Na edição, \"até 300 mil €\" grande no ecrã no título e \"27 de 50 concelhos\" no corpo.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "O dado é nacional e mede preço pedido nos anúncios (mediana), não preço de venda. Se [Concelho] estiver no top 50 do idealista, pode citar-se a posição (ver a fonte).",
+      "A isenção de IMT Jovem aplica-se até 300 mil euros na totalidade; há isenção parcial acima. Não fazer contas de imposto no vídeo.",
+      "Não gravar na mesma sessão que STR-GA2 (mesma fonte)."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Análise do idealista (3.º trimestre de 2026, publicada a 26 nov): a procura desloca-se para periferias e interior, onde as casas custam menos. Em mais de metade dos 50 concelhos com mais procura por anúncio, o preço mediano pedido está abaixo dos 300 mil euros, patamar do IMT Jovem.",
+     "sinal": "idealista/news, 26 nov. TikTok (29 nov): vídeos recentes sobre a garantia pública e o IMT Jovem em 2027 (@diogopmarques, há 13 h; Filomeno Jeremias, \"Orçamento do Estado 2027: o que muda no mercado imobiliário?\", há 3 dias), sem gostos visíveis na pesquisa.",
+     "comoAdaptar": "Uma só ideia para proprietários: se a casa está abaixo dos 300 mil euros, está na faixa que os compradores jovens mais procuram, com isenção de IMT e garantia pública em 2027. Oferta: avaliação gratuita."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@diogopmarques",
+      "url": "https://www.tiktok.com/@diogopmarques/video/7713493792967380263",
+      "legenda": "O Governo anunciou que a garantia pública para a compra da primeira habitação por jovens vai continuar em 2027.",
+      "metrica": "n/d",
+      "data": "há 13 h (visto a 29 nov)"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "idealista/news, 26/11/2026: Comprar casa: procura volta-se para concelhos abaixo de 300 mil euros",
+      "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/26/79097-comprar-casa-procura-volta-se-para-concelhos-abaixo-de-300-mil-euros"
+     }
+    ]
+   },
+   {
+    "id": "BR11",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "novo",
+    "nome": "7 em cada 10 são proprietários",
+    "tendencia": "Info de mercado: o Eurostat diz que 71,2% dos portugueses vivem em casa própria e que gastam, em média, 16,3% do rendimento em habitação (média da UE: 19%)",
+    "porqueFunciona": "Um número que surpreende e gera debate nos comentários: \"16%? Na minha casa é muito mais.\" Tem cunho e coragem, porque o consultor explica a diferença entre a média e a realidade de quem compra hoje.",
+    "adicionadoEm": "2026-11-29",
+    "copy": {
+     "titulo": "7 em 10 portugueses têm casa própria. E em [Região]?",
+     "subtitulo": "E só 16% do rendimento vai para a casa?",
+     "corpo": [
+      "Olá, o meu nome é [Nome], consultor imobiliário especialista em [Região]. Vamos por partes, com os dados do Eurostat.",
+      "→ Primeiro: 71% dos portugueses vivem em casa própria.",
+      "→ Segundo: em média, gastam 16,3% do rendimento em habitação, abaixo da média europeia de 19%.",
+      "→ Terceiro: esta média junta quem já pagou a casa com quem comprou ou arrendou nos últimos anos. Para quem procura casa hoje, o esforço é bem maior.",
+      "Na minha opinião, em [Região] [leitura do consultor: quem são hoje os compradores e quanto pesa a casa no orçamento].",
+      "O que pesa mais no seu orçamento: a casa ou o resto? Diga-me nos comentários."
+     ],
+     "textoCompleto": "7 em 10 portugueses têm casa própria. E em [Região]?\n\nE só 16% do rendimento vai para a casa?\n\nOlá, o meu nome é [Nome], consultor imobiliário especialista em [Região]. Vamos por partes, com os dados do Eurostat.\n\n→ Primeiro: 71% dos portugueses vivem em casa própria.\n\n→ Segundo: em média, gastam 16,3% do rendimento em habitação, abaixo da média europeia de 19%.\n\n→ Terceiro: esta média junta quem já pagou a casa com quem comprou ou arrendou nos últimos anos. Para quem procura casa hoje, o esforço é bem maior.\n\nNa minha opinião, em [Região] [leitura do consultor: quem são hoje os compradores e quanto pesa a casa no orçamento].\n\nO que pesa mais no seu orçamento: a casa ou o resto? Diga-me nos comentários.",
+     "ctaAlternativo": "Quer saber quanto vale hoje a sua casa em [Região]? Envie-me mensagem.",
+     "titulosAlternativos": "T2: Portugueses gastam menos em casa do que a média europeia? E em [Região]?",
+     "palavras": 123,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": "plano frontal em local reconhecível de [Região]. Na edição, \"7 em 10\" no título e \"16,3% PT / 19% UE\" lado a lado no segundo ponto.",
+     "objetivo": "Posicionar o consultor como quem lê os números oficiais com espírito crítico e os traduz para a realidade local.",
+     "formato": null,
+     "notas": [
+      "16,3% é a média de todos os agregados (com e sem crédito ou renda), segundo o Eurostat, de 2025. Não confundir com a taxa de esforço do idealista usada noutros itens desta semana, que mede outra coisa.",
+      "O terceiro ponto é uma leitura do método (média de todas as famílias), não um dado do Eurostat: não lhe juntar números.",
+      "Mesmo universo de BR7 e BR10: gravar um destes por sessão."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Dados do Eurostat de 2025, divulgados a 26 nov: Portugal é 14.º na UE no peso da habitação no rendimento disponível (16,3%, contra 19% na média europeia). 71,2% das pessoas são proprietárias e 28,8% vivem em casas arrendadas.",
+     "sinal": "idealista/news (Lusa), 26 nov. Sem sinal medido nas redes nesta atualização.",
+     "comoAdaptar": "Info de mercado com coragem: o número do Eurostat parece contrariar o que se sente na rua. O consultor explica porquê (média de todas as famílias, incluindo quem já pagou a casa) e dá a leitura de [Região]."
+    },
+    "videos": [],
+    "fontes": [
+     {
+      "nome": "idealista/news (Lusa), 26/11/2026: Portugueses gastam em média 16,3% do salário em habitação",
+      "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/26/79229-portugueses-gastam-em-media-16-3-do-salario-em-habitacao"
+     }
+    ]
+   },
+   {
+    "id": "STR-GA2",
+    "categoria": "lead",
+    "tipo": "angariacao",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "santarem",
+    "forcaSinal": "novo",
+    "nome": "Santarém: 10 concelhos no top da procura",
+    "tendencia": "Manchete de dados regional: Santarém é o segundo distrito com mais concelhos (10) entre os 50 mais procurados para comprar casa, 8 deles abaixo dos 300 mil euros",
+    "porqueFunciona": "Dado local, específico e positivo para quem quer vender, com o concelho e o preço no título. A metodologia pede especificidade: \"10 concelhos no top 50\" dá credibilidade imediata.",
+    "adicionadoEm": "2026-11-29",
+    "copy": {
+     "titulo": "Vai vender casa em [Concelho]? O distrito de Santarém tem 10 concelhos entre os 50 mais procurados do país.",
+     "subtitulo": null,
+     "corpo": [
+      "Quem procura casa fora de Lisboa está a olhar para cá, e em 8 desses concelhos as casas estão abaixo dos 300 mil euros. Saiba quanto vale a sua. Clique em \"Saber mais\" e peça a avaliação gratuita, sem compromisso."
+     ],
+     "textoCompleto": "Vai vender casa em [Concelho]? O distrito de Santarém tem 10 concelhos entre os 50 mais procurados do país.\n\nQuem procura casa fora de Lisboa está a olhar para cá, e em 8 desses concelhos as casas estão abaixo dos 300 mil euros. Saiba quanto vale a sua. Clique em \"Saber mais\" e peça a avaliação gratuita, sem compromisso.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "Proprietário em [Concelho]? A procura vinda de Lisboa chegou ao Ribatejo.",
+     "palavras": 59,
+     "limitePalavras": 65
+    },
+    "gravacao": {
+     "cena": "plano frontal num local reconhecível de [Concelho] (Cartaxo, Almeirim, Abrantes, Coruche...). Na edição, \"Top 50\" e o nome do concelho no ecrã.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Ranking de pressão da procura por anúncio no idealista (3.º trimestre); preços são medianas pedidas nos anúncios. Se o concelho estiver no ranking, pode trocar-se o título pela posição exata (ex.: \"Almeirim é o 10.º concelho mais procurado do país\").",
+      "Não gravar na mesma sessão que GA6 nem STR-GA1."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Análise do idealista (3.º trimestre de 2026, publicada a 26 nov): o corredor Lisboa-Santarém é alternativa para quem procura casa mais acessível. Cartaxo em 5.º lugar (314.483 €), Almeirim em 10.º (263.912 €), Abrantes em 14.º (180.778 €), Coruche em 21.º (276.464 €). Preços medianos pedidos.",
+     "sinal": "idealista/news, 26 nov. Sem sinal medido nas redes.",
+     "comoAdaptar": "Lead direto para proprietários do Ribatejo e Médio Tejo: a procura vinda de Lisboa está a chegar ao concelho. Oferta: avaliação gratuita."
+    },
+    "videos": [],
+    "fontes": [
+     {
+      "nome": "idealista/news, 26/11/2026: Comprar casa: procura volta-se para concelhos abaixo de 300 mil euros",
+      "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/26/79097-comprar-casa-procura-volta-se-para-concelhos-abaixo-de-300-mil-euros"
      }
     ]
    }
