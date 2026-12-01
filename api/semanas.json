@@ -4,7 +4,7 @@
   "inicio": "2026-11-30",
   "fim": "2026-12-06",
   "titulo": "30 nov a 6 dez 2026",
-  "atualizadoEm": "2026-11-30",
+  "atualizadoEm": "2026-12-01",
   "itens": [
    {
     "id": "GA1",
@@ -1760,6 +1760,113 @@
      {
       "nome": "Metodologia de Scripting NPMedia 5.0",
       "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
+     }
+    ]
+   },
+   {
+    "id": "CRD-GA4",
+    "categoria": "lead",
+    "tipo": "angariacao",
+    "tema": "credito",
+    "subtema": "habitacao",
+    "regiao": "nacional",
+    "forcaSinal": "medio",
+    "nome": "Em dezembro, a prestação pode subir",
+    "tendencia": "Manchete de dados: a prestação sobe na revisão de dezembro para contratos com Euribor a 3, 6 e 12 meses (DECO PROTeste, 30 nov)",
+    "porqueFunciona": "A notícia é de ontem e toca no bolso de quem tem taxa variável. O título fala diretamente com esse público, como pede a metodologia, e a oferta (análise) é de baixo compromisso.",
+    "adicionadoEm": "2026-12-01",
+    "copy": {
+     "titulo": "Tens crédito habitação com taxa variável? Em dezembro, a prestação pode subir.",
+     "subtitulo": null,
+     "corpo": [
+      "Segundo a DECO PROTeste, os contratos com Euribor a 3, 6 e 12 meses revistos em dezembro pagam mais. Antes da revisão, analiso contigo o teu contrato e as opções nas instituições com quem tenho contrato. [Frase de custo aprovada pela empresa.] Clica em \"Saber mais\" e pede a análise, sem compromisso."
+     ],
+     "textoCompleto": "Tens crédito habitação com taxa variável? Em dezembro, a prestação pode subir.\n\nSegundo a DECO PROTeste, os contratos com Euribor a 3, 6 e 12 meses revistos em dezembro pagam mais. Antes da revisão, analiso contigo o teu contrato e as opções nas instituições com quem tenho contrato. [Frase de custo aprovada pela empresa.] Clica em \"Saber mais\" e pede a análise, sem compromisso.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "A tua prestação é revista em dezembro? Lê isto antes.",
+     "palavras": 64,
+     "limitePalavras": 65
+    },
+    "gravacao": {
+     "cena": "plano frontal com o telemóvel na mão, como quem acabou de ler a notícia. Na edição, \"Revisão de dezembro\" no ecrã.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Sem taxas, valores da Euribor nem prestações em euros no guião (passaria a publicidade a produto).",
+      "Não prometer que a prestação baixa nem poupança.",
+      "Gravar antes de 16 dez: depois da reunião do BCE, confirmar se a notícia continua atual.",
+      "**Texto legal obrigatório:** ver o bloco abaixo. Todo o vídeo de crédito leva a identificação do intermediário."
+     ]
+    },
+    "textoLegal": "[Firma], Lda., intermediário de crédito [vinculado / a título acessório / não vinculado], registado no Banco de Portugal sob o n.º [número de registo], que presta o(s) serviço(s) de [serviços autorizados], com vínculo a [denominação social completa dos bancos] [se aplicável: em exclusividade]. Tem de estar no ecrã durante todo o vídeo, em texto legível.",
+    "tendenciaDetalhe": {
+     "descricao": "Simulações da DECO PROTeste para a Lusa (30 nov): os contratos com Euribor a 3, 6 e 12 meses revistos em dezembro pagam mais. As médias de novembro subiram nos três prazos e o BCE reúne a 16 e 17 dez.",
+     "sinal": "Notícia de 30 nov (Jornal Económico/Lusa). No TikTok, a 1 dez, criadores espanhóis falam da subida da prestação na revisão de dezembro (há 1 e há 5 dias); gostos n/d. Pouco conteúdo português da semana.",
+     "comoAdaptar": "Lead para quem tem crédito com taxa variável: análise do contrato antes da próxima revisão, sem números de taxas ou prestações no guião."
+    },
+    "videos": [],
+    "fontes": [
+     {
+      "nome": "Jornal Económico (Lusa), 30/11/2026: prestação da casa sobe em dezembro, diz DECO PROTeste",
+      "url": "https://jornaleconomico.sapo.pt/noticias/prestacao-da-casa-sobe-em-dezembro-nos-contratos-com-euribor-a-3-6-e-12-meses-diz-deco-proteste/"
+     },
+     {
+      "nome": "Pesquisa TikTok \"euribor dezembro prestação\" (1/12/2026)",
+      "url": "https://www.tiktok.com/search/video?q=euribor%20dezembro%20presta%C3%A7%C3%A3o"
+     }
+    ]
+   },
+   {
+    "id": "BR8",
+    "categoria": "branding",
+    "tipo": "dinamica",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "medio",
+    "nome": "O calendário do advento de [Região]",
+    "tendencia": "Outros nichos: \"dia 1 do calendário do advento\" (marcas de beleza, moda e nutrição abrem uma janela por vídeo)",
+    "porqueFunciona": "Formato que o público já reconhece em dezembro, vindo de fora do imobiliário e ainda por usar no Radar. Cada janela deixa uma opinião local do consultor, por isso entrega valor sem perder o tom da época.",
+    "adicionadoEm": "2026-12-01",
+    "copy": {
+     "titulo": "[Nome], vamos abrir o calendário do advento de [Região]?",
+     "subtitulo": null,
+     "corpo": [
+      "→ Janela 1: a rua mais bonita de [Região] no Natal.",
+      "→ Janela 2: o tipo de casa mais procurado este ano.",
+      "→ Janela 3: a melhor prenda para quem acabou de comprar casa.",
+      "→ Janela 4: a pergunta que mais ouviste a proprietários em 2026.",
+      "→ Janela 5: uma dica para quem quer vender em 2027.",
+      "→ Janela 6: um desejo para o mercado de [Região] no próximo ano.",
+      "Qual destas respostas o surpreendeu? Diga-me nos comentários."
+     ],
+     "textoCompleto": "[Nome], vamos abrir o calendário do advento de [Região]?\n\n→ Janela 1: a rua mais bonita de [Região] no Natal.\n\n→ Janela 2: o tipo de casa mais procurado este ano.\n\n→ Janela 3: a melhor prenda para quem acabou de comprar casa.\n\n→ Janela 4: a pergunta que mais ouviste a proprietários em 2026.\n\n→ Janela 5: uma dica para quem quer vender em 2027.\n\n→ Janela 6: um desejo para o mercado de [Região] no próximo ano.\n\nQual destas respostas o surpreendeu? Diga-me nos comentários.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "[Nome], 6 janelas, 6 respostas rápidas sobre [Região]. Pronto?",
+     "palavras": 81,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": "Nota de gravação: o videógrafo diz o número da janela e a pergunta, o consultor responde rápido, 5 a 10 segundos. Justificação curta em 2 ou 3 (janelas 2, 4 e 5). Sem adereços: na edição, um calendário com as janelas 1 a 6 a abrir antes de cada pergunta.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Um só vídeo, não uma série: não propor uma janela por dia.",
+      "Respostas como opinião do consultor, sem números que não tenha.",
+      "Não gravar na mesma sessão que BR7 (isto ou aquilo de Natal) nem BR5 (prenda ou carvão): demasiado Natal numa só sessão."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Em dezembro, marcas e criadores portugueses mostram o que está atrás de cada janela do calendário do advento. Aqui vira uma dinâmica de um só vídeo: seis janelas, seis perguntas rápidas sobre [Região].",
+     "sinal": "Pesquisa no TikTok a 1 dez: vídeos \"dia 1\" do calendário do advento de Primor, H&M, The Body Shop PT e Prozis, de criadoras portuguesas (dezembro de 2025) e já desta época (22 nov e 24 out); gostos n/d.",
+     "comoAdaptar": "Uma dinâmica num só vídeo (nada de série diária): o calendário é grafismo de edição e cada janela é uma pergunta sobre [Região] e o mercado."
+    },
+    "videos": [],
+    "fontes": [
+     {
+      "nome": "Pesquisa TikTok \"calendário do advento dica dia 1\" (1/12/2026)",
+      "url": "https://www.tiktok.com/search/video?q=calend%C3%A1rio%20do%20advento%20dica%20dia%201"
      }
     ]
    }
