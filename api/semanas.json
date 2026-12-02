@@ -4,7 +4,7 @@
   "inicio": "2026-11-30",
   "fim": "2026-12-06",
   "titulo": "30 nov a 6 dez 2026",
-  "atualizadoEm": "2026-12-01",
+  "atualizadoEm": "2026-12-02",
   "itens": [
    {
     "id": "GA1",
@@ -1867,6 +1867,148 @@
      {
       "nome": "Pesquisa TikTok \"calendário do advento dica dia 1\" (1/12/2026)",
       "url": "https://www.tiktok.com/search/video?q=calend%C3%A1rio%20do%20advento%20dica%20dia%201"
+     }
+    ]
+   },
+   {
+    "id": "GA5",
+    "categoria": "lead",
+    "tipo": "angariacao",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "medio",
+    "nome": "O resumo de 2026 da sua casa",
+    "tendencia": "Resumo do ano ao estilo \"Wrapped\": no início de dezembro, apps e criadores mostram o ano em números; consultores fazem o seu",
+    "porqueFunciona": "Aproveita um formato que toda a gente reconhece nesta altura e transforma-o numa oferta clara: a avaliação. Título dirigido ao proprietário e urgência natural do fim do ano, como pede a metodologia.",
+    "adicionadoEm": "2026-12-02",
+    "copy": {
+     "titulo": "Proprietário em [Concelho]: já viu o resumo de 2026 da sua casa?",
+     "subtitulo": null,
+     "corpo": [
+      "Em dezembro, as aplicações mostram-lhe o seu ano em números. A sua casa também tem o dela: quanto vale hoje e quanto valorizou desde janeiro. Eu preparo-lhe esse resumo, com os números reais de [Concelho]. Clique em \"Saber mais\" e peça o seu, gratuito e sem compromisso, antes do fim do ano."
+     ],
+     "textoCompleto": "Proprietário em [Concelho]: já viu o resumo de 2026 da sua casa?\n\nEm dezembro, as aplicações mostram-lhe o seu ano em números. A sua casa também tem o dela: quanto vale hoje e quanto valorizou desde janeiro. Eu preparo-lhe esse resumo, com os números reais de [Concelho]. Clique em \"Saber mais\" e peça o seu, gratuito e sem compromisso, antes do fim do ano.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "Vai vender casa em [Concelho] em 2027? Comece pelo resumo de 2026.",
+     "palavras": 64,
+     "limitePalavras": 65
+    },
+    "gravacao": {
+     "cena": "plano frontal com o telemóvel na mão, como quem acabou de ver o resumo do ano. Na edição, um cartão \"A sua casa em 2026\" com fundo de cor forte, sem logótipos de aplicações.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Não usar o nome, o logótipo nem o visual do Spotify: só a ideia do resumo do ano.",
+      "A valorização é uma estimativa da avaliação: não prometer valores.",
+      "Gravar até meados de dezembro, enquanto o formato está no ar."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Em dezembro, as aplicações mostram a cada pessoa o seu ano em números e muitos criadores copiam o formato. Aqui, o resumo do ano é o da casa: quanto vale hoje e quanto valorizou em 2026.",
+     "sinal": "TikTok a 2 dez: um consultor português publicou o seu \"wrapped\" do ano a 16 e 21 dez 2025 (gostos n/d). O Spotify Wrapped sai no início de dezembro (2026: data ainda não confirmada).",
+     "comoAdaptar": "Lead de avaliação com o gancho do resumo do ano: uma só ideia, quanto valorizou a casa em 2026, com prazo natural (fim do ano)."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@lucasvsconsultor",
+      "url": "https://www.tiktok.com/@lucasvsconsultor/video/7586401437572189473",
+      "legenda": "Já vos mostrei o wrapped de um dos anos mais transformadores como consultor imobiliário.",
+      "metrica": "n/d",
+      "data": "21 dez 2025"
+     },
+     {
+      "plataforma": "TikTok",
+      "autor": "@lucasvsconsultor",
+      "url": "https://www.tiktok.com/@lucasvsconsultor/video/7584531880242924833",
+      "legenda": "2025 foi um ano marcado por números que representam muito mais do que resultados: representam pessoas",
+      "metrica": "n/d",
+      "data": "16 dez 2025"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "Pesquisa TikTok \"balanço do ano consultor imobiliário\" (2/12/2026)",
+      "url": "https://www.tiktok.com/search/video?q=balan%C3%A7o%20do%20ano%20consultor%20imobili%C3%A1rio"
+     },
+     {
+      "nome": "Official Charts: data prevista (não confirmada) do Spotify Wrapped 2026",
+      "url": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
+     }
+    ]
+   },
+   {
+    "id": "BR9",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "medio",
+    "nome": "O meu 2026 em [Região], em números",
+    "tendencia": "Resumo do ano ao estilo \"Wrapped\": no início de dezembro, apps e criadores mostram o ano em números; consultores fazem o seu",
+    "porqueFunciona": "É o Vendido com o embrulho do mês: o público já espera resumos do ano. Dá prova de resultados com números reais e fecha com as pessoas, o pilar \"Cunho\" da metodologia.",
+    "adicionadoEm": "2026-12-02",
+    "copy": {
+     "titulo": "O meu 2026 em [Região], em números",
+     "subtitulo": "E o número de que mais me orgulho não é o das vendas.",
+     "corpo": [
+      "Olá, o meu nome é [Nome], consultor imobiliário especialista em [Região]. Em dezembro, toda a gente faz o resumo do ano. Este é o meu. Vamos por partes:",
+      "→ [X] casas vendidas em [Região], em média em [X] dias.",
+      "→ [X] famílias que mudaram de casa comigo, de [exemplo real, ex.: um T2 no centro] para [exemplo real, ex.: uma moradia com quintal].",
+      "→ E o número de que mais me orgulho: [X] [o que significa, ex.: clientes que me recomendaram a um amigo].",
+      "Por trás de cada número está uma família com a chave na mão. Qual destes números o surpreendeu mais? Diga-me nos comentários."
+     ],
+     "textoCompleto": "O meu 2026 em [Região], em números\n\nE o número de que mais me orgulho não é o das vendas.\n\nOlá, o meu nome é [Nome], consultor imobiliário especialista em [Região]. Em dezembro, toda a gente faz o resumo do ano. Este é o meu. Vamos por partes:\n\n→ [X] casas vendidas em [Região], em média em [X] dias.\n\n→ [X] famílias que mudaram de casa comigo, de [exemplo real, ex.: um T2 no centro] para [exemplo real, ex.: uma moradia com quintal].\n\n→ E o número de que mais me orgulho: [X] [o que significa, ex.: clientes que me recomendaram a um amigo].\n\nPor trás de cada número está uma família com a chave na mão. Qual destes números o surpreendeu mais? Diga-me nos comentários.",
+     "ctaAlternativo": "Se 2027 for o ano de vender a sua casa em [Região], fale comigo: o meu contacto está na descrição.",
+     "titulosAlternativos": "T2: 2026 em [Região]: o meu ano em três números",
+     "palavras": 123,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": "plano frontal num local reconhecível de [Região]. Na edição, cada número entra como um cartão de cor forte, ao estilo de resumo do ano, sem logótipos de aplicações.",
+     "objetivo": "Mostrar resultados reais do ano de forma leve e próxima.",
+     "formato": null,
+     "notas": [
+      "Atenção: é um Vendido com formato novo (resumo do ano). Usar só números reais do consultor; se não os tiver, não gravar.",
+      "Não usar o nome, o logótipo nem o visual do Spotify.",
+      "Não gravar na mesma sessão que BR4 (De 0 a 10: o ano de 2026): dois balanços do ano seguidos."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "O consultor faz o seu resumo do ano como as aplicações fazem: três números reais de 2026 e o que significam para as famílias que ajudou.",
+     "sinal": "TikTok a 2 dez: \"wrapped\" do ano de um consultor português (16 e 21 dez 2025, gostos n/d). Formato que regressa todos os anos no início de dezembro.",
+     "comoAdaptar": "Branding de resultados num só vídeo: 3 números reais do consultor em [Região], cada um com uma frase de contexto. Prova de resultado sem parecer gabarolice."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@lucasvsconsultor",
+      "url": "https://www.tiktok.com/@lucasvsconsultor/video/7586401437572189473",
+      "legenda": "Já vos mostrei o wrapped de um dos anos mais transformadores como consultor imobiliário.",
+      "metrica": "n/d",
+      "data": "21 dez 2025"
+     },
+     {
+      "plataforma": "TikTok",
+      "autor": "@lucasvsconsultor",
+      "url": "https://www.tiktok.com/@lucasvsconsultor/video/7584531880242924833",
+      "legenda": "2025 foi um ano marcado por números que representam muito mais do que resultados: representam pessoas",
+      "metrica": "n/d",
+      "data": "16 dez 2025"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "Pesquisa TikTok \"balanço do ano consultor imobiliário\" (2/12/2026)",
+      "url": "https://www.tiktok.com/search/video?q=balan%C3%A7o%20do%20ano%20consultor%20imobili%C3%A1rio"
+     },
+     {
+      "nome": "Official Charts: data prevista (não confirmada) do Spotify Wrapped 2026",
+      "url": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
      }
     ]
    }
