@@ -4,7 +4,7 @@
   "inicio": "2026-11-30",
   "fim": "2026-12-06",
   "titulo": "30 nov a 6 dez 2026",
-  "atualizadoEm": "2026-12-02",
+  "atualizadoEm": "2026-12-03",
   "itens": [
    {
     "id": "GA1",
@@ -2009,6 +2009,162 @@
      {
       "nome": "Official Charts: data prevista (não confirmada) do Spotify Wrapped 2026",
       "url": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
+     }
+    ]
+   },
+   {
+    "id": "BR10",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "novo",
+    "nome": "As rendas desceram 3%. E em [Região]?",
+    "tendencia": "Info de mercado: as rendas em Portugal caem 3% num ano em novembro, depois de quatro meses a subir (idealista, 3 dez)",
+    "porqueFunciona": "Dado publicado hoje e com uma viragem fácil de contar: a média nacional desce, mas a maioria dos distritos sobe. É o esquema da casa para info de mercado (facto nacional, realidade local, conclusão) e cada consultor tem o seu número.",
+    "adicionadoEm": "2026-12-03",
+    "copy": {
+     "titulo": "As rendas desceram 3% em Portugal. E em [Região]?",
+     "subtitulo": null,
+     "corpo": [
+      "Olá, o meu nome é [Nome], consultor imobiliário especialista em [Região]. Sabia que arrendar casa em Portugal ficou 3% mais barato num ano? É a primeira descida depois de quatro meses a subir. Vamos por partes:",
+      "→ No país, a renda mediana está nos 16,3 euros por metro quadrado, segundo o idealista.",
+      "→ Mas as rendas subiram em 13 dos 19 distritos e ilhas. Em [Região], [subiram/desceram] [X]% num ano.",
+      "→ Na minha opinião, [leitura do consultor sobre a procura em [Região]].",
+      "E a sua renda, está a subir ou a descer? Diga-me nos comentários."
+     ],
+     "textoCompleto": "As rendas desceram 3% em Portugal. E em [Região]?\n\nOlá, o meu nome é [Nome], consultor imobiliário especialista em [Região]. Sabia que arrendar casa em Portugal ficou 3% mais barato num ano? É a primeira descida depois de quatro meses a subir. Vamos por partes:\n\n→ No país, a renda mediana está nos 16,3 euros por metro quadrado, segundo o idealista.\n\n→ Mas as rendas subiram em 13 dos 19 distritos e ilhas. Em [Região], [subiram/desceram] [X]% num ano.\n\n→ Na minha opinião, [leitura do consultor sobre a procura em [Região]].\n\nE a sua renda, está a subir ou a descer? Diga-me nos comentários.",
+     "ctaAlternativo": "Tem casa arrendada em [Região] e quer saber quanto vale hoje à venda? Fale comigo.",
+     "titulosAlternativos": "T2: Rendas a descer no país, mas e em [Região]?",
+     "palavras": 101,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": "plano frontal num local reconhecível de [Região]. Na edição, \"-3%\" no ecrã ao falar do país e o número do distrito no ponto 2.",
+     "objetivo": "Mostrar que o consultor acompanha os dados e sabe ler a realidade local.",
+     "formato": null,
+     "notas": [
+      "Valores por distrito (variação anual, novembro): Beja +17,8%, Bragança +16,6%, Guarda +13,2%, Portalegre +10,1%, Évora +8,8%, Leiria +5,7%, Setúbal +5,4%, Santarém +4,7%, Aveiro +3,4%, Viseu +3%, Madeira +3%, Vila Real +2,2%, Braga +0,8%, Castelo Branco -0,2%, Lisboa -1%, Faro -2,6%, Viana do Castelo -5,7%, Porto -6,3%, Coimbra -11%. Açores: só o valor da região (+3,8%).",
+      "Atenção: ângulo parecido com o W41 (\"As rendas estão a descer no Porto\"). Traz o dado nacional de novembro e a viragem depois de quatro meses de subidas.",
+      "Não gravar na mesma sessão que BR2 (outra info de mercado)."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "O índice do idealista de novembro mostra rendas a 16,3 €/m², menos 3% num ano e menos 5% face a outubro. Mas sobem em 13 dos 19 distritos e ilhas: a média nacional esconde realidades muito diferentes.",
+     "sinal": "Notícia de hoje (idealista/news, 3/12/2026, 8:04). Sem sinal medido nas redes sobre este dado; no TikTok, o tema do IRS dos senhorios circula desde 20 nov.",
+     "comoAdaptar": "Info de mercado com o gancho nacional e \"E em [Região]?\": o consultor lê o dado do seu distrito na tabela do idealista e dá a sua opinião."
+    },
+    "videos": [],
+    "fontes": [
+     {
+      "nome": "idealista/news, 3/12/2026: Rendas das casas travam meses de subidas e caem 3% num ano",
+      "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/03/79289-renda-das-casas-em-portugal-trava-ciclo-de-subidas-cai-3-em-novembro"
+     }
+    ]
+   },
+   {
+    "id": "CBR-GA2",
+    "categoria": "lead",
+    "tipo": "angariacao",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "coimbra",
+    "forcaSinal": "novo",
+    "nome": "Coimbra: rendas desceram 15,3%",
+    "tendencia": "Manchete local: Coimbra tem a maior descida das rendas entre as capitais de distrito (-15,3% num ano, idealista, novembro)",
+    "porqueFunciona": "Número local forte e de hoje, que fala com um público concreto: quem tem casa arrendada em Coimbra. A oferta é comparar, sem dizer que vender é melhor, e o título dirige-se diretamente ao senhorio.",
+    "adicionadoEm": "2026-12-03",
+    "copy": {
+     "titulo": "Tem casa arrendada em Coimbra? As rendas desceram 15,3% num ano.",
+     "subtitulo": null,
+     "corpo": [
+      "É a maior descida entre as capitais de distrito, segundo o idealista. Antes de renovar o contrato, compare: quanto rende hoje e quanto vale à venda. Clique em \"Saber mais\" e peça a sua avaliação gratuita, sem compromisso."
+     ],
+     "textoCompleto": "Tem casa arrendada em Coimbra? As rendas desceram 15,3% num ano.\n\nÉ a maior descida entre as capitais de distrito, segundo o idealista. Antes de renovar o contrato, compare: quanto rende hoje e quanto vale à venda. Clique em \"Saber mais\" e peça a sua avaliação gratuita, sem compromisso.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "Senhorio em Coimbra: veja quanto vale hoje a sua casa à venda.",
+     "palavras": 49,
+     "limitePalavras": 65
+    },
+    "gravacao": {
+     "cena": "plano frontal com a Universidade ou o rio ao fundo. \"-15,3%\" no ecrã.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Dado da cidade de Coimbra (capital de distrito). No distrito, a descida foi de 11%.",
+      "Não dizer que vender compensa: a avaliação serve para comparar.",
+      "Complementa o CBR-BR1 desta semana (mil casas acessíveis até 2029)."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Na cidade de Coimbra, a renda mediana desceu 15,3% num ano, para 11,7 €/m², a maior descida entre as 16 grandes cidades analisadas pelo idealista. No distrito, a descida foi de 11%.",
+     "sinal": "Notícia de hoje (idealista/news, 3/12/2026). Sem sinal medido nas redes.",
+     "comoAdaptar": "Para senhorios de Coimbra: com a renda a descer, faz sentido comparar com o valor da casa à venda. Oferta de avaliação gratuita."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@mafaldasimsimimobiliario",
+      "url": "https://www.tiktok.com/@mafaldasimsimimobiliario/video/7571934361931484438",
+      "legenda": "Comprar ou arrendar casa?",
+      "metrica": "11.6K gostos",
+      "data": "12 nov 2025"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "idealista/news, 3/12/2026: Rendas das casas travam meses de subidas e caem 3% num ano",
+      "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/03/79289-renda-das-casas-em-portugal-trava-ciclo-de-subidas-cai-3-em-novembro"
+     }
+    ]
+   },
+   {
+    "id": "BGC-GA1",
+    "categoria": "lead",
+    "tipo": "angariacao",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "braganca",
+    "forcaSinal": "novo",
+    "nome": "Bragança: rendas subiram 19,2%",
+    "tendencia": "Manchete local: Bragança tem a maior subida das rendas entre as capitais de distrito (+19,2% num ano, idealista, novembro)",
+    "porqueFunciona": "Número local de hoje, o maior do país, e fácil de dizer. Fala com quem tem uma casa parada e dá-lhe uma razão atual para saber quanto vale, comunicado pela positiva.",
+    "adicionadoEm": "2026-12-03",
+    "copy": {
+     "titulo": "Tem uma casa vazia em Bragança? As rendas subiram 19,2% num ano.",
+     "subtitulo": null,
+     "corpo": [
+      "É a maior subida entre as capitais de distrito, segundo o idealista. Há procura na cidade. Saiba quanto vale hoje a sua casa e o que pode fazer com ela. Clique em \"Saber mais\" e peça a sua avaliação gratuita, sem compromisso."
+     ],
+     "textoCompleto": "Tem uma casa vazia em Bragança? As rendas subiram 19,2% num ano.\n\nÉ a maior subida entre as capitais de distrito, segundo o idealista. Há procura na cidade. Saiba quanto vale hoje a sua casa e o que pode fazer com ela. Clique em \"Saber mais\" e peça a sua avaliação gratuita, sem compromisso.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "Proprietário em Bragança: a maior subida das rendas do país é aqui.",
+     "palavras": 54,
+     "limitePalavras": 65
+    },
+    "gravacao": {
+     "cena": "plano frontal com o castelo ou o centro de Bragança ao fundo. \"+19,2%\" no ecrã.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Dado da cidade de Bragança (capital de distrito). No distrito, a subida foi de 16,6%.",
+      "Diferente do item do W47 (preço dos quartos em Bragança, +9%)."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Na cidade de Bragança, a renda mediana subiu 19,2% num ano, para 7,4 €/m², a maior subida entre as 16 grandes cidades analisadas pelo idealista. No distrito, a subida foi de 16,6%.",
+     "sinal": "Notícia de hoje (idealista/news, 3/12/2026). Sem sinal medido nas redes.",
+     "comoAdaptar": "Para quem tem uma casa vazia ou herdada em Bragança: a procura está a puxar os preços. Oferta de avaliação gratuita."
+    },
+    "videos": [],
+    "fontes": [
+     {
+      "nome": "idealista/news, 3/12/2026: Rendas das casas travam meses de subidas e caem 3% num ano",
+      "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/03/79289-renda-das-casas-em-portugal-trava-ciclo-de-subidas-cai-3-em-novembro"
      }
     ]
    }
