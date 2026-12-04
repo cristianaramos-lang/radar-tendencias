@@ -4,7 +4,7 @@
   "inicio": "2026-11-30",
   "fim": "2026-12-06",
   "titulo": "30 nov a 6 dez 2026",
-  "atualizadoEm": "2026-12-03",
+  "atualizadoEm": "2026-12-04",
   "itens": [
    {
     "id": "GA1",
@@ -2165,6 +2165,157 @@
      {
       "nome": "idealista/news, 3/12/2026: Rendas das casas travam meses de subidas e caem 3% num ano",
       "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/03/79289-renda-das-casas-em-portugal-trava-ciclo-de-subidas-cai-3-em-novembro"
+     }
+    ]
+   },
+   {
+    "id": "BR11",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "forte",
+    "nome": "Comprar casa sozinho em [Região]",
+    "tendencia": "\"Comprei casa sozinha\": criadoras portuguesas contam como compraram casa só com um salário",
+    "porqueFunciona": "O tema tem sinal forte nas redes e quase nenhum consultor o trata. Fala com um público novo (quem compra com um só salário) e entrega valor em três pontos, como pede o branding.",
+    "adicionadoEm": "2026-12-04",
+    "copy": {
+     "titulo": "Comprar casa sozinho em [Região]? Comece por aqui.",
+     "subtitulo": null,
+     "corpo": [
+      "Olá, o meu nome é [Nome], consultor imobiliário especialista em [Região]. Cada vez mais pessoas compram casa sozinhas, só com um salário. É possível, com preparação. Vamos por partes:",
+      "→ Primeiro, saiba quanto o banco lhe empresta antes de ver casas. Assim, só visita o que pode mesmo comprar.",
+      "→ Segundo, olhe para lá do centro. Em [Região], [zonas onde o orçamento rende mais, na opinião do consultor].",
+      "→ Terceiro, pense na casa de que precisa hoje e daqui a cinco anos: [tipologia que o consultor recomenda e porquê].",
+      "Já pensou em comprar casa sozinho? Diga-me nos comentários o que o trava."
+     ],
+     "textoCompleto": "Comprar casa sozinho em [Região]? Comece por aqui.\n\nOlá, o meu nome é [Nome], consultor imobiliário especialista em [Região]. Cada vez mais pessoas compram casa sozinhas, só com um salário. É possível, com preparação. Vamos por partes:\n\n→ Primeiro, saiba quanto o banco lhe empresta antes de ver casas. Assim, só visita o que pode mesmo comprar.\n\n→ Segundo, olhe para lá do centro. Em [Região], [zonas onde o orçamento rende mais, na opinião do consultor].\n\n→ Terceiro, pense na casa de que precisa hoje e daqui a cinco anos: [tipologia que o consultor recomenda e porquê].\n\nJá pensou em comprar casa sozinho? Diga-me nos comentários o que o trava.",
+     "ctaAlternativo": "Está a pensar comprar sozinho em [Região]? Envie-me mensagem e vemos juntos por onde começar.",
+     "titulosAlternativos": "T2: Um só salário, uma casa em [Região]: 3 passos",
+     "palavras": 107,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": "plano frontal num local reconhecível de [Região]. Na edição, \"1\", \"2\" e \"3\" no ecrã a cada ponto.",
+     "objetivo": "Mostrar que o consultor também ajuda quem compra com um só rendimento e entregar um plano simples.",
+     "formato": null,
+     "notas": [
+      "Sem números de taxas, prestações ou valores de crédito.",
+      "No ponto 1, dizer \"saiba quanto lhe empresta\", nunca prometer que o banco aprova.",
+      "Complementa o CRD-GA5 (crédito) desta semana, para clientes que também são intermediários de crédito."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Vídeos de pessoas que compraram casa sozinhas, com um só rendimento, a explicar o processo. A pergunta \"como é que conseguiste?\" aparece muito nos comentários.",
+     "sinal": "Pesquisa no TikTok a 4 dez: \"como comprei casa sozinha em Portugal\" é um tema recorrente de criadoras portuguesas, com 50K gostos (Cátia Firmino, 29 jun), 7999 (Mafalda Santos, 15 abr) e 663 (2 nov). Pouco feito por consultores.",
+     "comoAdaptar": "Branding de valor para compradores: o consultor responde à pergunta destes vídeos com três passos de preparação, adaptados a [Região]."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@catiafirmino_",
+      "url": "https://www.tiktok.com/@catiafirmino_/video/7656893111603334422",
+      "legenda": "Uma das perguntas que mais me fazem com a questão da casa nova é “como é que compraste casa sozinha em Portugal?”",
+      "metrica": "50K gostos",
+      "data": "29 jun 2026"
+     },
+     {
+      "plataforma": "TikTok",
+      "autor": "@maffysantos1",
+      "url": "https://www.tiktok.com/@maffysantos1/video/7628981107555372321",
+      "legenda": "O vídeo tão pedido, para ti que estás na luta para comprar sozinha",
+      "metrica": "7999 gostos",
+      "data": "15 abr 2026"
+     },
+     {
+      "plataforma": "TikTok",
+      "autor": "@beatrizcftavaress",
+      "url": "https://www.tiktok.com/@beatrizcftavaress/video/7703509840689138976",
+      "legenda": "Comprei a minha primeira casa aos 23 anos.",
+      "metrica": "663 gostos",
+      "data": "2 nov 2026"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "Pesquisa TikTok \"comprar casa sozinha portugal\" (4/12/2026)",
+      "url": "https://www.tiktok.com/search/video?q=comprar%20casa%20sozinha%20portugal"
+     }
+    ]
+   },
+   {
+    "id": "CRD-GA5",
+    "categoria": "lead",
+    "tipo": "angariacao",
+    "tema": "credito",
+    "subtema": "habitacao",
+    "regiao": "nacional",
+    "forcaSinal": "forte",
+    "nome": "Vais comprar casa sozinho?",
+    "tendencia": "\"Comprei casa sozinha\": criadoras portuguesas contam como compraram casa só com um salário",
+    "porqueFunciona": "Público com sinal forte nas redes e uma dúvida clara: quanto me emprestam só com o meu salário? A oferta (análise) responde a essa dúvida e é de baixo compromisso.",
+    "adicionadoEm": "2026-12-04",
+    "copy": {
+     "titulo": "Vais comprar casa sozinho? Sabe primeiro quanto o banco te pode emprestar.",
+     "subtitulo": null,
+     "corpo": [
+      "Com um só rendimento, cada detalhe conta. Analiso contigo o teu caso e as opções nas instituições com quem tenho contrato, antes de procurares casa. [Frase de custo aprovada pela empresa.] Clica em \"Saber mais\" e pede a tua análise, sem compromisso."
+     ],
+     "textoCompleto": "Vais comprar casa sozinho? Sabe primeiro quanto o banco te pode emprestar.\n\nCom um só rendimento, cada detalhe conta. Analiso contigo o teu caso e as opções nas instituições com quem tenho contrato, antes de procurares casa. [Frase de custo aprovada pela empresa.] Clica em \"Saber mais\" e pede a tua análise, sem compromisso.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "Um só salário chega para comprar casa? Vê o teu caso antes de procurar.",
+     "palavras": 54,
+     "limitePalavras": 65
+    },
+    "gravacao": {
+     "cena": "plano frontal, tom de conversa. Na edição, \"1 salário\" no ecrã ao dizer o título.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Sem taxas, taxa de esforço em números, prestações ou valores de crédito no guião.",
+      "Não prometer aprovação: \"quanto te pode emprestar\", nunca \"consegues\".",
+      "Atenção: tema próximo do CRD-GA2 (limite de 45%). Aqui o público é quem compra sozinho; não gravar os dois na mesma sessão.",
+      "**Texto legal obrigatório:** ver o bloco abaixo. Todo o vídeo de crédito leva a identificação do intermediário."
+     ]
+    },
+    "textoLegal": "[Firma], Lda., intermediário de crédito [vinculado / a título acessório / não vinculado], registado no Banco de Portugal sob o n.º [número de registo], que presta o(s) serviço(s) de [serviços autorizados], com vínculo a [denominação social completa dos bancos] [se aplicável: em exclusividade]. Tem de estar no ecrã durante todo o vídeo, em texto legível.",
+    "tendenciaDetalhe": {
+     "descricao": "Comprar casa com um só rendimento é um tema recorrente nas redes em Portugal. A dúvida que se repete é quanto o banco empresta a uma pessoa sozinha.",
+     "sinal": "Pesquisa no TikTok a 4 dez: \"como comprei casa sozinha em Portugal\" é um tema recorrente de criadoras portuguesas, com 50K gostos (Cátia Firmino, 29 jun), 7999 (Mafalda Santos, 15 abr) e 663 (2 nov). Pouco feito por consultores. Uma intermediária de crédito pegou no tema (489 gostos, 24 fev).",
+     "comoAdaptar": "Lead para quem quer comprar sozinho: análise do caso antes de procurar casa, sem números no guião."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@catiafirmino_",
+      "url": "https://www.tiktok.com/@catiafirmino_/video/7656893111603334422",
+      "legenda": "Uma das perguntas que mais me fazem com a questão da casa nova é “como é que compraste casa sozinha em Portugal?”",
+      "metrica": "50K gostos",
+      "data": "29 jun 2026"
+     },
+     {
+      "plataforma": "TikTok",
+      "autor": "@maffysantos1",
+      "url": "https://www.tiktok.com/@maffysantos1/video/7628981107555372321",
+      "legenda": "O vídeo tão pedido, para ti que estás na luta para comprar sozinha",
+      "metrica": "7999 gostos",
+      "data": "15 abr 2026"
+     },
+     {
+      "plataforma": "TikTok",
+      "autor": "@saralimadsicredito",
+      "url": "https://www.tiktok.com/@saralimadsicredito/video/7610531804369472801",
+      "legenda": "O maior bloqueio não é o banco.",
+      "metrica": "489 gostos",
+      "data": "24 fev 2026"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "Pesquisa TikTok \"comprar casa sozinha portugal\" (4/12/2026)",
+      "url": "https://www.tiktok.com/search/video?q=comprar%20casa%20sozinha%20portugal"
      }
     ]
    }
