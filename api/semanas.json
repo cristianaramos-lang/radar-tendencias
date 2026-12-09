@@ -4,7 +4,7 @@
   "inicio": "2026-12-07",
   "fim": "2026-12-13",
   "titulo": "7 a 13 dez 2026",
-  "atualizadoEm": "2026-12-07",
+  "atualizadoEm": "2026-12-09",
   "itens": [
    {
     "id": "GA1",
@@ -221,6 +221,75 @@
      {
       "nome": "idealista (comunicado na Cision), 2/12/2026: Comprar casa: preço cresce 6,8% em novembro e atinge novo máximo",
       "url": "https://news.cision.com/pt/idealista/r/comprar-casa--preco-cresce-6-8--em-novembro-e-atinge-novo-maximo,c639318020450000000"
+     }
+    ]
+   },
+   {
+    "id": "GA5",
+    "categoria": "lead",
+    "tipo": "angariacao",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "medio",
+    "nome": "Doar a casa aos filhos sem imposto",
+    "tendencia": "Doar a casa aos filhos em vida sem imposto do selo: a isenção para quem tem 60 anos ou mais, aprovada no OE2027, espalha-se nas redes",
+    "porqueFunciona": "Notícia fresca que já circula nas redes e fala com um público que raramente é trabalhado: proprietários mais velhos. Título dirigido ao público, uma só ideia e uma oferta de baixo compromisso.",
+    "adicionadoEm": "2026-12-09",
+    "copy": {
+     "titulo": "Tem 60 anos ou mais e uma casa em [Concelho]?",
+     "subtitulo": null,
+     "corpo": [
+      "A partir de 2027, doar a casa aos filhos deixa de pagar imposto do selo. Antes de decidir entre doar, vender ou manter, saiba quanto vale hoje a sua casa. Clique em \"Saber mais\" e peça a sua avaliação gratuita, sem compromisso."
+     ],
+     "textoCompleto": "Tem 60 anos ou mais e uma casa em [Concelho]?\n\nA partir de 2027, doar a casa aos filhos deixa de pagar imposto do selo. Antes de decidir entre doar, vender ou manter, saiba quanto vale hoje a sua casa. Clique em \"Saber mais\" e peça a sua avaliação gratuita, sem compromisso.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "Pais em [Concelho]: em 2027, passar a casa aos filhos fica mais simples.",
+     "palavras": 52,
+     "limitePalavras": 65
+    },
+    "gravacao": {
+     "cena": "plano frontal num local reconhecível de [Concelho]. Na edição, \"60+\" e \"0 € de imposto do selo\" no ecrã.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "A isenção só se aplica se quem doa tiver pelo menos 60 anos, e só entre pais e filhos (e avós e netos, segundo alguns meios) ou entre cônjuges ou unidos de facto. Entra em vigor depois de o OE2027 ser publicado em Diário da República: confirmar antes de publicar.",
+      "Não dar conselho fiscal nem falar de IMT ou mais-valias: uma só ideia.",
+      "Atenção: público próximo de GA3 (herdeiros, Natal) e do W44 GA5 (heranças). O que traz de novo é a doação em vida. Não gravar na mesma sessão que GA3."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "A partir de 2027, as doações de casas a filhos, pais ou cônjuge ficam isentas de imposto do selo (incluindo os 0,8% da verba 1.1) quando quem doa tem pelo menos 60 anos. Aprovado com o OE2027; entra em vigor após publicação.",
+     "sinal": "TikTok: @now_canal (8 dez, 3.635 visualizações) e @correiodamanha (8 dez, 28 visualizações). Notícia em vários meios a 7 e 8 dez (idealista, Jornal de Negócios, SAPO).",
+     "comoAdaptar": "Lead para proprietários com 60 anos ou mais: a mudança leva muitas famílias a pensar no que fazer à casa (doar, vender ou manter). O primeiro passo é saber o valor. Oferta de avaliação gratuita."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@now_canal",
+      "url": "https://www.tiktok.com/@now_canal/video/7716670039864134945",
+      "legenda": "Quem quer passar uma casa aos filhos em vida vai poder fazê-lo sem pagar imposto do selo.",
+      "metrica": "3635 visualizações",
+      "data": "8 dez 2026"
+     },
+     {
+      "plataforma": "TikTok",
+      "autor": "@correiodamanha",
+      "url": "https://www.tiktok.com/@correiodamanha/video/7716648365575949601",
+      "legenda": "Pais com 60 anos vão poder doar casas aos filhos sem pagar imposto. O que muda a partir de 2027?",
+      "metrica": "28 visualizações",
+      "data": "8 dez 2026"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "idealista/news, 7/12/2026: Doações de casas a filhos isentas de imposto do selo a partir dos 60 anos",
+      "url": "https://www.idealista.pt/news/financas/fiscalidade/2026/12/07/79421-doacoes-de-casas-a-filhos-isentas-de-imposto-do-selo-a-partir-dos-60-anos"
+     },
+     {
+      "nome": "TikTok: @now_canal, passar uma casa aos filhos em vida sem imposto do selo (8/12/2026)",
+      "url": "https://www.tiktok.com/@now_canal/video/7716670039864134945"
      }
     ]
    },
@@ -615,6 +684,68 @@
      {
       "nome": "HR Portugal, 5/12/2026: Portugal tem 2,5 mil milhões em garantias públicas (mas faltam cerca de 300 mil casas)",
       "url": "https://hrportugal.sapo.pt/portugal-tem-25-mil-milhoes-em-garantias-para-construir-casas-mas-as-concluidas-cairam-9-em-2025/"
+     }
+    ]
+   },
+   {
+    "id": "BR9",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "novo",
+    "nome": "Comprar já sai mais barato do que arrendar?",
+    "tendencia": "Info de mercado: comprar um T2 com crédito já é 16% mais barato por mês do que arrendar, mas exige 62.717 € de poupanças (idealista, 9 dez)",
+    "porqueFunciona": "Pergunta que todos fazem, com números de hoje para cada capital de distrito. A especificidade dá credibilidade e o consultor mostra que sabe ler o seu mercado.",
+    "adicionadoEm": "2026-12-09",
+    "copy": {
+     "titulo": "Em [Cidade], comprar já sai mais barato do que arrendar?",
+     "subtitulo": null,
+     "corpo": [
+      "Olá, o meu nome é [Nome], consultor imobiliário especialista em [Região]. Segundo o idealista, a prestação de um T2 em Portugal já é 16% mais baixa do que a renda de uma casa igual. Vamos por partes:",
+      "→ Em [Cidade], a prestação de um T2 é [X]% [mais baixa/mais alta] do que a renda.",
+      "→ O grande entrave são as poupanças: em [Cidade], são precisos cerca de [X] euros para a entrada e as despesas.",
+      "→ Na minha opinião, [leitura do consultor: para quem compensa comprar em [Cidade] hoje].",
+      "E você, compra ou arrenda? Diga-me nos comentários."
+     ],
+     "textoCompleto": "Em [Cidade], comprar já sai mais barato do que arrendar?\n\nOlá, o meu nome é [Nome], consultor imobiliário especialista em [Região]. Segundo o idealista, a prestação de um T2 em Portugal já é 16% mais baixa do que a renda de uma casa igual. Vamos por partes:\n\n→ Em [Cidade], a prestação de um T2 é [X]% [mais baixa/mais alta] do que a renda.\n\n→ O grande entrave são as poupanças: em [Cidade], são precisos cerca de [X] euros para a entrada e as despesas.\n\n→ Na minha opinião, [leitura do consultor: para quem compensa comprar em [Cidade] hoje].\n\nE você, compra ou arrenda? Diga-me nos comentários.",
+     "ctaAlternativo": "Quer saber quanto vale hoje a sua casa em [Região]? Fale comigo.",
+     "titulosAlternativos": "T2: Comprar ou arrendar em [Cidade]? Os números de 2026.",
+     "palavras": 104,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": "plano frontal num local reconhecível de [Cidade]. Na edição, \"Prestação\" e \"Renda\" lado a lado com os valores da cidade.",
+     "objetivo": "Mostrar que o consultor acompanha os dados e sabe ler a realidade local.",
+     "formato": null,
+     "notas": [
+      "Prestação face à renda de um T2 (idealista, 3.º trimestre): mais baixa na Guarda (-30%), Castelo Branco (-28%), Portalegre (-26%), Bragança (-25%), Beja (-21%), Vila Real (-19%), Faro (-14%), Santarém (-12%), Setúbal (-11%) e Évora (-6%); mais alta em Aveiro (+25%), Coimbra (+21%), Viseu (+18%), Leiria (+17%), Viana do Castelo (+16%), Porto (+15%), Braga (+14%), Funchal (+12%), Ponta Delgada (+4%) e Lisboa (+2%).",
+      "Poupanças necessárias (entrada e despesas): Lisboa 101.887 €, Funchal 95.003 €, Porto 77.314 €, Faro 69.499 €, Aveiro 67.788 €, Ponta Delgada 61.412 €, Setúbal 54.008 €, Coimbra 51.008 €, Braga 50.951 €, Vila Real 28.073 €, Beja 25.803 €, Bragança 23.325 €, Portalegre 21.216 €, Castelo Branco 20.948 €, Guarda 19.213 €. Restantes cidades: ver o estudo.",
+      "Metodologia do estudo: crédito a taxa fixa, 30 anos, 90% do preço, taxa do BCE de agosto (3,03%). Não dizer valores de prestação no vídeo se o consultor também trabalhar com crédito (regras de publicidade).",
+      "Atenção: tema próximo do W48 (\"Porto: comprar pesa mais do que arrendar\", taxa de esforço) e do W43 (\"Vendia ou arrendava?\"). O que traz de novo é a comparação direta prestação vs. renda e as poupanças por cidade."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Prestação média de um T2 de 1.205 € contra uma renda de 1.431 €. Em 10 das 20 capitais de distrito e regiões autónomas a prestação é mais baixa (Guarda -30%); nas outras 10 é mais alta (Aveiro +25%). Poupanças necessárias de 19.213 € (Guarda) a 101.887 € (Lisboa).",
+     "sinal": "Estudo do idealista de 9 dez. Formato \"comprar ou arrendar\" com bom histórico no TikTok (@mafaldasimsimimobiliario, 11,6 mil visualizações, nov 2025).",
+     "comoAdaptar": "Info de mercado com o esquema da casa: facto nacional, a realidade da cidade do consultor (prestação vs. renda e poupanças) e opinião."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@mafaldasimsimimobiliario",
+      "url": "https://www.tiktok.com/@mafaldasimsimimobiliario/video/7571934361931484438",
+      "legenda": "Comprar ou arrendar casa?",
+      "metrica": "11,6 mil visualizações",
+      "data": "12 nov 2025"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "idealista/news, 9/12/2026: Comprar casa é 16% mais barato do que arrendar, mas há um entrave",
+      "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/09/79419-comprar-casa-e-16-mais-barato-que-arrendar-mas-ha-um-entrave"
      }
     ]
    },
@@ -1017,6 +1148,69 @@
      {
       "nome": "ECO, 2/12/2026: Juros do novo crédito da casa sobem para máximos de ano e meio",
       "url": "https://eco.sapo.pt/2026/12/02/juros-do-novo-credito-da-casa-sobem-para-maximos-de-ano-e-meio/"
+     }
+    ]
+   },
+   {
+    "id": "CRD-GA4",
+    "categoria": "lead",
+    "tipo": "angariacao",
+    "tema": "credito",
+    "subtema": "habitacao",
+    "regiao": "nacional",
+    "forcaSinal": "medio",
+    "nome": "Antes da prestação, a entrada",
+    "tendencia": "\"Mesmo com o banco a emprestar tudo, precisas de dinheiro teu\": as poupanças para a entrada e as despesas como o grande entrave à compra",
+    "porqueFunciona": "Dado novo e concreto, que responde à dúvida que trava quem quer comprar. A oferta é de baixo compromisso e a mensagem é uma só: preparar a compra com tempo.",
+    "adicionadoEm": "2026-12-09",
+    "copy": {
+     "titulo": "Queres comprar casa em [Cidade] em 2027?",
+     "subtitulo": null,
+     "corpo": [
+      "Antes da prestação, há outra conta: a entrada e as despesas da compra. Para um T2, são precisos em média 62.717 euros, segundo o idealista. Vê comigo quanto precisas de ter de lado e por onde começar. [Frase de custo aprovada pela empresa.] Clica em \"Saber mais\" e pede a tua análise, sem compromisso."
+     ],
+     "textoCompleto": "Queres comprar casa em [Cidade] em 2027?\n\nAntes da prestação, há outra conta: a entrada e as despesas da compra. Para um T2, são precisos em média 62.717 euros, segundo o idealista. Vê comigo quanto precisas de ter de lado e por onde começar. [Frase de custo aprovada pela empresa.] Clica em \"Saber mais\" e pede a tua análise, sem compromisso.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "Comprar casa em [Cidade]: sabes quanto precisas de ter de lado?",
+     "palavras": 61,
+     "limitePalavras": 65
+    },
+    "gravacao": {
+     "cena": "plano frontal com um mealheiro ou um envelope na mão. Na edição, \"62.717 €\" no ecrã.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Valores por cidade no BR9 (ex.: Lisboa 101.887 €, Porto 77.314 €, Guarda 19.213 €). Pode trocar o valor nacional pelo da cidade.",
+      "Não falar de taxas, spreads, prestações em euros nem garantia pública neste vídeo: uma só ideia e sem publicidade a produto.",
+      "Não prometer aprovação nem poupança.",
+      "Atenção: tema próximo do W44 CRD-BE6 (\"Quanto dinheiro precisas?\"). Este é de leads, com o dado novo do idealista.",
+      "**Texto legal obrigatório:** ver o bloco abaixo. Todo o vídeo de crédito leva a identificação do intermediário."
+     ]
+    },
+    "textoLegal": "[Firma], Lda., intermediário de crédito [vinculado / a título acessório / não vinculado], registado no Banco de Portugal sob o n.º [número de registo], que presta o(s) serviço(s) de [serviços autorizados], com vínculo a [denominação social completa dos bancos] [se aplicável: em exclusividade]. Tem de estar no ecrã durante todo o vídeo, em texto legível.",
+    "tendenciaDetalhe": {
+     "descricao": "Segundo o idealista (9 dez), comprar um T2 exige em média 62.717 € de poupanças para a entrada e as despesas, o maior obstáculo à compra. Consultores explicam no TikTok que, mesmo com 100% de financiamento, há custos a pagar na escritura.",
+     "sinal": "TikTok: @andreclaropt (4 dez, 286 visualizações). Estudo do idealista de 9 dez.",
+     "comoAdaptar": "Lead para quem quer comprar casa em 2027: antes de procurar casa, saber quanto é preciso ter de lado. Oferta de análise sem compromisso, sem falar de taxas nem prometer aprovação."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@andreclaropt",
+      "url": "https://www.tiktok.com/@andreclaropt/video/7715156375004777751",
+      "legenda": "O banco empresta-te o dinheiro todo. E mesmo assim precisas de dinheiro teu na escritura.",
+      "metrica": "286 visualizações",
+      "data": "4 dez 2026"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "idealista/news, 9/12/2026: Comprar casa é 16% mais barato do que arrendar, mas há um entrave",
+      "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/09/79419-comprar-casa-e-16-mais-barato-que-arrendar-mas-ha-um-entrave"
+     },
+     {
+      "nome": "TikTok: @andreclaropt, O banco empresta-te o dinheiro todo. E mesmo assim precisas de dinheiro teu na escritura (4/12/2026)",
+      "url": "https://www.tiktok.com/@andreclaropt/video/7715156375004777751"
      }
     ]
    },
