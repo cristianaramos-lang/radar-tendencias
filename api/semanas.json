@@ -4,7 +4,7 @@
   "inicio": "2026-12-07",
   "fim": "2026-12-13",
   "titulo": "7 a 13 dez 2026",
-  "atualizadoEm": "2026-12-09",
+  "atualizadoEm": "2026-12-10",
   "itens": [
    {
     "id": "GA1",
@@ -290,6 +290,75 @@
      {
       "nome": "TikTok: @now_canal, passar uma casa aos filhos em vida sem imposto do selo (8/12/2026)",
       "url": "https://www.tiktok.com/@now_canal/video/7716670039864134945"
+     }
+    ]
+   },
+   {
+    "id": "GA6",
+    "categoria": "lead",
+    "tipo": "angariacao",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "medio",
+    "nome": "IMT Jovem e mudança de emprego",
+    "tendencia": "IMT Jovem: quem muda de emprego para mais de 100 km já não perde a isenção (despacho de 9 dez), depois de semanas de vídeos a avisar do risco",
+    "porqueFunciona": "Notícia de ontem que responde a um medo que já circulava nas redes. Fala com um público jovem e específico, com título dirigido e uma só ideia: a boa notícia e a avaliação sem compromisso.",
+    "adicionadoEm": "2026-12-10",
+    "copy": {
+     "titulo": "Comprou casa em [Concelho] com IMT Jovem e vai mudar de emprego?",
+     "subtitulo": null,
+     "corpo": [
+      "Boas notícias: se passar a trabalhar a mais de 100 km, mantém a isenção, mesmo com outro empregador. A casa tem de continuar a ser para habitação. Antes de decidir o que fazer com ela, saiba quanto vale hoje. Clique em \"Saber mais\" e peça a sua avaliação gratuita, sem compromisso."
+     ],
+     "textoCompleto": "Comprou casa em [Concelho] com IMT Jovem e vai mudar de emprego?\n\nBoas notícias: se passar a trabalhar a mais de 100 km, mantém a isenção, mesmo com outro empregador. A casa tem de continuar a ser para habitação. Antes de decidir o que fazer com ela, saiba quanto vale hoje. Clique em \"Saber mais\" e peça a sua avaliação gratuita, sem compromisso.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "Jovem proprietário em [Concelho]: mudar de emprego já não custa o IMT Jovem.",
+     "palavras": 63,
+     "limitePalavras": 65
+    },
+    "gravacao": {
+     "cena": "plano frontal num local reconhecível de [Concelho], com uma caixa de mudanças ao lado. Na edição, \"+100 km\" e \"IMT Jovem mantém-se\" no ecrã.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Regra: a isenção caduca se, nos 6 anos após a compra, a casa tiver outro destino; a exceção da mudança de local de trabalho a mais de 100 km exige que a casa continue destinada só a habitação. Não falar de venda nem de alojamento local neste vídeo (casa em AL perde a isenção).",
+      "Não dar conselho fiscal: uma só ideia, a boa notícia e a avaliação.",
+      "Atenção: tema próximo do W41 GA1 (mais jovens sem IMT). O que traz de novo é a mudança de emprego."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Um despacho do Governo, divulgado a 9 dez, esclarece que os jovens até 35 anos que compraram a primeira casa com IMT Jovem mantêm a isenção se passarem a trabalhar a mais de 100 km, mesmo com outro empregador. A casa tem de continuar destinada só a habitação.",
+     "sinal": "TikTok: @filomeno.jeremias (11 nov, 330 visualizações) a avisar que se podia perder a isenção; @marianaoribeiro sobre IMT Jovem (20 jul, 7485 visualizações). Notícia Lusa/idealista de 9 dez.",
+     "comoAdaptar": "Lead para jovens proprietários que compraram com IMT Jovem e vão mudar de cidade por trabalho: a dúvida que os travava ficou resolvida, e o passo seguinte é saber quanto vale a casa. Oferta de avaliação gratuita."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@filomeno.jeremias",
+      "url": "https://www.tiktok.com/@filomeno.jeremias/video/7706996767115562272",
+      "legenda": "Compraste casa com isenção de IMT e vais mudar de emprego e de residência? Atenção: podes ter de pagar o imposto!",
+      "metrica": "330 visualizações",
+      "data": "11 nov 2026"
+     },
+     {
+      "plataforma": "TikTok",
+      "autor": "@marianaoribeiro",
+      "url": "https://www.tiktok.com/@marianaoribeiro/video/7664527389816327446",
+      "legenda": "Como ser adulto 101: Isenção de IMT Jovem, já sabias disto?",
+      "metrica": "7485 visualizações",
+      "data": "20 jul 2026"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "idealista/news (Lusa), 9/12/2026: Jovens mantêm isenção de IMT se mudarem de emprego para mais de 100 km",
+      "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/09/79437-jovens-mantem-isencao-de-imt-se-mudarem-de-emprego-para-mais-de-100-km"
+     },
+     {
+      "nome": "TikTok: @filomeno.jeremias, IMT Jovem e mudança de emprego (11/11/2026)",
+      "url": "https://www.tiktok.com/@filomeno.jeremias/video/7706996767115562272"
      }
     ]
    },
@@ -746,6 +815,60 @@
      {
       "nome": "idealista/news, 9/12/2026: Comprar casa é 16% mais barato do que arrendar, mas há um entrave",
       "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/09/79419-comprar-casa-e-16-mais-barato-que-arrendar-mas-ha-um-entrave"
+     }
+    ]
+   },
+   {
+    "id": "BR10",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "novo",
+    "nome": "Casa primeiro, filhos depois?",
+    "tendencia": "Info de mercado: 18% dos portugueses sem casa própria adiam ter filhos até comprar casa (estudo europeu publicado a 9 dez)",
+    "porqueFunciona": "Um número humano, fácil de dizer e que gera conversa. Segue o modelo da casa (facto nacional + \"E em [Região]?\") e o pilar Cunho & Coragem: um tema sensível tratado com opinião ponderada.",
+    "adicionadoEm": "2026-12-10",
+    "copy": {
+     "titulo": "18% adiam ter filhos até comprar casa. E em [Região]?",
+     "subtitulo": null,
+     "corpo": [
+      "Olá, o meu nome é [Nome], consultor imobiliário especialista em [Região].",
+      "Um estudo europeu feito em julho, com mais de 22 mil adultos de 24 países, mostra que em Portugal 18% das pessoas sem casa própria adiam ter filhos até conseguirem comprar. A média europeia é de 21%.",
+      "Vamos por partes:",
+      "→ Para muitos casais, a casa própria continua a ser o primeiro passo para formar família.",
+      "→ Em [Região], [o que vejo nos jovens casais que me procuram: exemplo real].",
+      "→ Na minha opinião, comprar mais cedo começa por saber quanto é preciso ter de lado e que zonas cabem no orçamento.",
+      "E para si, a casa vem antes ou depois dos filhos? Diga-me nos comentários."
+     ],
+     "textoCompleto": "18% adiam ter filhos até comprar casa. E em [Região]?\n\nOlá, o meu nome é [Nome], consultor imobiliário especialista em [Região].\n\nUm estudo europeu feito em julho, com mais de 22 mil adultos de 24 países, mostra que em Portugal 18% das pessoas sem casa própria adiam ter filhos até conseguirem comprar. A média europeia é de 21%.\n\nVamos por partes:\n\n→ Para muitos casais, a casa própria continua a ser o primeiro passo para formar família.\n\n→ Em [Região], [o que vejo nos jovens casais que me procuram: exemplo real].\n\n→ Na minha opinião, comprar mais cedo começa por saber quanto é preciso ter de lado e que zonas cabem no orçamento.\n\nE para si, a casa vem antes ou depois dos filhos? Diga-me nos comentários.",
+     "ctaAlternativo": "Concorda que a casa vem primeiro? Partilhe com quem está a pensar nisto.",
+     "titulosAlternativos": "Casa ou filhos primeiro? Em [Região], muitos casais escolhem a casa.",
+     "palavras": 124,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": "plano frontal num local reconhecível de [Região], de preferência perto de um parque infantil ou de uma escola. Na edição, \"18%\" e \"21% na Europa\" no ecrã.",
+     "objetivo": "Mostrar que o consultor conhece as famílias da zona e gerar comentários sobre um tema próximo das pessoas.",
+     "formato": null,
+     "notas": [
+      "O estudo é da REMAX (REMAX European Housing Trend Report 2026, citado pela Euronews). Se o cliente for de outra rede, dizer só \"um estudo europeu\".",
+      "Tema sensível: não julgar escolhas de vida; ficar na habitação.",
+      "O ponto local fica entre parênteses retos: usar só um exemplo real do consultor."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Segundo um inquérito feito em julho a mais de 22 mil adultos de 24 países, em Portugal 18% dos inquiridos sem casa própria adiam a parentalidade até conseguirem comprar habitação. A média europeia é 21%; a Croácia lidera com 38%.",
+     "sinal": "Notícia do idealista de 9 dez. No TikTok, a pesquisa \"adiar ter filhos casa própria\" devolve sobretudo vídeos brasileiros de reflexão, sem números de Portugal: sinal nas redes n/d.",
+     "comoAdaptar": "Info de mercado com um dado que toca a vida das pessoas, não só o preço. O consultor liga o número nacional à realidade dos jovens casais da sua zona e dá a sua opinião."
+    },
+    "videos": [],
+    "fontes": [
+     {
+      "nome": "idealista/news, 9/12/2026: Falta de habitação na Europa atrasa planos de ter filhos (REMAX European Housing Trend Report 2026, via Euronews)",
+      "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/09/79450-falta-de-habitacao-na-europa-atrasa-planos-de-ter-filhos"
      }
     ]
    },
