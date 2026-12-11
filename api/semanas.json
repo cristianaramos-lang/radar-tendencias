@@ -4,7 +4,7 @@
   "inicio": "2026-12-07",
   "fim": "2026-12-13",
   "titulo": "7 a 13 dez 2026",
-  "atualizadoEm": "2026-12-10",
+  "atualizadoEm": "2026-12-11",
   "itens": [
    {
     "id": "GA1",
@@ -1863,6 +1863,63 @@
      {
       "nome": "Novum Canal, 30/11/2026: Câmara de Gondomar aprova orçamento de 173,7 milhões de euros para 2027",
       "url": "https://novumcanal.pt/2026/11/camara-de-gondomar-aprova-orcamento-de-1737-milhoes-de-euros-para-2027/"
+     }
+    ]
+   },
+   {
+    "id": "PRT-BR3",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "porto",
+    "forcaSinal": "novo",
+    "nome": "Estádio do Lima: 140 casas novas no Porto",
+    "tendencia": "Surfar ondas: o terreno do antigo Estádio do Lima, no Porto, abandonado há décadas, vai dar lugar a habitação, comércio e uma rua nova",
+    "porqueFunciona": "Um lugar com história que o público reconhece logo, e uma notícia desta semana com números simples. Segue o pilar do apelo à região e dá espaço ao Cunho & Coragem: a opinião do consultor sobre o que a cidade precisa.",
+    "adicionadoEm": "2026-12-11",
+    "copy": {
+     "titulo": "Porto: o Estádio do Lima vai ter 140 casas",
+     "subtitulo": null,
+     "corpo": [
+      "Olá, o meu nome é [Nome], consultor imobiliário especialista no Porto.",
+      "Sabia que o terreno do antigo Estádio do Lima, inaugurado em 1924, vai ganhar uma nova vida? Vamos por partes:",
+      "→ Estão previstas torres de 6 a 10 pisos, com até 140 casas novas.",
+      "→ O projeto inclui também comércio e uma rua nova.",
+      "→ Na minha opinião, [leitura do consultor: o que estes projetos significam para quem procura casa no Porto].",
+      "E para si, este terreno devia ser para casas ou para outra coisa? Diga-me nos comentários."
+     ],
+     "textoCompleto": "Porto: o Estádio do Lima vai ter 140 casas\n\nOlá, o meu nome é [Nome], consultor imobiliário especialista no Porto.\n\nSabia que o terreno do antigo Estádio do Lima, inaugurado em 1924, vai ganhar uma nova vida? Vamos por partes:\n\n→ Estão previstas torres de 6 a 10 pisos, com até 140 casas novas.\n\n→ O projeto inclui também comércio e uma rua nova.\n\n→ Na minha opinião, [leitura do consultor: o que estes projetos significam para quem procura casa no Porto].\n\nE para si, este terreno devia ser para casas ou para outra coisa? Diga-me nos comentários.",
+     "ctaAlternativo": "Vai vender casa no Porto? Fale comigo e saiba quanto vale hoje.",
+     "titulosAlternativos": "T2: 50 anos depois, o Estádio do Lima vai ter casas",
+     "palavras": 95,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": "plano frontal na zona do antigo Estádio do Lima (Paranhos/Constituição) ou num local reconhecível do Porto. Na edição, \"1924\" e \"140 casas\" no ecrã; se houver, uma foto antiga do estádio.",
+     "objetivo": "Mostrar que o consultor acompanha o que muda na cidade e gerar comentários de portuenses.",
+     "formato": null,
+     "notas": [
+      "Números lidos em resumos de pesquisa (A Bola e idealista bloquearam a leitura direta): confirmar na fonte antes de gravar.",
+      "Não falar de preços das futuras casas nem de prazos: não são conhecidos.",
+      "Confirmar a freguesia exata antes de indicar o local de gravação."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Segundo A Bola (8 dez) e o idealista (10 dez), o terreno de mais de 18 mil m² do antigo Estádio do Lima tem um loteamento licenciado com três lotes: torres de 6 a 10 pisos com até 140 casas, cerca de 345 lugares de estacionamento, comércio e uma rua nova. O valor do investimento não é conhecido.",
+     "sinal": "Notícias de A Bola (8 dez) e idealista (10 dez). Sem sinal medido nas redes (Claude no Chrome indisponível nesta atualização).",
+     "comoAdaptar": "Surfar ondas local: um sítio que todos os portuenses conhecem, com memória (estádio de 1924) e um futuro concreto. O consultor explica o que muda e dá a sua opinião sobre a falta de casas novas na cidade."
+    },
+    "videos": [],
+    "fontes": [
+     {
+      "nome": "A Bola, 8/12/2026: Antigo Estádio do Lima dá lugar a habitação, comércio e nova rua no Porto",
+      "url": "https://www.abola.pt/noticias/antigo-estadio-do-lima-da-lugar-a-habitacao-comercio-e-nova-rua-no-porto-2026120810334686427"
+     },
+     {
+      "nome": "idealista/news, 10/12/2026: Antigo Estádio do Lima no Porto dá lugar a 140 casas novas",
+      "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/10/79480-antigo-estadio-do-lima-no-porto-da-lugar-a-140-casas-novas"
      }
     ]
    },
