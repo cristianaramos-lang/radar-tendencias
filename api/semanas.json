@@ -1094,6 +1094,214 @@
     ]
    },
    {
+    "id": "BR11",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "medio",
+    "nome": "Menos frio em casa, mais humidade",
+    "tendencia": "Info de mercado: menos famílias sem dinheiro para aquecer a casa (INE, 10 dez), mas a humidade e a degradação agravaram-se, enquanto o \"frio dentro de casa\" volta a ser tema no TikTok",
+    "porqueFunciona": "Dado oficial de ontem num tema que as pessoas sentem na pele este mês. Segue o modelo da casa (facto nacional + \"E em [Região]?\") e entrega valor concreto: o que tratar antes de vender.",
+    "adicionadoEm": "2026-12-11",
+    "copy": {
+     "titulo": "Menos famílias com frio em casa. E em [Região]?",
+     "subtitulo": null,
+     "corpo": [
+      "Olá, o meu nome é [Nome], consultor imobiliário especialista em [Região].",
+      "Segundo o INE, as pessoas sem dinheiro para aquecer bem a casa passaram de 15,6% em 2025 para 12,9% em 2026. Mas os problemas de humidade e degradação das casas agravaram-se nos últimos quatro anos.",
+      "Vamos por partes:",
+      "→ Quem compra repara cada vez mais no conforto: janelas, isolamento e sol.",
+      "→ Em [Região], [o que vejo nas casas que avalio: exemplo real].",
+      "→ Na minha opinião, antes de pôr a casa à venda, vale a pena tratar a humidade: é das primeiras coisas que o comprador vê.",
+      "E a sua casa, é quente ou fria no inverno? Diga-me nos comentários."
+     ],
+     "textoCompleto": "Menos famílias com frio em casa. E em [Região]?\n\nOlá, o meu nome é [Nome], consultor imobiliário especialista em [Região].\n\nSegundo o INE, as pessoas sem dinheiro para aquecer bem a casa passaram de 15,6% em 2025 para 12,9% em 2026. Mas os problemas de humidade e degradação das casas agravaram-se nos últimos quatro anos.\n\nVamos por partes:\n\n→ Quem compra repara cada vez mais no conforto: janelas, isolamento e sol.\n\n→ Em [Região], [o que vejo nas casas que avalio: exemplo real].\n\n→ Na minha opinião, antes de pôr a casa à venda, vale a pena tratar a humidade: é das primeiras coisas que o comprador vê.\n\nE a sua casa, é quente ou fria no inverno? Diga-me nos comentários.",
+     "ctaAlternativo": "Vai vender casa em [Região]? Fale comigo e saiba o que vale a pena tratar antes.",
+     "titulosAlternativos": "T2: Frio em casa: os números de 2026 e [Região]",
+     "palavras": 118,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": "plano frontal dentro de casa ou num local reconhecível de [Região], de casaco. Na edição, \"15,6% → 12,9%\" no ecrã.",
+     "objetivo": "Posicionar o consultor como quem conhece as casas da zona e dar um conselho útil a quem vai vender no inverno.",
+     "formato": null,
+     "notas": [
+      "O INE indica 27,7% tanto para casas pouco frescas no verão como para humidade e degradação; o artigo repete o número, por isso não o usar sem confirmar no destaque do INE.",
+      "Atenção: tema próximo do W49 PI3 (Pronta para o inverno). O que traz de novo é o dado do INE e o formato de info de mercado.",
+      "Não falar de pobreza nem de apoios sociais: ficar no conforto da casa e na venda."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Segundo o INE (ICOR 2026), a proporção de pessoas sem capacidade financeira para manter a casa aquecida desceu de 15,6% em 2025 para 12,9% em 2026. Os problemas de infiltrações, humidade e apodrecimento de janelas ou soalho agravaram-se nos últimos quatro anos.",
+     "sinal": "TikTok, pesquisa \"casa fria humidade portugal\" (11 dez): vídeos sobre o frio dentro das casas portuguesas, de @joicesilva80 (2931 visualizações, recente) e @eufelipewesley (1226 visualizações, há 1 dia); o mais visto é antigo (@manueloliveira1, 13.5K, nov 2025). Números visíveis = visualizações.",
+     "comoAdaptar": "Info de mercado com o dado nacional e a realidade das casas da zona. O consultor mostra que sabe o que o comprador repara numa visita de inverno e dá um conselho prático a quem vai vender."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@joicesilva80",
+      "url": "https://www.tiktok.com/@joicesilva80/video/7715457308255522087",
+      "legenda": "O inverno chegou oficialmente a Portugal e a minha casa já recebeu o aviso",
+      "metrica": "2931 visualizações",
+      "data": "recente (data n/d)"
+     },
+     {
+      "plataforma": "TikTok",
+      "autor": "@eufelipewesley",
+      "url": "https://www.tiktok.com/@eufelipewesley/video/7717407734097906983",
+      "legenda": "Arquitetos e entusiastas das construções habitacionais portuguesas, expliquem lá essa!",
+      "metrica": "1226 visualizações",
+      "data": "há 1 dia"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "idealista/news, 10/12/2026: Conforto térmico das habitações em Portugal melhora em 2026 (dados do INE, ICOR)",
+      "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/10/79476-conforto-termico-da-casa-melhora-ha-menos-familias-a-viver-com-frio"
+     },
+     {
+      "nome": "TikTok: @joicesilva80, o inverno chegou e a casa já recebeu o aviso",
+      "url": "https://www.tiktok.com/@joicesilva80/video/7715457308255522087"
+     }
+    ]
+   },
+   {
+    "id": "BR12",
+    "categoria": "branding",
+    "tipo": "dinamica",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "medio",
+    "nome": "Quantos casacos?",
+    "tendencia": "\"Frio dentro de casa em Portugal\": vídeos de inverno sobre casas mais frias por dentro do que por fora",
+    "porqueFunciona": "Pega numa piada que o público já partilha neste mês e dá-lhe valor: cada número vem com um critério que o comprador usa. Rápida de gravar e boa para comentários.",
+    "adicionadoEm": "2026-12-11",
+    "copy": {
+     "titulo": "[Nome], de 1 a 5 casacos: quanto frio se passa nestas casas de [Região]?",
+     "subtitulo": null,
+     "corpo": [
+      "→ Casa antiga de pedra no centro",
+      "→ Apartamento novo com vidros duplos",
+      "→ Moradia dos anos 80 sem isolamento",
+      "→ Último andar virado a norte",
+      "→ Rés-do-chão perto do rio",
+      "→ Casa virada a sul com muita luz",
+      "E na sua casa, quantos casacos são precisos? Diga-me nos comentários."
+     ],
+     "textoCompleto": "[Nome], de 1 a 5 casacos: quanto frio se passa nestas casas de [Região]?\n\n→ Casa antiga de pedra no centro\n\n→ Apartamento novo com vidros duplos\n\n→ Moradia dos anos 80 sem isolamento\n\n→ Último andar virado a norte\n\n→ Rés-do-chão perto do rio\n\n→ Casa virada a sul com muita luz\n\nE na sua casa, quantos casacos são precisos? Diga-me nos comentários.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "Intro 2: Caro [gentílico], quantos casacos vestes em casa no inverno?",
+     "palavras": 58,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": "Nota de gravação: o videógrafo diz cada casa e o consultor responde com um número de 1 a 5 (pode mostrá-lo com os dedos), 5 a 10 segundos cada. Em 2 ou 3 casas, uma justificação de uma frase (isolamento, sol, humidade). Na edição, ícones de casaco a somar no ecrã.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "As respostas são opinião do consultor: evitar números de temperatura ou de consumo."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Todos os invernos voltam os vídeos sobre o frio dentro das casas portuguesas, com humor e queixas sobre janelas e isolamento. A dinâmica pega nessa conversa e transforma-a numa escala simples: de 1 a 5 casacos.",
+     "sinal": "TikTok, pesquisa \"casa fria humidade portugal\" (11 dez): vídeos sobre o frio dentro das casas portuguesas, de @joicesilva80 (2931 visualizações, recente) e @eufelipewesley (1226 visualizações, há 1 dia); o mais visto é antigo (@manueloliveira1, 13.5K, nov 2025). Números visíveis = visualizações.",
+     "comoAdaptar": "Dinâmica simples com uma escala visual (casacos) em vez do 0 a 10. Cada resposta ensina algo sobre isolamento, exposição solar ou humidade nas casas da zona."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@joicesilva80",
+      "url": "https://www.tiktok.com/@joicesilva80/video/7715457308255522087",
+      "legenda": "O inverno chegou oficialmente a Portugal e a minha casa já recebeu o aviso",
+      "metrica": "2931 visualizações",
+      "data": "recente (data n/d)"
+     },
+     {
+      "plataforma": "TikTok",
+      "autor": "@eufelipewesley",
+      "url": "https://www.tiktok.com/@eufelipewesley/video/7717407734097906983",
+      "legenda": "Arquitetos e entusiastas das construções habitacionais portuguesas, expliquem lá essa!",
+      "metrica": "1226 visualizações",
+      "data": "há 1 dia"
+     },
+     {
+      "plataforma": "TikTok",
+      "autor": "@manueloliveira1",
+      "url": "https://www.tiktok.com/@manueloliveira1/video/7576989135622163744",
+      "legenda": "O MOOD É ESTE #frio #casaportuguesa",
+      "metrica": "13.5K visualizações",
+      "data": "26 nov 2025"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "TikTok: @joicesilva80, o inverno chegou e a casa já recebeu o aviso",
+      "url": "https://www.tiktok.com/@joicesilva80/video/7715457308255522087"
+     },
+     {
+      "nome": "TikTok: @eufelipewesley, construções portuguesas",
+      "url": "https://www.tiktok.com/@eufelipewesley/video/7717407734097906983"
+     }
+    ]
+   },
+   {
+    "id": "BR13",
+    "categoria": "branding",
+    "tipo": "dinamica",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "novo",
+    "nome": "Ganha ou perde no inverno?",
+    "tendencia": "Visitas de inverno: o que uma casa ganha ou perde quando é vista em dezembro",
+    "porqueFunciona": "Formato novo, de duas palavras, que se grava em minutos. Cada resposta deixa uma dica útil a quem vende no inverno e o tema da época ajuda a gerar conversa.",
+    "adicionadoEm": "2026-12-11",
+    "copy": {
+     "titulo": "[Nome], numa visita em dezembro, esta casa ganha ou perde?",
+     "subtitulo": null,
+     "corpo": [
+      "→ Casa virada a sul",
+      "→ Moradia com lareira",
+      "→ Apartamento com vista de mar",
+      "→ Casa com jardim grande",
+      "→ Último andar com terraço",
+      "→ Casa com janelas antigas",
+      "Concorda com as respostas? Diga-me nos comentários."
+     ],
+     "textoCompleto": "[Nome], numa visita em dezembro, esta casa ganha ou perde?\n\n→ Casa virada a sul\n\n→ Moradia com lareira\n\n→ Apartamento com vista de mar\n\n→ Casa com jardim grande\n\n→ Último andar com terraço\n\n→ Casa com janelas antigas\n\nConcorda com as respostas? Diga-me nos comentários.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "Intro 2: Vender no inverno: estas casas ganham ou perdem?",
+     "palavras": 41,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": "Nota de gravação: respostas rápidas, só \"ganha\" ou \"perde\", 5 a 10 segundos cada. Em 2 ou 3 casas, o consultor explica numa frase porquê. Um só local, de preferência num dia de inverno.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Atenção: tema próximo do W46 BR14 (Vender casa no inverno?). O que traz de novo é o formato de dinâmica rápida."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Dinâmica original ligada à época: o consultor diz, numa palavra, se cada tipo de casa ganha ou perde quando é visitada no inverno, com luz baixa, chuva e frio.",
+     "sinal": "Formato da casa sem sinal medido; liga-se aos vídeos de inverno sobre o frio nas casas portuguesas vistos no TikTok a 11 dez.",
+     "comoAdaptar": "Escolha rápida com duas respostas (ganha/perde). Entrega valor a quem vai vender agora: mostra que pontos brilham no inverno e quais é preciso preparar antes da visita."
+    },
+    "videos": [],
+    "fontes": [
+     {
+      "nome": "TikTok: @joicesilva80, o inverno chegou e a casa já recebeu o aviso",
+      "url": "https://www.tiktok.com/@joicesilva80/video/7715457308255522087"
+     }
+    ]
+   },
+   {
     "id": "CRD-GA1",
     "categoria": "lead",
     "tipo": "angariacao",
@@ -1896,19 +2104,18 @@
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "plano frontal na zona do antigo Estádio do Lima (Paranhos/Constituição) ou num local reconhecível do Porto. Na edição, \"1924\" e \"140 casas\" no ecrã; se houver, uma foto antiga do estádio.",
+     "cena": "plano frontal junto ao terreno do antigo Estádio do Lima (Bonfim, entre a Rua da Constituição, a Rua da Alegria e a Rua do Lima) ou num local reconhecível do Porto. Na edição, \"1924\" e \"140 casas\" no ecrã; se houver, uma foto antiga do estádio.",
      "objetivo": "Mostrar que o consultor acompanha o que muda na cidade e gerar comentários de portuenses.",
      "formato": null,
      "notas": [
-      "Números lidos em resumos de pesquisa (A Bola e idealista bloquearam a leitura direta): confirmar na fonte antes de gravar.",
-      "Não falar de preços das futuras casas nem de prazos: não são conhecidos.",
-      "Confirmar a freguesia exata antes de indicar o local de gravação."
+      "Números confirmados no idealista (Lusa, 10 dez): até 140 fogos em edifícios de 6 a 10 pisos, cerca de 345 lugares de estacionamento, um edifício de comércio e uma rua nova entre a Rua do Lima e a Rua da Constituição. Licença válida até 19 dez 2035.",
+      "Não falar de preços das futuras casas nem de prazos de obra: não são conhecidos."
      ]
     },
     "textoLegal": null,
     "tendenciaDetalhe": {
      "descricao": "Segundo A Bola (8 dez) e o idealista (10 dez), o terreno de mais de 18 mil m² do antigo Estádio do Lima tem um loteamento licenciado com três lotes: torres de 6 a 10 pisos com até 140 casas, cerca de 345 lugares de estacionamento, comércio e uma rua nova. O valor do investimento não é conhecido.",
-     "sinal": "Notícias de A Bola (8 dez) e idealista (10 dez). Sem sinal medido nas redes (Claude no Chrome indisponível nesta atualização).",
+     "sinal": "Notícias de A Bola (8 dez) e idealista/Lusa (10 dez, lida na fonte a 11 dez). Sem sinal medido nas redes.",
      "comoAdaptar": "Surfar ondas local: um sítio que todos os portuenses conhecem, com memória (estádio de 1924) e um futuro concreto. O consultor explica o que muda e dá a sua opinião sobre a falta de casas novas na cidade."
     },
     "videos": [],
