@@ -5831,6 +5831,14 @@
     },
     "videos": [
      {
+      "plataforma": "TikTok",
+      "autor": "@glevycordeiro",
+      "url": "https://www.tiktok.com/@glevycordeiro/video/7708464903467666710",
+      "legenda": "Uma casa. Três impostos. Quase 103 mil euros para o Estado e a autarquia",
+      "metrica": "3512 gostos",
+      "data": ""
+     },
+     {
       "plataforma": "Meta Ad Library",
       "autor": "Eliana Souto Consultora Imobiliária",
       "url": "https://www.facebook.com/ads/library/?id=2035283147061868",
@@ -5886,6 +5894,14 @@
     },
     "videos": [
      {
+      "plataforma": "TikTok",
+      "autor": "@henriquecoliveira_",
+      "url": "https://www.tiktok.com/@henriquecoliveira_/video/7631005123275263264",
+      "legenda": "Quero vender por 370.000€ porque o meu vizinho vendeu por 350.000€",
+      "metrica": "95 gostos",
+      "data": ""
+     },
+     {
       "plataforma": "Meta Ad Library",
       "autor": "Francisco Cardoso - Consultor KW",
       "url": "https://www.facebook.com/ads/library/?id=4480929118895866",
@@ -5940,6 +5956,14 @@
      "comoAdaptar": "Para o proprietário de uma casa antiga ou herdada, que adia a venda por causa das obras. Uma só ideia: avaliar a casa como está."
     },
     "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@landiglam",
+      "url": "https://www.tiktok.com/@landiglam/video/7391879501363432737",
+      "legenda": "Moradia T3 para reconstrução total, Centro de Mafra",
+      "metrica": "3022 gostos",
+      "data": ""
+     },
      {
       "plataforma": "Meta Ad Library",
       "autor": "Paula Vaz de Oliveira",
@@ -6047,7 +6071,16 @@
      "sinal": "Formato original da época (início de dezembro). Sem sinal medido nas redes.",
      "comoAdaptar": "O Natal entra só no gancho do título, com os 4 dados logo a seguir. Funciona para casas de família."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@paulonunosousa",
+      "url": "https://www.tiktok.com/@paulonunosousa/video/7711848128999066913",
+      "legenda": "Tour pela casa: decoração de Natal",
+      "metrica": "1122 gostos",
+      "data": ""
+     }
+    ],
     "fontes": [
      {
       "nome": "Metodologia de Scripting NPMedia 5.0",
@@ -6163,7 +6196,16 @@
      "sinal": "Formato original da época (início do inverno). Sem sinal medido nas redes.",
      "comoAdaptar": "O frio entra só no gancho do título; os pontos dão prioridade a janelas, aquecimento e exposição solar."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@o.energenius",
+      "url": "https://www.tiktok.com/@o.energenius/video/7662856093374172449",
+      "legenda": "A cobertura perde energia no inverno",
+      "metrica": "1062 gostos",
+      "data": ""
+     }
+    ],
     "fontes": [
      {
       "nome": "Metodologia de Scripting NPMedia 5.0",
@@ -6213,7 +6255,16 @@
      "sinal": "Meta Ad Library a 30 nov: anúncio de vídeo ativo da HomeWize, a partir de 16 nov. Alcance n/d.",
      "comoAdaptar": "Branding com coragem (pilar da metodologia): três promessas que o mercado ouve muito e o que o consultor oferece em troca."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@joaovictor.realestate1",
+      "url": "https://www.tiktok.com/@joaovictor.realestate1/video/7711434492908440854",
+      "legenda": "Lo que no te voy a prometer al vender tu casa… y lo que sí",
+      "metrica": "3 gostos",
+      "data": ""
+     }
+    ],
     "fontes": [
      {
       "nome": "Meta Ad Library, HomeWize - Real Estate Intelligence, anúncio a partir de 16 nov 2026",
@@ -6379,7 +6430,16 @@
      "sinal": "Formato da casa (\"De 0 a 10, diz-me\") com o tema da época. Sem sinal medido nas redes.",
      "comoAdaptar": "Respostas rápidas, com uma frase de justificação em 2 ou 3. É uma leitura do ano no mercado local."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@lucasvsconsultor",
+      "url": "https://www.tiktok.com/@lucasvsconsultor/video/7671259087644183840",
+      "legenda": "De 0 a 10, quão atribulado acham que foi o meu dia de ontem?",
+      "metrica": "1995 gostos",
+      "data": ""
+     }
+    ],
     "fontes": [
      {
       "nome": "Metodologia de Scripting NPMedia 5.0",
@@ -6433,7 +6493,16 @@
      "sinal": "Formato original da época. Sem sinal medido nas redes.",
      "comoAdaptar": "Respostas rápidas, com justificação curta em 2 ou 3. Mostra o critério do consultor sobre o que valoriza uma casa na zona."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@intermarcheportugal",
+      "url": "https://www.tiktok.com/@intermarcheportugal/video/7586751044357557526",
+      "legenda": "Há perguntas que dividem famílias no Natal (isto ou aquilo)",
+      "metrica": "1967 gostos",
+      "data": ""
+     }
+    ],
     "fontes": [
      {
       "nome": "Metodologia de Scripting NPMedia 5.0",
@@ -6486,7 +6555,16 @@
      "sinal": "Formato da casa (mitos, previsto na metodologia) com o tema da época. Sem sinal medido nas redes.",
      "comoAdaptar": "Responde às dúvidas de quem adia a venda para o ano novo. Justificação curta em 2 ou 3."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@brunopira_oficial",
+      "url": "https://www.tiktok.com/@brunopira_oficial/video/7651579658487581972",
+      "legenda": "Mitos ou Verdade sobre mercado imobiliário",
+      "metrica": "190 gostos",
+      "data": ""
+     }
+    ],
     "fontes": [
      {
       "nome": "Metodologia de Scripting NPMedia 5.0",
@@ -6538,7 +6616,16 @@
      "sinal": "Formato da casa (\"Isto ou aquilo\") com o tema da época, ainda não usado no Imobiliário nacional. Sem sinal medido nas redes.",
      "comoAdaptar": "Leve e pessoal: mostra a personalidade do consultor e liga-o à região. Justificação curta em 2 ou 3."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@intermarcheportugal",
+      "url": "https://www.tiktok.com/@intermarcheportugal/video/7586751044357557526",
+      "legenda": "Há perguntas que dividem famílias no Natal (isto ou aquilo)",
+      "metrica": "1967 gostos",
+      "data": ""
+     }
+    ],
     "fontes": [
      {
       "nome": "Metodologia de Scripting NPMedia 5.0",
@@ -7538,7 +7625,16 @@
      "sinal": "Formato da casa ainda não usado no Crédito geral. Sem sinal medido nas redes.",
      "comoAdaptar": "Situações reconhecíveis do Natal, com humor leve e sem números. Justificação curta em 2 ou 3."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@ulusofona",
+      "url": "https://www.tiktok.com/@ulusofona/video/7450558190304939296",
+      "legenda": "Quem é mais provável de… Versão Natal",
+      "metrica": "155 gostos",
+      "data": ""
+     }
+    ],
     "fontes": [
      {
       "nome": "Metodologia de Scripting NPMedia 5.0",
@@ -8101,6 +8197,393 @@
       "url": "https://www.tiktok.com/search/video?q=comprar%20casa%20sozinha%20portugal"
      }
     ]
+   },
+   {
+    "id": "INT1",
+    "categoria": "lead",
+    "tipo": "pi",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "forte",
+    "nome": "Soft launch: a casa antes do mercado",
+    "tendencia": "Formato internacional \"Who's That? soft launch\": mostrar só um pouco e deixar a curiosidade a crescer",
+    "porqueFunciona": "Quem vê o TikTok já reconhece este formato e fica a ver até ao fim para saber \"quem é\". Dar a casa em primeira mão cria urgência e leva a pedir a visita.",
+    "adicionadoEm": "2026-11-30",
+    "copy": {
+     "titulo": "Soft launch: [Moradia] [T3] em [Localização], por [Preço] euros, antes de ir ao mercado.",
+     "subtitulo": null,
+     "corpo": [
+      "Quem é esta? Ainda não está nos portais.",
+      "Primeiro, só um pormenor: o jardim de [X] m², com [árvores de fruto].",
+      "Segundo, a sala em open space com [cozinha equipada].",
+      "Terceiro, [três] quartos, um deles suite com roupeiros embutidos.",
+      "Quarto, garagem para [dois] carros e arrumos.",
+      "E quinto, a [X] minutos de [escolas e serviços].",
+      "Esta casa só vai ser mostrada a poucas pessoas antes de ir ao mercado. Clique em \"Saber mais\" e peça a sua visita em primeira mão, sem compromisso."
+     ],
+     "textoCompleto": "Soft launch: [Moradia] [T3] em [Localização], por [Preço] euros, antes de ir ao mercado.\n\nQuem é esta? Ainda não está nos portais.\n\nPrimeiro, só um pormenor: o jardim de [X] m², com [árvores de fruto].\n\nSegundo, a sala em open space com [cozinha equipada].\n\nTerceiro, [três] quartos, um deles suite com roupeiros embutidos.\n\nQuarto, garagem para [dois] carros e arrumos.\n\nE quinto, a [X] minutos de [escolas e serviços].\n\nEsta casa só vai ser mostrada a poucas pessoas antes de ir ao mercado. Clique em \"Saber mais\" e peça a sua visita em primeira mão, sem compromisso.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "Ainda não está nos portais: [Moradia] [T3] em [Localização], [Preço] euros.",
+     "palavras": 97,
+     "limitePalavras": 110
+    },
+    "gravacao": {
+     "cena": "Começar com um plano fechado num pormenor da casa e a legenda \"Who's that?\" em texto no ecrã. Cada ponto aparece com um corte novo e o último mostra a casa inteira.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Só para casas que ainda não estão publicadas. Se já estiverem, trocar \"antes de ir ao mercado\" por \"em primeira mão\".",
+      "Rever o vídeo original antes de gravar: a mecânica foi lida das legendas.",
+      "Pontos escritos como exemplo: trocar pelos do imóvel real."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Formato novo do TikTok em que o criador mostra só um pormenor de algo, em primeira mão, e a legenda pergunta \"quem é?\". Foi o que mais cresceu na semana de 23 nov (de 20 para 281 criadores, +1305%).",
+     "sinal": "Virlo, semana de 23 nov: formato novo e o que mais sobe. Exemplos a 30 nov: @dtbleee com 19,9 mil gostos em 18 horas e @dhairyak3 com 1 milhão. Não vimos o vídeo completo (o TikTok pede sessão): a mecânica foi lida das legendas e da lista de formatos.",
+     "comoAdaptar": "Mostrar a casa aos bocadinhos, como numa primeira apresentação, antes de ir aos portais. Os 5 pontos revelam-se um a um e o último é o mais forte. Só usar \"antes do mercado\" se a casa ainda não estiver publicada."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@dtbleee",
+      "url": "https://www.tiktok.com/@dtbleee/video/7713628851095620877",
+      "legenda": "Who's that 🙊 #softlaunch #trend",
+      "metrica": "19,9 mil gostos",
+      "data": "há 18 h"
+     },
+     {
+      "plataforma": "TikTok",
+      "autor": "@dhairyak3",
+      "url": "https://www.tiktok.com/@dhairyak3/video/7710445530316393758",
+      "legenda": "Formato \"Who's that? soft launch\" (o mais gostado da pesquisa)",
+      "metrica": "1 milhão de gostos",
+      "data": "esta semana"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "Virlo, semana de 23 nov de 2026",
+      "url": "https://virlo.ai/trending-on-tiktok-this-week/2026-11-23"
+     },
+     {
+      "nome": "Pesquisa TikTok \"who's that soft launch\"",
+      "url": "https://www.tiktok.com/search/video?q=who%27s%20that%20soft%20launch"
+     }
+    ]
+   },
+   {
+    "id": "INT2",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "forte",
+    "nome": "Todos esperam pela primavera. Eu não.",
+    "tendencia": "Formato \"Huss huss huss\": todos saem à noite, menos eu",
+    "porqueFunciona": "O formato é leve e as pessoas partilham-no. O consultor mostra coragem ao contrariar a ideia de que é melhor esperar, e dá três razões para o proprietário pensar.",
+    "adicionadoEm": "2026-11-30",
+    "copy": {
+     "titulo": "Todos esperam pela primavera para vender em [Região]. Eu não.",
+     "subtitulo": null,
+     "corpo": [
+      "Olá, o meu nome é [Nome], consultor imobiliário especialista em [Região]. Muitos proprietários esperam pela primavera para vender casa. Eu aconselho a ver os números antes de decidir. Vamos por partes.",
+      "→ Primeiro: em [Região], há menos casas à venda nesta altura, por isso a sua destaca-se.",
+      "→ Segundo: quem visita casas em dezembro costuma estar mais decidido.",
+      "→ Terceiro: vender agora permite começar o ano com a casa já vendida.",
+      "Na minha opinião, esperar nem sempre é a melhor decisão. Concorda? Diga-me nos comentários."
+     ],
+     "textoCompleto": "Todos esperam pela primavera para vender em [Região]. Eu não.\n\nOlá, o meu nome é [Nome], consultor imobiliário especialista em [Região]. Muitos proprietários esperam pela primavera para vender casa. Eu aconselho a ver os números antes de decidir. Vamos por partes.\n\n→ Primeiro: em [Região], há menos casas à venda nesta altura, por isso a sua destaca-se.\n\n→ Segundo: quem visita casas em dezembro costuma estar mais decidido.\n\n→ Terceiro: vender agora permite começar o ano com a casa já vendida.\n\nNa minha opinião, esperar nem sempre é a melhor decisão. Concorda? Diga-me nos comentários.",
+     "ctaAlternativo": "Vai vender casa em [Região]? Envie-me mensagem e vemos os números da sua zona.",
+     "titulosAlternativos": "T2: Vender casa em [Região] em dezembro: porque não espero.",
+     "palavras": 92,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": "Plano frontal, sentado e com luz de ambiente. Na edição, a legenda \"Aqui toda a gente espera pela primavera. Menos eu.\" no início, como no formato.",
+     "objetivo": "Mostrar que o consultor tem opinião própria sobre o melhor momento para vender e gerar comentários.",
+     "formato": null,
+     "notas": [
+      "Confirmar com dados do concelho (n.º de casas à venda, tempo médio de venda) antes de gravar. Se não se confirmar, trocar por pontos que o consultor possa sustentar.",
+      "Segundo ponto é opinião do consultor, não dado: dizê-lo assim.",
+      "Sons virais podem não estar disponíveis em contas de empresa: confirmar antes de usar o som do formato."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Meme de TikTok com um som viral: o criador diz que toda a gente sai, menos ele, e mostra o que faz em vez disso. É um formato de contraste. Em dezembro tem muitas versões de \"está frio demais para sair\".",
+     "sinal": "Formato entre os mais usados da semana de 23 nov (Virlo). A 30 nov: @itaintokbro com 25,3 mil gostos (\"está frio demais para sair de casa\") e o vídeo mais gostado da pesquisa com 7,5 milhões. Tema fora do imobiliário, ainda sem uso em Portugal.",
+     "comoAdaptar": "Usar o contraste: toda a gente espera por janeiro ou pela primavera para vender, e o consultor mostra porque não espera. O gancho do formato fica no título e na legenda; o corpo é um branding normal, com 3 pontos de valor."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@itaintokbro",
+      "url": "https://www.tiktok.com/@itaintokbro/video/7713283733700300071",
+      "legenda": "huss huss huss, its too cold to leave the house",
+      "metrica": "25,3 mil gostos",
+      "data": "há 1 dia"
+     },
+     {
+      "plataforma": "TikTok",
+      "autor": "@cortis_bighit",
+      "url": "https://www.tiktok.com/@cortis_bighit/video/7710840541776301332",
+      "legenda": "Vídeo mais gostado da pesquisa do formato",
+      "metrica": "7,5 milhões de gostos",
+      "data": "esta semana"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "Virlo, semana de 23 nov de 2026",
+      "url": "https://virlo.ai/trending-on-tiktok-this-week/2026-11-23"
+     },
+     {
+      "nome": "Pesquisa TikTok \"everybody goes out partying except me\"",
+      "url": "https://www.tiktok.com/search/video?q=in%20this%20town%20everybody%20goes%20out%20partying%20except%20me"
+     }
+    ]
+   },
+   {
+    "id": "INT3",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "forte",
+    "nome": "Vender casa é como uma relação",
+    "tendencia": "Comparação de humor: \"imobiliário é como uma relação\" (formato internacional recorrente)",
+    "porqueFunciona": "Quem vende casa tem medo do processo. Uma comparação com algo conhecido torna-o simples, e o consultor mostra método sem usar termos técnicos.",
+    "adicionadoEm": "2026-11-30",
+    "copy": {
+     "titulo": "Vender casa em [Região] é como uma relação.",
+     "subtitulo": null,
+     "corpo": [
+      "Olá, o meu nome é [Nome], consultor imobiliário especialista em [Região]. Vender uma casa tem mais em comum com uma relação do que parece. Vamos por partes.",
+      "→ Primeiro: a honestidade. Um preço fora do mercado afasta quem se interessa, tal como uma promessa que não se cumpre.",
+      "→ Segundo: o tempo certo. Esperar demasiado pode fazer perder o interesse de quem estava a ver a casa.",
+      "→ Terceiro: a comunicação. Quem vende quer saber, semana a semana, o que está a acontecer.",
+      "Na minha opinião, uma boa venda é uma boa relação. Concorda? Diga-me nos comentários."
+     ],
+     "textoCompleto": "Vender casa em [Região] é como uma relação.\n\nOlá, o meu nome é [Nome], consultor imobiliário especialista em [Região]. Vender uma casa tem mais em comum com uma relação do que parece. Vamos por partes.\n\n→ Primeiro: a honestidade. Um preço fora do mercado afasta quem se interessa, tal como uma promessa que não se cumpre.\n\n→ Segundo: o tempo certo. Esperar demasiado pode fazer perder o interesse de quem estava a ver a casa.\n\n→ Terceiro: a comunicação. Quem vende quer saber, semana a semana, o que está a acontecer.\n\nNa minha opinião, uma boa venda é uma boa relação. Concorda? Diga-me nos comentários.",
+     "ctaAlternativo": "Conhece alguém que vai vender casa? Partilhe este vídeo com essa pessoa.",
+     "titulosAlternativos": "T2: O que vender casa e uma relação têm em comum, em [Região].",
+     "palavras": 102,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": "Plano frontal, tom bem-humorado. Na edição, \"Vender casa = relação\" no ecrã e um ícone por ponto (etiqueta de preço, relógio, telemóvel).",
+     "objetivo": "Explicar de forma simples o que faz uma boa venda e gerar comentários.",
+     "formato": null,
+     "notas": [
+      "O vídeo de referência é de julho; o formato é recorrente, mas sem sinal de subida esta semana.",
+      "Usar só o lado positivo da comparação: não gozar com clientes."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Agentes imobiliários de língua inglesa comparam o trabalho a uma relação, com humor, e os vídeos são muito partilhados. A comparação torna fácil de perceber algo que parece complicado.",
+     "sinal": "@thezeinakhoury, 30,2 mil gostos (22 jul): \"as chamadas de imobiliário são como as relações: começam bem e vão piorando\". Vídeo mais antigo, mas o formato de comparação repete-se. Sem uso conhecido em Portugal.",
+     "comoAdaptar": "Em vez do lado negativo, usar a comparação para explicar 3 coisas que vender bem e uma boa relação têm em comum: honestidade no preço, tempo certo e comunicação."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@thezeinakhoury",
+      "url": "https://www.tiktok.com/@thezeinakhoury/video/7665331462668930324",
+      "legenda": "Real estate calls are like relationships - starts hot and keeps going downhill 😂😂",
+      "metrica": "30,2 mil gostos",
+      "data": "22 jul"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "Pesquisa TikTok \"POV real estate agent skit\"",
+      "url": "https://www.tiktok.com/search/video?q=POV%20real%20estate%20agent%20skit"
+     }
+    ]
+   },
+   {
+    "id": "INT4",
+    "categoria": "lead",
+    "tipo": "pi",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "forte",
+    "nome": "Preço, prestação e entrada no ecrã",
+    "tendencia": "Casa vista de fora: o vídeo abre com três números no ecrã (preço, prestação mensal e entrada) e só depois mostra a casa",
+    "porqueFunciona": "O comprador só visita se achar que lhe cabe no bolso. Mostrar os números logo no início poupa tempo a todos e traz contactos já qualificados.",
+    "adicionadoEm": "2026-12-02",
+    "copy": {
+     "titulo": "Moradia T3 em [Localização], [Preço] euros: veja se cabe no seu orçamento.",
+     "subtitulo": null,
+     "corpo": [
+      "Prestação estimada de [X] euros por mês, com entrada de [Y] euros.",
+      "Sala e cozinha em open space, com saída direta para o jardim.",
+      "Três quartos, um deles suite com roupeiros embutidos.",
+      "Garagem fechada para dois carros, com arrumos.",
+      "E por falar em sossego, numa rua tranquila, a poucos minutos de [serviços e escolas].",
+      "Com pouca oferta a este valor, casas assim duram pouco no mercado. Clique em \"Saber mais\" e agende a sua visita, sem compromisso."
+     ],
+     "textoCompleto": "Moradia T3 em [Localização], [Preço] euros: veja se cabe no seu orçamento.\n\nPrestação estimada de [X] euros por mês, com entrada de [Y] euros.\n\nSala e cozinha em open space, com saída direta para o jardim.\n\nTrês quartos, um deles suite com roupeiros embutidos.\n\nGaragem fechada para dois carros, com arrumos.\n\nE por falar em sossego, numa rua tranquila, a poucos minutos de [serviços e escolas].\n\nCom pouca oferta a este valor, casas assim duram pouco no mercado. Clique em \"Saber mais\" e agende a sua visita, sem compromisso.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "[Preço] euros, [X] euros por mês: Moradia T3 em [Localização].",
+     "palavras": 89,
+     "limitePalavras": 110
+    },
+    "gravacao": {
+     "cena": "Plano de abertura do exterior da casa com três linhas de texto no ecrã: preço, prestação estimada por mês e entrada. Depois, percurso contínuo pela casa.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "A prestação é uma simulação: indicar as condições (prazo, taxa, entrada) no próprio vídeo e rever com o jurídico do cliente antes de gravar.",
+      "Se o cliente não puder mostrar prestação, usar só preço e entrada.",
+      "Pontos escritos como exemplo: trocar pelos do imóvel real."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Um vídeo de casas modulares nos EUA mostra a casa e, por cima, três linhas de texto: o preço, o valor da prestação por mês e a entrada. O comprador percebe logo se cabe no orçamento.",
+     "sinal": "Foi o vídeo de imobiliário mais visto da semana de 23 nov na lista da Virlo. Na página do TikTok (2 dez): 38,1 mil gostos, 1,2 milhões de visualizações e 20,2 mil partilhas. O título diz 38.500 dólares, 3.850 de entrada e 450 por mês. É um vídeo dos EUA, sem uso conhecido em Portugal.",
+     "comoAdaptar": "Pôr no ecrã, logo no início, o preço, uma prestação estimada e a entrada, e depois fazer o percurso da casa. A prestação só pode aparecer como simulação, com as condições à vista, e rever com o jurídico do cliente."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@trustedmodularhomes",
+      "url": "https://www.tiktok.com/@trustedmodularhomes/video/7711403108596845855",
+      "legenda": "Casa com preço, prestação mensal e entrada no ecrã",
+      "metrica": "38,1 mil gostos",
+      "data": "23 nov"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "Virlo, semana de 23 nov de 2026",
+      "url": "https://virlo.ai/trending-on-tiktok-this-week/2026-11-23"
+     }
+    ]
+   },
+   {
+    "id": "INT5",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "forte",
+    "nome": "Como a casa parece maior em 3 passos",
+    "tendencia": "Como fazer um quarto parecer mais minimalista: o vídeo de dicas de casa mais visto da semana",
+    "porqueFunciona": "Quem quer vender procura dicas práticas e partilha-as. O consultor ganha a confiança do proprietário antes de qualquer pedido.",
+    "adicionadoEm": "2026-12-02",
+    "copy": {
+     "titulo": "Como fazer a sua casa em [Região] parecer maior antes das visitas.",
+     "subtitulo": null,
+     "corpo": [
+      "Olá, o meu nome é [Nome], consultor imobiliário especialista em [Região]. Vou mostrar-lhe como uma casa parece maior em três passos. Vamos por partes.",
+      "→ Primeiro: tire as coisas pessoais das bancadas e das paredes. Quem visita precisa de se imaginar na casa.",
+      "→ Segundo: abra as cortinas e acenda todas as luzes. Uma casa luminosa parece mais espaçosa.",
+      "→ Terceiro: deixe cada divisão com uma só função clara. Menos móveis parecem sempre mais metros quadrados.",
+      "Na minha opinião, estes passos custam pouco e ajudam muito na primeira visita. Concorda? Diga-me nos comentários."
+     ],
+     "textoCompleto": "Como fazer a sua casa em [Região] parecer maior antes das visitas.\n\nOlá, o meu nome é [Nome], consultor imobiliário especialista em [Região]. Vou mostrar-lhe como uma casa parece maior em três passos. Vamos por partes.\n\n→ Primeiro: tire as coisas pessoais das bancadas e das paredes. Quem visita precisa de se imaginar na casa.\n\n→ Segundo: abra as cortinas e acenda todas as luzes. Uma casa luminosa parece mais espaçosa.\n\n→ Terceiro: deixe cada divisão com uma só função clara. Menos móveis parecem sempre mais metros quadrados.\n\nNa minha opinião, estes passos custam pouco e ajudam muito na primeira visita. Concorda? Diga-me nos comentários.",
+     "ctaAlternativo": "Quer que eu veja a sua casa e diga o que mudar? Envie-me mensagem.",
+     "titulosAlternativos": "T2: 3 passos para a sua casa parecer maior em [Região].",
+     "palavras": 102,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": "Plano frontal, dentro de uma sala. Cada passo aparece em texto no ecrã, com um antes e depois rápido.",
+     "objetivo": "Dar três dicas úteis a quem vai vender e mostrar o consultor como alguém que prepara a casa para a venda.",
+     "formato": null,
+     "notas": [
+      "Dicas gerais: se o cliente tiver serviço de home staging, juntar uma frase a falar dele.",
+      "Terceiro ponto é opinião do consultor, não dado: dizê-lo assim."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Um vídeo curto abre com uma promessa simples (\"vou mostrar-te como\") e dá poucas dicas diretas sobre como a casa parece mais arrumada e espaçosa.",
+     "sinal": "Foi o vídeo mais visto da semana de 23 nov no tema Casa e limpeza, segundo a Virlo: @theminimalists, 11,2 milhões de visualizações e 579 mil gostos no Instagram (confirmado em 2 dez), com a promessa \"Here's how to make a room look more minimalist\".",
+     "comoAdaptar": "O consultor promete mostrar como uma casa parece maior e mais cuidada antes das visitas, com três dicas simples e de custo baixo, e dá a sua opinião. É conteúdo útil para quem pensa vender."
+    },
+    "videos": [
+     {
+      "plataforma": "Instagram",
+      "autor": "@theminimalists",
+      "url": "https://www.instagram.com/reel/DgFrxuyBNix/",
+      "legenda": "Here's how to make a room look more minimalist",
+      "metrica": "579 mil gostos",
+      "data": "23 nov"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "Virlo, semana de 23 nov de 2026",
+      "url": "https://virlo.ai/trending-on-tiktok-this-week/2026-11-23"
+     }
+    ]
+   },
+   {
+    "id": "INT7",
+    "categoria": "lead",
+    "tipo": "pi",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "forte",
+    "nome": "Esconde-esconde na casa",
+    "tendencia": "A casa vira jogo: o consultor esconde-se nas divisões e mostra a casa enquanto o espectador o procura",
+    "porqueFunciona": "Quem se diverte a procurar o consultor vê o vídeo até ao fim, e a casa fica toda mostrada sem parecer anúncio.",
+    "adicionadoEm": "2026-12-02",
+    "copy": {
+     "titulo": "Moradia T3 em [Localização] por [Preço] euros: onde está o consultor?",
+     "subtitulo": null,
+     "corpo": [
+      "Escondo-me e vai encontrar-me enquanto vê a casa.",
+      "Primeiro, a sala em open space com cozinha totalmente equipada.",
+      "Segundo, os três quartos, um deles suite com roupeiros embutidos.",
+      "Terceiro, a casa de banho renovada, com base de duche.",
+      "Quarto, o sótão com [X] m² de arrumos.",
+      "E quinto, encontrou-me no jardim de [X] m². Clique em \"Saber mais\" e agende a sua visita, sem compromisso."
+     ],
+     "textoCompleto": "Moradia T3 em [Localização] por [Preço] euros: onde está o consultor?\n\nEscondo-me e vai encontrar-me enquanto vê a casa.\n\nPrimeiro, a sala em open space com cozinha totalmente equipada.\n\nSegundo, os três quartos, um deles suite com roupeiros embutidos.\n\nTerceiro, a casa de banho renovada, com base de duche.\n\nQuarto, o sótão com [X] m² de arrumos.\n\nE quinto, encontrou-me no jardim de [X] m². Clique em \"Saber mais\" e agende a sua visita, sem compromisso.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "Esconde-esconde na Moradia T3 em [Localização], [Preço] euros: encontre o consultor.",
+     "palavras": 76,
+     "limitePalavras": 110
+    },
+    "gravacao": {
+     "cena": "Câmara em primeira pessoa a percorrer a casa. Em cada divisão, o consultor aparece num sítio inesperado (armário, atrás da porta, sótão). No fim, aparece no jardim.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Só para casas seguras e com cantos que se prestem ao jogo.",
+      "Referência dos EUA: não encontrámos o vídeo original, os números vêm da NAR e da The Close.",
+      "Pontos escritos como exemplo: trocar pelos do imóvel real."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Uma agente da Virgínia (EUA) transforma cada anúncio num jogo de esconde-esconde e usa os cantos da casa (armários, vãos de escada, camas dobráveis) como parte da brincadeira. O primeiro vídeo chegou a cerca de 14 milhões de visualizações.",
+     "sinal": "Lisa DuBois, Virgínia (EUA): vídeos de esconde-esconde em anúncios, o primeiro com cerca de 14 milhões de visualizações (NAR, 22 abr 2026). A NAR (abril de 2026) confirma o número e descreve o formato: a agente sussurra de esconderijos da casa, como debaixo da cama ou numa cama dobrável. A The Close diz que o formato funciona quando a casa faz parte da piada. Só 16% dos agentes dos EUA usam o TikTok de forma profissional. Sem uso conhecido em Portugal.",
+     "comoAdaptar": "Gravar o percurso da casa com o consultor a esconder-se num ponto diferente em cada divisão. No fim, mostra o melhor espaço e os 4 dados. Só com casas que tenham cantos interessantes (arrumos, sótão, escadas)."
+    },
+    "videos": [],
+    "fontes": [
+     {
+      "nome": "NAR, 22 abr 2026",
+      "url": "https://www.nar.realtor/magazine/real-estate-news/how-this-agent-turned-real-estate-listings-into-a-game-of-hide-and-seek"
+     },
+     {
+      "nome": "The Close, 16 set 2026",
+      "url": "https://theclose.com/news-gen-z-tiktok-listing-skits/"
+     }
+    ]
    }
   ]
  },
@@ -8151,6 +8634,14 @@
      "comoAdaptar": "Para o proprietário que quer mudar (família que cresceu, filhos que saíram). Uma só ideia: vender e comprar com as datas combinadas."
     },
     "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@joanasantoslour",
+      "url": "https://www.tiktok.com/@joanasantoslour/video/7696965535631789345",
+      "legenda": "Vives no Algarve e precisas de vender a tua casa para comprar outra?",
+      "metrica": "133 gostos",
+      "data": ""
+     },
      {
       "plataforma": "Meta Ad Library",
       "autor": "Remax Golden Line",
@@ -8207,6 +8698,14 @@
      "comoAdaptar": "Título com preço, como pede a metodologia. O consultor usa os seus valores reais de venda para o intervalo."
     },
     "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@mafaldasimsimimobiliario",
+      "url": "https://www.tiktok.com/@mafaldasimsimimobiliario/video/7616817965467454752",
+      "legenda": "Comprar usado ou comprar em planta?",
+      "metrica": "291 gostos",
+      "data": ""
+     },
      {
       "plataforma": "Meta Ad Library",
       "autor": "João Amaral Costa",
@@ -8329,6 +8828,14 @@
     },
     "videos": [
      {
+      "plataforma": "TikTok",
+      "autor": "@joanasantoslour",
+      "url": "https://www.tiktok.com/@joanasantoslour/video/7696965535631789345",
+      "legenda": "Vives no Algarve e precisas de vender a tua casa para comprar outra?",
+      "metrica": "133 gostos",
+      "data": ""
+     },
+     {
       "plataforma": "Meta Ad Library",
       "autor": "Remax Golden Line",
       "url": "https://www.facebook.com/ads/library/?id=1179922424376535",
@@ -8389,6 +8896,14 @@
     },
     "videos": [
      {
+      "plataforma": "TikTok",
+      "autor": "@mafaldasimsimimobiliario",
+      "url": "https://www.tiktok.com/@mafaldasimsimimobiliario/video/7616817965467454752",
+      "legenda": "Comprar usado ou comprar em planta?",
+      "metrica": "291 gostos",
+      "data": ""
+     },
+     {
       "plataforma": "Meta Ad Library",
       "autor": "João Amaral Costa",
       "url": "https://www.facebook.com/ads/library/?id=1464349815519949",
@@ -8447,6 +8962,14 @@
      "comoAdaptar": "Branding com três pontos práticos e pedido de comentário. Original, sem copiar o anúncio."
     },
     "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@joanasantoslour",
+      "url": "https://www.tiktok.com/@joanasantoslour/video/7696965535631789345",
+      "legenda": "Vives no Algarve e precisas de vender a tua casa para comprar outra?",
+      "metrica": "133 gostos",
+      "data": ""
+     },
      {
       "plataforma": "Meta Ad Library",
       "autor": "Remax Golden Line",
@@ -8512,6 +9035,14 @@
     },
     "videos": [
      {
+      "plataforma": "TikTok",
+      "autor": "@mafaldasimsimimobiliario",
+      "url": "https://www.tiktok.com/@mafaldasimsimimobiliario/video/7616817965467454752",
+      "legenda": "Comprar usado ou comprar em planta?",
+      "metrica": "291 gostos",
+      "data": ""
+     },
+     {
       "plataforma": "Meta Ad Library",
       "autor": "João Amaral Costa",
       "url": "https://www.facebook.com/ads/library/?id=1464349815519949",
@@ -8575,7 +9106,16 @@
      "sinal": "Formato original da época (fim de novembro, início das luzes de Natal). Sem sinal medido nas redes.",
      "comoAdaptar": "Respostas rápidas, com uma frase de justificação em 2 ou 3. Mostra a forma de pensar do consultor sobre o mercado da zona."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@suisse.immo.vp",
+      "url": "https://www.tiktok.com/@suisse.immo.vp/video/7587127749677042966",
+      "legenda": "Cher Père Noël… (carta ao Pai Natal de uma imobiliária)",
+      "metrica": "128 gostos",
+      "data": ""
+     }
+    ],
     "fontes": [
      {
       "nome": "Metodologia de Scripting NPMedia 5.0",
@@ -8693,6 +9233,14 @@
      "comoAdaptar": "O videógrafo diz um perfil e o consultor escolhe; em 2 ou 3, uma frase sobre porquê."
     },
     "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@mafaldasimsimimobiliario",
+      "url": "https://www.tiktok.com/@mafaldasimsimimobiliario/video/7616817965467454752",
+      "legenda": "Comprar usado ou comprar em planta?",
+      "metrica": "291 gostos",
+      "data": ""
+     },
      {
       "plataforma": "Meta Ad Library",
       "autor": "João Amaral Costa",
@@ -11611,7 +12159,16 @@
      "sinal": "idealista/news (Lusa), 26 nov. Sem sinal medido nas redes nesta atualização.",
      "comoAdaptar": "Info de mercado com coragem: o número do Eurostat parece contrariar o que se sente na rua. O consultor explica porquê (média de todas as famílias, incluindo quem já pagou a casa) e dá a leitura de [Região]."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@resellpicks_",
+      "url": "https://www.tiktok.com/@resellpicks_/video/7706607279163886851",
+      "legenda": "Em Portugal, as casas fugiram aos salários, segundo o Eurostat",
+      "metrica": "34 gostos",
+      "data": ""
+     }
+    ],
     "fontes": [
      {
       "nome": "idealista/news (Lusa), 26/11/2026: Portugueses gastam em média 16,3% do salário em habitação",
@@ -11658,7 +12215,16 @@
      "sinal": "idealista/news, 26 nov. Sem sinal medido nas redes.",
      "comoAdaptar": "Lead direto para proprietários do Ribatejo e Médio Tejo: a procura vinda de Lisboa está a chegar ao concelho. Oferta: avaliação gratuita."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@luisperaltarealestate",
+      "url": "https://www.tiktok.com/@luisperaltarealestate/video/7712500919199649027",
+      "legenda": "Com um orçamento de 300 mil euros, por onde começaria a procurar casa no Oeste?",
+      "metrica": "0 gostos",
+      "data": ""
+     }
+    ],
     "fontes": [
      {
       "nome": "idealista/news, 26/11/2026: Comprar casa: procura volta-se para concelhos abaixo de 300 mil euros",
