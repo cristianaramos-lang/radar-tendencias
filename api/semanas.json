@@ -144,8 +144,21 @@
      "sinal": "Notícia do idealista de hoje, lida na fonte. Sem sinal medido nas redes.",
      "comoAdaptar": "Gancho do dado da semana no título; os pontos seguem o layout da casa."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "Meta Ad Library",
+      "autor": "@Marisa Alves Imobiliário",
+      "url": "https://www.facebook.com/ads/library/?id=1679510303274506",
+      "legenda": "Anúncio ativo desde 9 jul 2026: vender sem placas nem anúncios, cruzando compradores com o imóvel",
+      "metrica": "anúncio ativo (15 dez)",
+      "data": "desde 9 jul 2026"
+     }
+    ],
     "fontes": [
+     {
+      "nome": "Meta Ad Library, @Marisa Alves Imobiliário, desde 9 jul 2026",
+      "url": "https://www.facebook.com/ads/library/?id=1679510303274506"
+     },
      {
       "nome": "idealista, 14/12/2026: Casas à venda com desconto: só 10% da oferta reduziu o preço",
       "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/14/79471-apenas-1-em-cada-10-casas-a-venda-em-portugal-tem-desconto-no-preco"
@@ -201,8 +214,21 @@
      "sinal": "Diário Imobiliário, 11 dez. Sem sinal medido nas redes.",
      "comoAdaptar": "O gancho é a distância à cidade e o preço; os pontos mostram o que se ganha em espaço."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "Meta Ad Library",
+      "autor": "@Sofia Matazova",
+      "url": "https://www.facebook.com/ads/library/?id=1516665636933394",
+      "legenda": "Anúncio ativo desde 31 ago 2026: um vídeo bonito não vende uma casa, vende o conhecimento da zona",
+      "metrica": "anúncio ativo (15 dez)",
+      "data": "desde 31 ago 2026"
+     }
+    ],
     "fontes": [
+     {
+      "nome": "Meta Ad Library, @Sofia Matazova, desde 31 ago 2026",
+      "url": "https://www.facebook.com/ads/library/?id=1516665636933394"
+     },
      {
       "nome": "Diário Imobiliário, 11/12/2026: Procura de habitação desloca-se para a periferia de Lisboa e preços disparam na Margem Sul",
       "url": "https://www.diarioimobiliario.pt/Procura-de-habitacao-desloca-se-para-a-periferia-de-Lisboa-e-precos-disparam-na-Margem-Sul"
@@ -845,6 +871,14 @@
      },
      {
       "plataforma": "Instagram",
+      "autor": "@erasacavem",
+      "url": "https://www.instagram.com/p/DgzuAC0ozSU/",
+      "legenda": "Com o final do ano a chegar, é hora de pensar no próximo capítulo (comprar, vender ou arrendar)",
+      "metrica": "publicação de 11 dez 2026",
+      "data": "há 4 dias"
+     },
+     {
+      "plataforma": "Instagram",
       "autor": "@rafafinancas.pt",
       "url": "https://www.instagram.com/p/DWrqKXaDa-C/",
       "legenda": "O teu banco espera que nunca aprendas isto. Um crédito habitação a 30 anos não significa 30 anos.",
@@ -861,6 +895,10 @@
      }
     ],
     "fontes": [
+     {
+      "nome": "Instagram, @erasacavem, há 4 dias",
+      "url": "https://www.instagram.com/p/DgzuAC0ozSU/"
+     },
      {
       "nome": "TikTok, @brunomartinspt, 16 nov 2026",
       "url": "https://www.tiktok.com/@brunomartinspt/video/7708792639616781601"
