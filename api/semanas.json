@@ -2111,6 +2111,212 @@
       "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/14/79471-apenas-1-em-cada-10-casas-a-venda-em-portugal-tem-desconto-no-preco"
      }
     ]
+   },
+   {
+    "id": "INT-BD1",
+    "categoria": "branding",
+    "tipo": "dinamica",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "novo",
+    "nome": "Casa tal como está vs. casa preparada",
+    "tendencia": "Formato de moda \"Wearing vs Styling\": a mesma coisa, antes e depois, com corte na batida",
+    "porqueFunciona": "O antes e depois prende até ao fim e o formato já é conhecido. Mostra ao proprietário o valor de preparar a casa, sem prometer prazos nem preços.",
+    "adicionadoEm": "2026-12-15",
+    "copy": {
+     "titulo": "[Nome], a mesma casa, duas fotografias",
+     "subtitulo": null,
+     "corpo": [
+      "Casa tal como está. Luzes apagadas, tudo à vista.",
+      "Casa preparada. Luz acesa, bancadas livres, uma planta na sala.",
+      "Não gastou nada em obras. Mudou só o que se vê.",
+      "Quem vê o anúncio decide em segundos.",
+      "Quer saber o que preparar na sua casa? Escreva-me \"casa\" nos comentários."
+     ],
+     "textoCompleto": "[Nome], a mesma casa, duas fotografias\n\nCasa tal como está. Luzes apagadas, tudo à vista.\n\nCasa preparada. Luz acesa, bancadas livres, uma planta na sala.\n\nNão gastou nada em obras. Mudou só o que se vê.\n\nQuem vê o anúncio decide em segundos.\n\nQuer saber o que preparar na sua casa? Escreva-me \"casa\" nos comentários.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "Versão sem música: voz do consultor a descrever cada mudança.",
+     "palavras": 55,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": "Plano fixo na mesma divisão. Texto \"Casa tal como está\" no primeiro plano e \"Casa preparada\" no segundo, com corte na batida do som original do formato. Mostrar as mesmas coisas mudadas, à vista.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Não prometer prazo de venda nem preço. Só mostrar o efeito na apresentação.",
+      "Rever o vídeo original do formato antes de gravar."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Mostra-se uma peça simples com o texto \"Wearing\" e, no corte da música, a mesma peça já trabalhada com o texto \"Styling\". Vem da moda e passou a ser usado por todo o tipo de negócio local.",
+     "sinal": "Virlo, 15 dez: 997 vídeos, 258,7 milhões de visualizações, mas já em queda (24 criadores na última semana contra 112 na anterior). Exemplo em Portugal: @ritaa.vibes com 12,3 mil gostos. Está atrasado: só vale a pena se encaixar bem.",
+     "comoAdaptar": "O mesmo imóvel mostrado duas vezes: tal como está e com pequenos arranjos (luz, arrumação, uma planta). Serve para explicar o que se pode fazer sem obras antes de fotografar."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@ritaa.vibes",
+      "url": "https://www.tiktok.com/@ritaa.vibes/video/7716175638251441447",
+      "legenda": "wearing vs styling #outfit #styling #trend",
+      "metrica": "12,3 mil gostos (15 dez)",
+      "data": "6 dez 2026"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "TikTok, @ritaa.vibes, 6 dez 2026",
+      "url": "https://www.tiktok.com/@ritaa.vibes/video/7716175638251441447"
+     },
+     {
+      "nome": "Virlo, tendências de dezembro de 2026",
+      "url": "https://virlo.ai/trends/2026-12"
+     },
+     {
+      "nome": "Pesquisa TikTok \"wearing vs styling\"",
+      "url": "https://www.tiktok.com/search/video?q=wearing%20vs%20styling"
+     }
+    ]
+   },
+   {
+    "id": "INT-BE1",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "novo",
+    "nome": "O meu 2026, mês a mês",
+    "tendencia": "Resumos do ano \"janeiro a dezembro\" em montagem rápida, a começar pelos últimos dias de dezembro",
+    "porqueFunciona": "Cria proximidade e prova social no fim do ano, quando toda a gente está a olhar para trás. Mostra trabalho real em vez de promessas.",
+    "adicionadoEm": "2026-12-15",
+    "copy": {
+     "titulo": "[Nome]: o meu 2026 em 12 meses",
+     "subtitulo": null,
+     "corpo": [
+      "Janeiro: [primeira angariação do ano].",
+      "Fevereiro: [uma visita que correu bem].",
+      "Março, abril, maio: [momentos reais de clientes].",
+      "Junho a setembro: [obras, chaves, sorrisos].",
+      "Outubro a dezembro: [escrituras e agradecimentos].",
+      "Obrigado a quem confiou em mim. Em 2027, vamos a mais casas. Se a sua é uma delas, escreva-me."
+     ],
+     "textoCompleto": "[Nome]: o meu 2026 em 12 meses\n\nJaneiro: [primeira angariação do ano].\n\nFevereiro: [uma visita que correu bem].\n\nMarço, abril, maio: [momentos reais de clientes].\n\nJunho a setembro: [obras, chaves, sorrisos].\n\nOutubro a dezembro: [escrituras e agradecimentos].\n\nObrigado a quem confiou em mim. Em 2027, vamos a mais casas. Se a sua é uma delas, escreva-me.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "Versão mais curta: só 6 meses, dois por plano.",
+     "palavras": 56,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": "Um plano de 2 a 3 segundos por mês, com o nome do mês escrito no ecrã. Usar imagens reais do telemóvel ou da gravação. Música a subir até dezembro.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Usar só momentos reais e autorizados pelos clientes.",
+      "Não dizer números de vendas a menos que sejam verificáveis."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Montagem de um plano por mês, com o nome do mês no ecrã e música a subir. Em dezembro enche o TikTok com resumos pessoais e de marcas.",
+     "sinal": "TikTok a 15 dez: a pesquisa \"2026 recap month by month\" dá centenas de vídeos; o da @newclassic_7 tem 9267 gostos. O MEAN CEO aponta os resumos do ano como formato reutilizável por negócios.",
+     "comoAdaptar": "Um resumo do ano do consultor: um momento real por mês (uma entrega de chaves, uma angariação, um cliente a assinar). Fala de confiança e de resultados sem números inventados."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@newclassic_7",
+      "url": "https://www.tiktok.com/@newclassic_7/video/7716595671989505332",
+      "legenda": "Resumo de 2026, de janeiro a dezembro",
+      "metrica": "9267 gostos (15 dez)",
+      "data": "dez 2026"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "TikTok, @newclassic_7, dez 2026",
+      "url": "https://www.tiktok.com/@newclassic_7/video/7716595671989505332"
+     },
+     {
+      "nome": "Blog MEAN CEO, tendências de dezembro de 2026",
+      "url": "https://blog.mean.ceo/tiktok-trends-december-2026/"
+     },
+     {
+      "nome": "Pesquisa TikTok \"2026 recap month by month\"",
+      "url": "https://www.tiktok.com/search/video?q=2026%20recap%20month%20by%20month"
+     }
+    ]
+   },
+   {
+    "id": "INT-BD2",
+    "categoria": "branding",
+    "tipo": "dinamica",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "novo",
+    "nome": "Casa a 0%, casa a 100%",
+    "tendencia": "Formato de transformação com barra de carregamento: de 0% a 100% na mesma imagem",
+    "porqueFunciona": "A barra de carregamento dá razão para ver até ao fim e a checklist ajuda o proprietário a perceber o que fazer antes do anúncio.",
+    "adicionadoEm": "2026-12-15",
+    "copy": {
+     "titulo": "[Nome], preparar a casa de 0 a 100%",
+     "subtitulo": null,
+     "corpo": [
+      "0%: casa como a vivemos.",
+      "25%: arrumar o que está à vista.",
+      "50%: luz natural e janelas abertas.",
+      "75%: um toque de cor e uma planta.",
+      "100%: pronta para as fotografias.",
+      "Quer a checklist completa? Escreva-me \"checklist\" nos comentários."
+     ],
+     "textoCompleto": "[Nome], preparar a casa de 0 a 100%\n\n0%: casa como a vivemos.\n\n25%: arrumar o que está à vista.\n\n50%: luz natural e janelas abertas.\n\n75%: um toque de cor e uma planta.\n\n100%: pronta para as fotografias.\n\nQuer a checklist completa? Escreva-me \"checklist\" nos comentários.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "Versão com 3 passos: 0%, 50% e 100%.",
+     "palavras": 47,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": "Plano fixo da mesma sala. A percentagem aparece no canto e sobe a cada corte. A cada passo, mostrar a acção feita.",
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Formato já a perder força: ligar a algo útil (checklist) para compensar.",
+      "Não prometer resultados de venda."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Aparece uma percentagem no ecrã, que sobe enquanto a pessoa ou o objecto se transforma. Veio da maquilhagem e do fitness e é usado para mostrar preparação.",
+     "sinal": "Virlo, 15 dez: 923 vídeos de 897 criadores, em fase de arquivo (já passou o pico). Exemplo no TikTok: @deborahallal, \"0% vs 100%\" com 391 gostos.",
+     "comoAdaptar": "Uma casa a ser preparada para fotografar, com a percentagem a subir a cada tarefa feita (limpar, arrumar, luz, fotografar). Funciona como checklist visual para proprietários."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@deborahallal",
+      "url": "https://www.tiktok.com/@deborahallal/video/7697139816583990549",
+      "legenda": "0% vs 100%",
+      "metrica": "391 gostos (15 dez)",
+      "data": "16 out 2026"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "TikTok, @deborahallal, 16 out 2026",
+      "url": "https://www.tiktok.com/@deborahallal/video/7697139816583990549"
+     },
+     {
+      "nome": "Virlo, tendências de dezembro de 2026",
+      "url": "https://virlo.ai/trends/2026-12"
+     },
+     {
+      "nome": "Pesquisa TikTok \"0 to 100 loading transformation\"",
+      "url": "https://www.tiktok.com/search/video?q=0%20to%20100%20loading%20transformation"
+     }
+    ]
    }
   ]
  },
