@@ -296,7 +296,6 @@ a.media:focus-visible{outline:3px solid var(--blue);outline-offset:-3px}
     <select id="wsel"></select>
     <button class="nav" id="next" aria-label="Semana seguinte">&#8250;</button>
   </div>
-  <button class="chip" data-f="all" aria-pressed="true">Todos</button>
   <button class="chip" data-f="BE" aria-pressed="false">Branding</button>
   <button class="chip" data-f="BD" aria-pressed="false">Dinâmicas</button>
   <span class="count" id="count"></span>
@@ -596,7 +595,7 @@ if(WEEKS.length) abrirSemana(i0,false);
 document.addEventListener("click",function(e){
   var tb=e.target.closest(".tab"); if(tb){TEMA=tb.getAttribute("data-tema"); var k=WI; if(!doTema(WEEKS[k]).length) k=ultimaComItens(); abrirSemana(k,true); return}
   if(e.target.id==="irnacional"){REGIAO="nacional";abrirSemana(WI,true);return}
-  var c=e.target.closest(".chip"); if(c){filtrar(c.getAttribute("data-f"));return}
+  var c=e.target.closest(".chip"); if(c){filtrar(c.getAttribute("aria-pressed")==="true"?"all":c.getAttribute("data-f"));return}
   var cp=e.target.closest("[data-copy]"); if(cp){copiar(cp.getAttribute("data-copy"),cp);return}
   var b=e.target.closest("[data-more]");
   if(b){var cd=b.getAttribute("data-more"), m=document.getElementById("more-"+cd), open=m.hidden; m.hidden=!open; var ar=b.closest("article"), rb=ar.querySelector(".acts [data-more]"); if(rb) rb.setAttribute("aria-expanded",open?"true":"false"); if(open) m.scrollTop=0;}
