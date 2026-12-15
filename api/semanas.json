@@ -2372,26 +2372,31 @@
      "titulo": "Baixar o preço da casa em [Região]: sim ou não?",
      "subtitulo": "Respondo em 3 segundos",
      "corpo": [
-      "Segundo o idealista, só 1 em 10 casas baixou o preço.",
-      "→ Um mês, poucas visitas? Sim.",
-      "→ Muitas visitas, zero propostas? Não: mude as fotografias.",
-      "→ Propostas abaixo do pedido? Ainda não: negoceie primeiro.",
-      "A minha opinião: baixar à primeira dúvida é desistir cedo.",
-      "E o senhor, baixava ou esperava? Diga-me nos comentários."
+      "(Os dois lado a lado. Na edição, etiqueta fixa sobre cada um: CONSULTOR e COMPRADOR. O videógrafo lê cada cenário e cada um responde, rápido.)",
+      "Videógrafo: Segundo o idealista, só 1 em 10 casas baixou o preço.",
+      "→ “Um mês no mercado, poucas visitas.”",
+      "Consultor: Reveja o preço.",
+      "Comprador: Eu nem fui ver. Achei caro.",
+      "→ “Muitas visitas, nenhuma proposta.”",
+      "Consultor: Não mexa no preço. Mude as fotografias.",
+      "→ “Propostas abaixo do pedido.”",
+      "Consultor: Ainda não baixe. Negoceie.",
+      "Comprador: Proposta baixa é o início da conversa.",
+      "(O consultor vira-se para a câmara.)",
+      "Consultor: Baixava à primeira dúvida? Diga-me nos comentários."
      ],
-     "textoCompleto": "Baixar o preço da casa em [Região]: sim ou não?\n\nRespondo em 3 segundos\n\nSegundo o idealista, só 1 em 10 casas baixou o preço.\n\n→ Um mês, poucas visitas? Sim.\n\n→ Muitas visitas, zero propostas? Não: mude as fotografias.\n\n→ Propostas abaixo do pedido? Ainda não: negoceie primeiro.\n\nA minha opinião: baixar à primeira dúvida é desistir cedo.\n\nE o senhor, baixava ou esperava? Diga-me nos comentários.",
+     "textoCompleto": "Baixar o preço da casa em [Região]: sim ou não?\n\nRespondo em 3 segundos\n\n(Os dois lado a lado. Na edição, etiqueta fixa sobre cada um: CONSULTOR e COMPRADOR. O videógrafo lê cada cenário e cada um responde, rápido.)\n\nVideógrafo: Segundo o idealista, só 1 em 10 casas baixou o preço.\n\n→ “Um mês no mercado, poucas visitas.”\n\nConsultor: Reveja o preço.\n\nComprador: Eu nem fui ver. Achei caro.\n\n→ “Muitas visitas, nenhuma proposta.”\n\nConsultor: Não mexa no preço. Mude as fotografias.\n\n→ “Propostas abaixo do pedido.”\n\nConsultor: Ainda não baixe. Negoceie.\n\nComprador: Proposta baixa é o início da conversa.\n\n(O consultor vira-se para a câmara.)\n\nConsultor: Baixava à primeira dúvida? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão a preto e branco, com a placa a cores só no último cenário.",
-     "palavras": 65,
+     "titulosAlternativos": null,
+     "palavras": 73,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Fundo neutro, consultor de pé com duas placas na mão, \"SIM\" (verde) e \"NÃO\" (vermelha). Lê cada cenário em texto no ecrã e levanta a placa de imediato, antes de justificar numa frase. Energia rápida, sem decorar. Referência de formato: vídeo de \"centro ou periferia\" do @samuelcosta_consultor (link nos vídeos de referência).",
+     "cena": null,
      "objetivo": null,
      "formato": null,
      "notas": [
-      "Não prometer prazos nem preços.",
-      "Dinâmica \"Isto ou aquilo\": o valor está na justificação de cada resposta."
+      "Não prometer prazos nem preços."
      ]
     },
     "textoLegal": null,
@@ -2433,20 +2438,25 @@
      "titulo": "Senhorios de [Região]: 2027 começa com dúvidas",
      "subtitulo": "Digo o que se sabe e o que ninguém sabe",
      "corpo": [
-      "Sou [Nome], consultor em [Região].",
-      "Sabe-se: segundo o ECO, está em causa o fim da taxa de 10% no IRS das rendas.",
-      "Ninguém sabe: quando a reforma do arrendamento chega à especialidade.",
-      "A minha opinião: decidir às cegas é o pior que um senhorio pode fazer.",
-      "Fale primeiro com o contabilista. Concorda ou decidiria já? Diga-me nos comentários."
+      "(Vídeo a preto e branco. Num café, o colega, senhorio, mexe no telemóvel.)",
+      "Colega: Vou esperar para ver o que acontece em 2027.",
+      "Consultor: Sabe-se uma coisa: segundo o ECO, está em causa o fim da taxa de 10% no IRS das rendas. (Toca na câmara e o vídeo passa a cores.)",
+      "Colega: E a lei do arrendamento?",
+      "Consultor: Ninguém sabe quando chega à especialidade.",
+      "(O consultor vira-se para a câmara, voz baixa.)",
+      "Consultor: Esperar às cegas não é estratégia.",
+      "(Corte para os dois.)",
+      "Colega: Então o que faço?",
+      "Consultor: Falar primeiro com o contabilista. E o senhor, esperava? Diga-me nos comentários."
      ],
-     "textoCompleto": "Senhorios de [Região]: 2027 começa com dúvidas\n\nDigo o que se sabe e o que ninguém sabe\n\nSou [Nome], consultor em [Região].\n\nSabe-se: segundo o ECO, está em causa o fim da taxa de 10% no IRS das rendas.\n\nNinguém sabe: quando a reforma do arrendamento chega à especialidade.\n\nA minha opinião: decidir às cegas é o pior que um senhorio pode fazer.\n\nFale primeiro com o contabilista. Concorda ou decidiria já? Diga-me nos comentários.",
+     "textoCompleto": "Senhorios de [Região]: 2027 começa com dúvidas\n\nDigo o que se sabe e o que ninguém sabe\n\n(Vídeo a preto e branco. Num café, o colega, senhorio, mexe no telemóvel.)\n\nColega: Vou esperar para ver o que acontece em 2027.\n\nConsultor: Sabe-se uma coisa: segundo o ECO, está em causa o fim da taxa de 10% no IRS das rendas. (Toca na câmara e o vídeo passa a cores.)\n\nColega: E a lei do arrendamento?\n\nConsultor: Ninguém sabe quando chega à especialidade.\n\n(O consultor vira-se para a câmara, voz baixa.)\n\nConsultor: Esperar às cegas não é estratégia.\n\n(Corte para os dois.)\n\nColega: Então o que faço?\n\nConsultor: Falar primeiro com o contabilista. E o senhor, esperava? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com a pergunta \"Renova o contrato ou vende?\" no início.",
-     "palavras": 75,
+     "titulosAlternativos": null,
+     "palavras": 78,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "O vídeo começa a preto e branco, com o consultor parado, a olhar para a câmara e o texto \"2027?\" no ecrã. Na frase \"Sabe-se\", toca na câmara e o vídeo passa a cores. Plano médio, num local reconhecível de [Região].",
+     "cena": null,
      "objetivo": null,
      "formato": null,
      "notas": [
@@ -2484,26 +2494,28 @@
      "titulo": "A casa parada há [X] meses em [Região]",
      "subtitulo": "Vendi-a. Eis o que mudei",
      "corpo": [
-      "Sou [Nome], consultor em [Região].",
-      "Estava há [X] meses no mercado por [preço] euros.",
-      "Os proprietários queriam baixar o preço.",
-      "Mudei três coisas: [as fotografias], [a forma de a mostrar] e [a quem a mostrei].",
-      "Vendi-a por [valor] euros em [X] semanas.",
-      "Já teve uma casa assim? Conte-me nos comentários."
+      "(Freeze frame a preto e branco no anúncio antigo, com o texto «[X] meses à venda» no ecrã.)",
+      "Colega: Pedro, há [X] meses que a minha casa não vende. Vou baixar o preço.",
+      "Consultor: Antes de baixar, mudei três coisas: [as fotografias], [a forma de a mostrar] e [a quem a mostrei].",
+      "(Plano da placa «Vendido». Consultor toca na placa e o vídeo passa a cores.)",
+      "Consultor: Vendida por [valor] euros, em [X] semanas.",
+      "Colega: E eu a pensar em baixar…",
+      "(O consultor olha para a câmara.)",
+      "Consultor: Já teve uma casa parada assim? Conte-me nos comentários."
      ],
-     "textoCompleto": "A casa parada há [X] meses em [Região]\n\nVendi-a. Eis o que mudei\n\nSou [Nome], consultor em [Região].\n\nEstava há [X] meses no mercado por [preço] euros.\n\nOs proprietários queriam baixar o preço.\n\nMudei três coisas: [as fotografias], [a forma de a mostrar] e [a quem a mostrei].\n\nVendi-a por [valor] euros em [X] semanas.\n\nJá teve uma casa assim? Conte-me nos comentários.",
+     "textoCompleto": "A casa parada há [X] meses em [Região]\n\nVendi-a. Eis o que mudei\n\n(Freeze frame a preto e branco no anúncio antigo, com o texto «[X] meses à venda» no ecrã.)\n\nColega: Pedro, há [X] meses que a minha casa não vende. Vou baixar o preço.\n\nConsultor: Antes de baixar, mudei três coisas: [as fotografias], [a forma de a mostrar] e [a quem a mostrei].\n\n(Plano da placa «Vendido». Consultor toca na placa e o vídeo passa a cores.)\n\nConsultor: Vendida por [valor] euros, em [X] semanas.\n\nColega: E eu a pensar em baixar…\n\n(O consultor olha para a câmara.)\n\nConsultor: Já teve uma casa parada assim? Conte-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com antes e depois das fotografias lado a lado.",
-     "palavras": 63,
+     "titulosAlternativos": null,
+     "palavras": 67,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "O vídeo começa a preto e branco, com o anúncio antigo no ecrã. Na frase \"Mudei três coisas\", o consultor toca na câmara e o vídeo passa a cores. No fim, plano da placa de \"Vendido\" à porta do imóvel.",
+     "cena": null,
      "objetivo": null,
      "formato": null,
      "notas": [
-      "Só gravar com um caso real e com autorização dos proprietários.",
-      "Todos os números entre parênteses retos têm de ser os do caso real. Nunca inventar."
+      "Só gravar com um caso real e autorização dos proprietários.",
+      "Todos os números entre parênteses retos são do caso real. Nunca inventar."
      ]
     },
     "textoLegal": null,
@@ -2553,25 +2565,25 @@
      "titulo": "Em [Região], o que realmente vende uma casa",
      "subtitulo": "Não é o vídeo bonito",
      "corpo": [
-      "Sou [Nome], consultor em [Região].",
-      "Uma casa vende-se por três coisas.",
-      "Conhecer a zona: quem procura e quanto paga.",
-      "Uma estratégia feita para este imóvel, não para todos.",
-      "Contactos que encontram o comprador certo.",
-      "O vídeo bonito só ajuda. Concorda ou acha que não é bem assim? Diga-me nos comentários."
+      "(Gancho: a frase «Um vídeo bonito vende casas?» aparece pequena e o consultor expande-a com os dedos, como num zoom, até ocupar o ecrã. Depois risca «vende» e escreve «ajuda».)",
+      "Colega: Contratei-o por causa do seu vídeo bonito.",
+      "Consultor: Obrigado. Mas o vídeo só ajuda.",
+      "(Aparece uma palavra no ecrã por cada ponto: ZONA, ESTRATÉGIA, REDE.)",
+      "Consultor: Uma casa vende-se por três coisas. Conhecer a zona. Uma estratégia feita para este imóvel. E contactos que encontram o comprador certo.",
+      "Colega: Então o vídeo é só o final?",
+      "Consultor: Concorda ou acha que não é bem assim? Diga-me nos comentários."
      ],
-     "textoCompleto": "Em [Região], o que realmente vende uma casa\n\nNão é o vídeo bonito\n\nSou [Nome], consultor em [Região].\n\nUma casa vende-se por três coisas.\n\nConhecer a zona: quem procura e quanto paga.\n\nUma estratégia feita para este imóvel, não para todos.\n\nContactos que encontram o comprador certo.\n\nO vídeo bonito só ajuda. Concorda ou acha que não é bem assim? Diga-me nos comentários.",
+     "textoCompleto": "Em [Região], o que realmente vende uma casa\n\nNão é o vídeo bonito\n\n(Gancho: a frase «Um vídeo bonito vende casas?» aparece pequena e o consultor expande-a com os dedos, como num zoom, até ocupar o ecrã. Depois risca «vende» e escreve «ajuda».)\n\nColega: Contratei-o por causa do seu vídeo bonito.\n\nConsultor: Obrigado. Mas o vídeo só ajuda.\n\n(Aparece uma palavra no ecrã por cada ponto: ZONA, ESTRATÉGIA, REDE.)\n\nConsultor: Uma casa vende-se por três coisas. Conhecer a zona. Uma estratégia feita para este imóvel. E contactos que encontram o comprador certo.\n\nColega: Então o vídeo é só o final?\n\nConsultor: Concorda ou acha que não é bem assim? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão a preto e branco, que fica a cores no terceiro ponto.",
-     "palavras": 63,
+     "titulosAlternativos": null,
+     "palavras": 66,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Plano fixo à porta de uma casa. Gancho visual (trend do texto a crescer): a frase \"Um vídeo bonito vende casas?\" aparece pequena e o consultor expande-a com os dedos até ocupar o ecrã; depois risca \"vende\" e escreve \"ajuda\". Cada um dos três pontos entra como cartão com uma palavra: ZONA, ESTRATÉGIA, REDE.",
+     "cena": null,
      "objetivo": null,
      "formato": null,
      "notas": [
-      "Não prometer resultados.",
       "Opinião do consultor é o cunho do vídeo: manter."
      ]
     },
@@ -2622,26 +2634,29 @@
      "titulo": "Fechava negócio? [Apartamento] [T3] em [Região]",
      "subtitulo": "Digo-lhe o que gosto e o que não gosto",
      "corpo": [
-      "Gosto: a sala em open space com janelas de alto a baixo.",
-      "Gosto: a cozinha equipada, com lavandaria separada.",
-      "Gosto: três quartos, um em suite.",
-      "Não gosto: [o ruído da rua / o piso sem elevador].",
-      "Preço: [Preço] euros.",
-      "E o senhor, fechava negócio? Diga-me nos comentários."
+      "(Visita ao imóvel, de telemóvel. Em cada divisão, «Gosto» a verde ou «Não gosto» a vermelho no ecrã.)",
+      "Consultor: Gosto: a sala em open space com janelas de alto a baixo.",
+      "Colega: E a cozinha?",
+      "Consultor: Gosto: equipada, com lavandaria separada. Gosto: três quartos, um em suite.",
+      "Colega: E o que não gostas?",
+      "Consultor: Não gosto: [o ruído da rua / o piso sem elevador].",
+      "(Plano da etiqueta com o preço.)",
+      "Consultor: [Preço] euros.",
+      "(Colega e consultor viram-se juntos para a câmara.)",
+      "Colega: Fechava negócio? Diga-nos nos comentários."
      ],
-     "textoCompleto": "Fechava negócio? [Apartamento] [T3] em [Região]\n\nDigo-lhe o que gosto e o que não gosto\n\nGosto: a sala em open space com janelas de alto a baixo.\n\nGosto: a cozinha equipada, com lavandaria separada.\n\nGosto: três quartos, um em suite.\n\nNão gosto: [o ruído da rua / o piso sem elevador].\n\nPreço: [Preço] euros.\n\nE o senhor, fechava negócio? Diga-me nos comentários.",
+     "textoCompleto": "Fechava negócio? [Apartamento] [T3] em [Região]\n\nDigo-lhe o que gosto e o que não gosto\n\n(Visita ao imóvel, de telemóvel. Em cada divisão, «Gosto» a verde ou «Não gosto» a vermelho no ecrã.)\n\nConsultor: Gosto: a sala em open space com janelas de alto a baixo.\n\nColega: E a cozinha?\n\nConsultor: Gosto: equipada, com lavandaria separada. Gosto: três quartos, um em suite.\n\nColega: E o que não gostas?\n\nConsultor: Não gosto: [o ruído da rua / o piso sem elevador].\n\n(Plano da etiqueta com o preço.)\n\nConsultor: [Preço] euros.\n\n(Colega e consultor viram-se juntos para a câmara.)\n\nColega: Fechava negócio? Diga-nos nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com só dois pontos a favor e um contra.",
-     "palavras": 61,
+     "titulosAlternativos": null,
+     "palavras": 63,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Visita rápida, uma divisão por plano, de telemóvel e com energia natural. No ecrã, \"Gosto\" a verde ou \"Não gosto\" a vermelho em cada plano. No último plano, consultor de frente a perguntar. Referência de formato: TikTok do @lucasvsconsultor (nos vídeos de referência).",
+     "cena": null,
      "objetivo": null,
      "formato": null,
      "notas": [
-      "Dizer sempre um ponto fraco real do imóvel: é o que dá coragem e credibilidade.",
-      "Trocar os exemplos pelos dados do imóvel."
+      "Dizer sempre um ponto fraco real do imóvel: é o que dá coragem e credibilidade."
      ]
     },
     "textoLegal": null,
@@ -2687,21 +2702,22 @@
      "titulo": "Crédito habitação em [Região]: 90 mil mudaram em 2025",
      "subtitulo": "Em 2023 tinham sido quase 180 mil",
      "corpo": [
-      "Sou [Nome], intermediário de crédito em [Região].",
-      "Segundo o Banco de Portugal, cerca de 90 mil pessoas renegociaram ou transferiram o crédito em 2025.",
-      "Renegociar é mudar as condições no mesmo banco.",
-      "Transferir é mudar de banco.",
-      "A minha opinião: o erro é nem olhar para o contrato.",
-      "Já olhou para o seu? Diga-me nos comentários."
+      "(Vídeo a preto e branco. Enquanto o consultor diz o título, aparece «90 mil» pequeno no ecrã. Ele afasta o polegar e o indicador como num zoom e o número cresce ao ritmo do gesto, ficando em tamanho final na frase seguinte.)",
+      "Consultor: Segundo o Banco de Portugal, cerca de 90 mil pessoas renegociaram ou transferiram o crédito à habitação em 2025. (O vídeo passa a cores.)",
+      "Colega: E há diferença?",
+      "Consultor: Renegociar é mudar as condições no mesmo banco. Transferir é mudar de banco.",
+      "Colega: Eu nunca olhei para o meu contrato.",
+      "(O consultor olha para a câmara.)",
+      "Consultor: Esse é o erro. E o senhor, já olhou para o seu? Diga-me nos comentários."
      ],
-     "textoCompleto": "Crédito habitação em [Região]: 90 mil mudaram em 2025\n\nEm 2023 tinham sido quase 180 mil\n\nSou [Nome], intermediário de crédito em [Região].\n\nSegundo o Banco de Portugal, cerca de 90 mil pessoas renegociaram ou transferiram o crédito em 2025.\n\nRenegociar é mudar as condições no mesmo banco.\n\nTransferir é mudar de banco.\n\nA minha opinião: o erro é nem olhar para o contrato.\n\nJá olhou para o seu? Diga-me nos comentários.",
+     "textoCompleto": "Crédito habitação em [Região]: 90 mil mudaram em 2025\n\nEm 2023 tinham sido quase 180 mil\n\n(Vídeo a preto e branco. Enquanto o consultor diz o título, aparece «90 mil» pequeno no ecrã. Ele afasta o polegar e o indicador como num zoom e o número cresce ao ritmo do gesto, ficando em tamanho final na frase seguinte.)\n\nConsultor: Segundo o Banco de Portugal, cerca de 90 mil pessoas renegociaram ou transferiram o crédito à habitação em 2025. (O vídeo passa a cores.)\n\nColega: E há diferença?\n\nConsultor: Renegociar é mudar as condições no mesmo banco. Transferir é mudar de banco.\n\nColega: Eu nunca olhei para o meu contrato.\n\n(O consultor olha para a câmara.)\n\nConsultor: Esse é o erro. E o senhor, já olhou para o seu? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão só com o primeiro dado e a pergunta final.",
-     "palavras": 72,
+     "titulosAlternativos": null,
+     "palavras": 73,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Vídeo a preto e branco com o número \"90 mil\" pequeno no ecrã. Gancho visual (trend do texto a crescer): o consultor abre os dedos e o número cresce até ocupar o ecrã, e o vídeo passa a cores. Depois, duas palavras em cartão: RENEGOCIAR e TRANSFERIR.",
+     "cena": null,
      "objetivo": null,
      "formato": null,
      "notas": [
@@ -2739,20 +2755,22 @@
      "titulo": "[Região]: a prestação do crédito mudou em dezembro?",
      "subtitulo": "Três sítios do contrato onde está a resposta",
      "corpo": [
-      "Segundo a Lusa, a Euribor subiu em novembro nos três prazos.",
-      "Sou [Nome], intermediário de crédito.",
-      "No contrato, procure: o indexante, a data da próxima revisão e o prazo que falta.",
-      "A minha opinião: sem isto, falar de prestação é adivinhar.",
-      "Tem o contrato à mão? Diga-me nos comentários."
+      "(Consultor à secretária com um contrato aberto. O colega entra, aflito, com a fatura na mão.)",
+      "Colega: A minha prestação mudou em dezembro!",
+      "Consultor: Segundo a Lusa, a Euribor subiu em novembro nos três prazos. Veja no contrato. (Circunda cada palavra com a caneta, com um corte para o texto no ecrã.) O indexante. A data da próxima revisão. E o prazo que falta.",
+      "Colega: E se não souber isto?",
+      "(O consultor vira-se para a câmara, voz baixa.)",
+      "Consultor: Falar de prestação sem isto é adivinhar.",
+      "Consultor: Tem o contrato à mão? Diga-me nos comentários."
      ],
-     "textoCompleto": "[Região]: a prestação do crédito mudou em dezembro?\n\nTrês sítios do contrato onde está a resposta\n\nSegundo a Lusa, a Euribor subiu em novembro nos três prazos.\n\nSou [Nome], intermediário de crédito.\n\nNo contrato, procure: o indexante, a data da próxima revisão e o prazo que falta.\n\nA minha opinião: sem isto, falar de prestação é adivinhar.\n\nTem o contrato à mão? Diga-me nos comentários.",
+     "textoCompleto": "[Região]: a prestação do crédito mudou em dezembro?\n\nTrês sítios do contrato onde está a resposta\n\n(Consultor à secretária com um contrato aberto. O colega entra, aflito, com a fatura na mão.)\n\nColega: A minha prestação mudou em dezembro!\n\nConsultor: Segundo a Lusa, a Euribor subiu em novembro nos três prazos. Veja no contrato. (Circunda cada palavra com a caneta, com um corte para o texto no ecrã.) O indexante. A data da próxima revisão. E o prazo que falta.\n\nColega: E se não souber isto?\n\n(O consultor vira-se para a câmara, voz baixa.)\n\nConsultor: Falar de prestação sem isto é adivinhar.\n\nConsultor: Tem o contrato à mão? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com só um ponto: a data da revisão.",
-     "palavras": 65,
+     "titulosAlternativos": null,
+     "palavras": 68,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor à secretária com um contrato aberto e uma caneta. A cada ponto, circunda a palavra no contrato (indexante, data, prazo), com um corte para o texto no ecrã. Plano final de frente.",
+     "cena": null,
      "objetivo": null,
      "formato": null,
      "notas": [
@@ -2811,20 +2829,21 @@
      "titulo": "Menos de 35 anos em [Região]: a garantia pública reforçou",
      "subtitulo": "Falta confirmar uma parte",
      "corpo": [
-      "Sou [Nome], intermediário de crédito.",
-      "Um despacho desta semana reforçou a garantia pública em cerca de 62,9 milhões de euros. O BCP, 60 milhões.",
-      "O prolongamento até ao fim de 2027 ainda não tem portaria confirmada.",
-      "A minha opinião: prepare já os documentos, sem esperar.",
-      "Concorda? Diga-me nos comentários."
+      "(Consultor de frente, com uma pasta de documentos na mão.)",
+      "Consultor: Menos de 35 anos? Um despacho desta semana reforçou a garantia pública em cerca de 62,9 milhões de euros. O BCP, 60 milhões.",
+      "Colega: Então posso candidatar-me já?",
+      "Consultor: O prolongamento até ao fim de 2027 ainda não tem portaria confirmada. (Pousa a pasta e o carimbo «Por confirmar» aparece no ecrã.)",
+      "Colega: E o que faço?",
+      "Consultor: Prepare já os documentos, sem esperar. Concorda? Diga-me nos comentários."
      ],
-     "textoCompleto": "Menos de 35 anos em [Região]: a garantia pública reforçou\n\nFalta confirmar uma parte\n\nSou [Nome], intermediário de crédito.\n\nUm despacho desta semana reforçou a garantia pública em cerca de 62,9 milhões de euros. O BCP, 60 milhões.\n\nO prolongamento até ao fim de 2027 ainda não tem portaria confirmada.\n\nA minha opinião: prepare já os documentos, sem esperar.\n\nConcorda? Diga-me nos comentários.",
+     "textoCompleto": "Menos de 35 anos em [Região]: a garantia pública reforçou\n\nFalta confirmar uma parte\n\n(Consultor de frente, com uma pasta de documentos na mão.)\n\nConsultor: Menos de 35 anos? Um despacho desta semana reforçou a garantia pública em cerca de 62,9 milhões de euros. O BCP, 60 milhões.\n\nColega: Então posso candidatar-me já?\n\nConsultor: O prolongamento até ao fim de 2027 ainda não tem portaria confirmada. (Pousa a pasta e o carimbo «Por confirmar» aparece no ecrã.)\n\nColega: E o que faço?\n\nConsultor: Prepare já os documentos, sem esperar. Concorda? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão só com o reforço de 62,9 milhões e o aviso final.",
-     "palavras": 63,
+     "titulosAlternativos": null,
+     "palavras": 67,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor de frente, com uma pasta de documentos na mão. No \"ainda não tem portaria confirmada\", pousa a pasta e o texto \"Por confirmar\" aparece a carimbar. Gancho visual simples, sem música.",
+     "cena": null,
      "objetivo": null,
      "formato": null,
      "notas": [
@@ -2880,21 +2899,23 @@
      "titulo": "Prendas no cartão? Em [Região], a fatura chega em janeiro",
      "subtitulo": "Faça esta folha antes",
      "corpo": [
-      "Sou [Nome], intermediário de crédito em [Região].",
-      "Se não pagar a fatura toda, o resto fica a render juros.",
-      "Segundo o e-konomista, pode levar meses a pagar.",
-      "Antes de janeiro, escreva numa folha o que deve e quanto paga por mês.",
-      "A minha opinião: contas claras valem mais do que boas intenções.",
-      "Faz sentido? Partilhe com quem pagou o Natal no cartão."
+      "(Consultor com um cartão numa mão e uma folha em branco na outra. O colega traz um saco cheio de prendas.)",
+      "Colega: Paguei tudo no cartão. Só vejo a fatura em janeiro!",
+      "(Corte rápido: o consultor vira-se para a câmara.)",
+      "Consultor: Aqui vamos nós…",
+      "Consultor: Se não pagar a fatura toda, o resto fica a render juros. Segundo o e-konomista, pode levar meses a pagar.",
+      "Colega: E agora?",
+      "Consultor: Antes de janeiro, escreva o que deve e quanto paga por mês. (Escreve na folha, filmada por cima.)",
+      "Consultor: Contas claras valem mais do que boas intenções. Partilhe com quem pagou o Natal no cartão."
      ],
-     "textoCompleto": "Prendas no cartão? Em [Região], a fatura chega em janeiro\n\nFaça esta folha antes\n\nSou [Nome], intermediário de crédito em [Região].\n\nSe não pagar a fatura toda, o resto fica a render juros.\n\nSegundo o e-konomista, pode levar meses a pagar.\n\nAntes de janeiro, escreva numa folha o que deve e quanto paga por mês.\n\nA minha opinião: contas claras valem mais do que boas intenções.\n\nFaz sentido? Partilhe com quem pagou o Natal no cartão.",
+     "textoCompleto": "Prendas no cartão? Em [Região], a fatura chega em janeiro\n\nFaça esta folha antes\n\n(Consultor com um cartão numa mão e uma folha em branco na outra. O colega traz um saco cheio de prendas.)\n\nColega: Paguei tudo no cartão. Só vejo a fatura em janeiro!\n\n(Corte rápido: o consultor vira-se para a câmara.)\n\nConsultor: Aqui vamos nós…\n\nConsultor: Se não pagar a fatura toda, o resto fica a render juros. Segundo o e-konomista, pode levar meses a pagar.\n\nColega: E agora?\n\nConsultor: Antes de janeiro, escreva o que deve e quanto paga por mês. (Escreve na folha, filmada por cima.)\n\nConsultor: Contas claras valem mais do que boas intenções. Partilhe com quem pagou o Natal no cartão.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão só com a folha e a frase final.",
-     "palavras": 76,
+     "titulosAlternativos": null,
+     "palavras": 77,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor com um cartão na mão e uma folha em branco. A cada ponto escreve uma linha na folha, filmada por cima. No fim mostra a folha preenchida (exemplo).",
+     "cena": null,
      "objetivo": null,
      "formato": null,
      "notas": [
@@ -2932,21 +2953,22 @@
      "titulo": "Quatro prendas em 3 vezes em [Região]? Faça a conta",
      "subtitulo": "Janeiro e fevereiro vão sentir",
      "corpo": [
-      "Sou [Nome], intermediário de crédito.",
-      "Quatro prendas, três prestações cada.",
-      "Em janeiro, chegam quatro prestações. Em fevereiro, as mesmas quatro.",
-      "Segundo a Klarna, 32% dos portugueses usaram pagamento fracionado em 12 meses.",
-      "A minha opinião: o problema não é uma prestação. São as que somam.",
-      "Somou as suas? Diga-me quanto dá nos comentários."
+      "(Calculadora no ecrã. O colega mostra quatro prendas.)",
+      "Colega: Quatro prendas, em três prestações cada. Dá pouco!",
+      "Consultor: Faça a conta. (A cada prestação, uma coluna cresce no ecrã até ocupar tudo.) Em janeiro chegam quatro prestações. Em fevereiro, as mesmas quatro.",
+      "Colega: Ai…",
+      "Consultor: Segundo a Klarna, 32% dos portugueses usaram pagamento fracionado em 12 meses.",
+      "(O consultor olha para a câmara.)",
+      "Consultor: O problema não é uma prestação, são as que somam. Somou as suas? Diga-me nos comentários."
      ],
-     "textoCompleto": "Quatro prendas em 3 vezes em [Região]? Faça a conta\n\nJaneiro e fevereiro vão sentir\n\nSou [Nome], intermediário de crédito.\n\nQuatro prendas, três prestações cada.\n\nEm janeiro, chegam quatro prestações. Em fevereiro, as mesmas quatro.\n\nSegundo a Klarna, 32% dos portugueses usaram pagamento fracionado em 12 meses.\n\nA minha opinião: o problema não é uma prestação. São as que somam.\n\nSomou as suas? Diga-me quanto dá nos comentários.",
+     "textoCompleto": "Quatro prendas em 3 vezes em [Região]? Faça a conta\n\nJaneiro e fevereiro vão sentir\n\n(Calculadora no ecrã. O colega mostra quatro prendas.)\n\nColega: Quatro prendas, em três prestações cada. Dá pouco!\n\nConsultor: Faça a conta. (A cada prestação, uma coluna cresce no ecrã até ocupar tudo.) Em janeiro chegam quatro prestações. Em fevereiro, as mesmas quatro.\n\nColega: Ai…\n\nConsultor: Segundo a Klarna, 32% dos portugueses usaram pagamento fracionado em 12 meses.\n\n(O consultor olha para a câmara.)\n\nConsultor: O problema não é uma prestação, são as que somam. Somou as suas? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com três prendas.",
-     "palavras": 68,
+     "titulosAlternativos": null,
+     "palavras": 65,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Calculadora no ecrã. Cada prestação entra como uma coluna que cresce até ocupar o ecrã (efeito do texto a aumentar). O consultor aponta para a coluna final em janeiro.",
+     "cena": null,
      "objetivo": null,
      "formato": null,
      "notas": [
@@ -2988,21 +3010,20 @@
      "titulo": "Limites de juro de 2027 em [Região]: o que mudou",
      "subtitulo": "Para cartões e para crédito pessoal",
      "corpo": [
-      "Sou [Nome], intermediário de crédito.",
-      "O Banco de Portugal fixou os limites máximos de juro para o início de 2027.",
-      "É o máximo que um banco pode cobrar.",
-      "Cartões e descobertos: mantêm-se.",
-      "Crédito pessoal para outras finalidades: sobe ligeiramente.",
-      "Tem algum destes créditos? Diga-me nos comentários."
+      "(Dois cartões no ecrã: «MANTÊM-SE» e «SOBE LIGEIRAMENTE». O consultor arrasta cada um para o lado ao falar.)",
+      "Colega: O Banco de Portugal fixou os limites de juro para 2027. Mudou alguma coisa?",
+      "Consultor: É o máximo que um banco pode cobrar. Nos cartões e descobertos, mantêm-se. (Arrasta o primeiro cartão.) No crédito pessoal para outras finalidades, sobe ligeiramente. (Arrasta o segundo.)",
+      "Colega: E eu, que tenho os dois?",
+      "Consultor: Tem algum destes créditos? Diga-me nos comentários."
      ],
-     "textoCompleto": "Limites de juro de 2027 em [Região]: o que mudou\n\nPara cartões e para crédito pessoal\n\nSou [Nome], intermediário de crédito.\n\nO Banco de Portugal fixou os limites máximos de juro para o início de 2027.\n\nÉ o máximo que um banco pode cobrar.\n\nCartões e descobertos: mantêm-se.\n\nCrédito pessoal para outras finalidades: sobe ligeiramente.\n\nTem algum destes créditos? Diga-me nos comentários.",
+     "textoCompleto": "Limites de juro de 2027 em [Região]: o que mudou\n\nPara cartões e para crédito pessoal\n\n(Dois cartões no ecrã: «MANTÊM-SE» e «SOBE LIGEIRAMENTE». O consultor arrasta cada um para o lado ao falar.)\n\nColega: O Banco de Portugal fixou os limites de juro para 2027. Mudou alguma coisa?\n\nConsultor: É o máximo que um banco pode cobrar. Nos cartões e descobertos, mantêm-se. (Arrasta o primeiro cartão.) No crédito pessoal para outras finalidades, sobe ligeiramente. (Arrasta o segundo.)\n\nColega: E eu, que tenho os dois?\n\nConsultor: Tem algum destes créditos? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão só com a primeira frase e a pergunta.",
-     "palavras": 62,
+     "titulosAlternativos": null,
+     "palavras": 64,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Dois cartões no ecrã, \"MANTÊM-SE\" e \"SOBE LIGEIRAMENTE\", que o consultor arrasta para cada lado ao dizer cada frase. Plano médio de frente.",
+     "cena": null,
      "objetivo": null,
      "formato": null,
      "notas": [
@@ -3040,25 +3061,27 @@
      "titulo": "Sintra subiu 25% num ano. Lisboa, 16%",
      "subtitulo": "Eis o que isso diz sobre quem compra",
      "corpo": [
-      "Sou [Nome], consultor em Sintra.",
-      "Segundo a RE/MAX, o preço por metro quadrado em Sintra subiu 25% em 12 meses até setembro.",
-      "No concelho de Lisboa, subiu 16,1%.",
-      "A minha leitura: quem procura casa já olha para fora da capital, por [razão que ouve dos compradores].",
-      "Concorda ou vê outra razão? Diga-me nos comentários."
+      "(Enquanto o consultor diz o título, aparece «25%» pequeno no ecrã. Ele afasta o polegar e o indicador como num zoom e o número cresce ao ritmo do gesto, ficando em tamanho final na frase seguinte. Local reconhecível de Sintra ao fundo.)",
+      "Consultor: Segundo a RE/MAX, o preço por metro quadrado em Sintra subiu 25% em 12 meses até setembro.",
+      "Colega: E Lisboa?",
+      "Consultor: No concelho de Lisboa, 16,1%.",
+      "Colega: Porque será?",
+      "Consultor: Eu vejo isto: [razão que ouve dos compradores].",
+      "Colega: Concorda ou vê outra razão? Diga-nos nos comentários."
      ],
-     "textoCompleto": "Sintra subiu 25% num ano. Lisboa, 16%\n\nEis o que isso diz sobre quem compra\n\nSou [Nome], consultor em Sintra.\n\nSegundo a RE/MAX, o preço por metro quadrado em Sintra subiu 25% em 12 meses até setembro.\n\nNo concelho de Lisboa, subiu 16,1%.\n\nA minha leitura: quem procura casa já olha para fora da capital, por [razão que ouve dos compradores].\n\nConcorda ou vê outra razão? Diga-me nos comentários.",
+     "textoCompleto": "Sintra subiu 25% num ano. Lisboa, 16%\n\nEis o que isso diz sobre quem compra\n\n(Enquanto o consultor diz o título, aparece «25%» pequeno no ecrã. Ele afasta o polegar e o indicador como num zoom e o número cresce ao ritmo do gesto, ficando em tamanho final na frase seguinte. Local reconhecível de Sintra ao fundo.)\n\nConsultor: Segundo a RE/MAX, o preço por metro quadrado em Sintra subiu 25% em 12 meses até setembro.\n\nColega: E Lisboa?\n\nConsultor: No concelho de Lisboa, 16,1%.\n\nColega: Porque será?\n\nConsultor: Eu vejo isto: [razão que ouve dos compradores].\n\nColega: Concorda ou vê outra razão? Diga-nos nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão a preto e branco, que passa a cores no número de Lisboa.",
-     "palavras": 69,
+     "titulosAlternativos": null,
+     "palavras": 57,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Gancho visual (trend do texto a crescer): o número aparece pequeno no centro do ecrã e o consultor \"abre\" os dedos sobre o ecrã, de forma que o texto aumenta até ocupar tudo. Só depois começa a falar. Número: \"25%\". Local reconhecível de Sintra ao fundo.",
+     "cena": null,
      "objetivo": null,
      "formato": null,
      "notas": [
       "Dado até setembro de 2026.",
-      "A razão entre parênteses tem de ser real, ouvida ao consultor.",
+      "A razão entre parênteses tem de ser real, ouvida pelo consultor.",
       "Não prever subidas futuras."
      ]
     },
@@ -3092,20 +3115,22 @@
      "titulo": "A Moita subiu 35% num ano",
      "subtitulo": "A maior subida da periferia de Lisboa",
      "corpo": [
-      "Sou [Nome], consultor na Moita.",
-      "Segundo a RE/MAX, o preço por metro quadrado subiu 35,3%.",
-      "Está nos 2.872 euros, cerca de metade de Lisboa.",
-      "Eu vejo isto todos os dias: [o que vê na procura].",
-      "Surpreendeu-o? Diga-me nos comentários."
+      "(Enquanto o consultor diz o título, aparece «35%» pequeno no ecrã. Ele afasta o polegar e o indicador como num zoom e o número cresce ao ritmo do gesto, ficando em tamanho final na frase seguinte. Local reconhecível da Moita.)",
+      "Consultor: Segundo a RE/MAX, o preço por metro quadrado na Moita subiu 35,3% num ano.",
+      "Colega: Mas está caro?",
+      "Consultor: Está nos 2.872 euros, cerca de metade de Lisboa.",
+      "(O colega arregala os olhos.)",
+      "Colega: Metade?",
+      "Consultor: Eu vejo isto todos os dias: [o que vê na procura]. Surpreendeu-o? Diga-me nos comentários."
      ],
-     "textoCompleto": "A Moita subiu 35% num ano\n\nA maior subida da periferia de Lisboa\n\nSou [Nome], consultor na Moita.\n\nSegundo a RE/MAX, o preço por metro quadrado subiu 35,3%.\n\nEstá nos 2.872 euros, cerca de metade de Lisboa.\n\nEu vejo isto todos os dias: [o que vê na procura].\n\nSurpreendeu-o? Diga-me nos comentários.",
+     "textoCompleto": "A Moita subiu 35% num ano\n\nA maior subida da periferia de Lisboa\n\n(Enquanto o consultor diz o título, aparece «35%» pequeno no ecrã. Ele afasta o polegar e o indicador como num zoom e o número cresce ao ritmo do gesto, ficando em tamanho final na frase seguinte. Local reconhecível da Moita.)\n\nConsultor: Segundo a RE/MAX, o preço por metro quadrado na Moita subiu 35,3% num ano.\n\nColega: Mas está caro?\n\nConsultor: Está nos 2.872 euros, cerca de metade de Lisboa.\n\n(O colega arregala os olhos.)\n\nColega: Metade?\n\nConsultor: Eu vejo isto todos os dias: [o que vê na procura]. Surpreendeu-o? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com o vídeo a preto e branco e o número a cores.",
-     "palavras": 52,
+     "titulosAlternativos": null,
+     "palavras": 55,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Gancho visual (trend do texto a crescer): o número aparece pequeno no centro do ecrã e o consultor \"abre\" os dedos sobre o ecrã, de forma que o texto aumenta até ocupar tudo. Só depois começa a falar. Número: \"35%\". Local reconhecível da Moita.",
+     "cena": null,
      "objetivo": null,
      "formato": null,
      "notas": [
@@ -3144,20 +3169,22 @@
      "titulo": "Seixal: as casas subiram quase 29% num ano",
      "subtitulo": "Quase como o Barreiro",
      "corpo": [
-      "Sou [Nome], consultor no Seixal.",
-      "Segundo a RE/MAX, o preço por metro quadrado subiu 28,7%. No Barreiro, 27,8%.",
-      "A procura está a passar para a Margem Sul.",
-      "A minha opinião: [a subida vai continuar / está perto do limite], porque [razão baseada no que vê].",
-      "E o senhor, o que acha? Diga-me nos comentários."
+      "(Consultor e colega lado a lado. Etiquetas no ecrã: «SEIXAL 28,7%» sobre o consultor e «BARREIRO 27,8%» sobre o colega. Sobem como placares quando dizem os números.)",
+      "Consultor: Segundo a RE/MAX, no Seixal o preço por metro quadrado subiu 28,7% num ano.",
+      "Colega: No Barreiro, 27,8%. Estou a ganhar!",
+      "Consultor: Não é uma competição…",
+      "(O consultor olha para a câmara.)",
+      "Consultor: Mas a procura está a passar para a Margem Sul. A minha opinião: [vai continuar / está perto do limite], porque [razão baseada no que vê].",
+      "Consultor: E o senhor, o que acha? Diga-me nos comentários."
      ],
-     "textoCompleto": "Seixal: as casas subiram quase 29% num ano\n\nQuase como o Barreiro\n\nSou [Nome], consultor no Seixal.\n\nSegundo a RE/MAX, o preço por metro quadrado subiu 28,7%. No Barreiro, 27,8%.\n\nA procura está a passar para a Margem Sul.\n\nA minha opinião: [a subida vai continuar / está perto do limite], porque [razão baseada no que vê].\n\nE o senhor, o que acha? Diga-me nos comentários.",
+     "textoCompleto": "Seixal: as casas subiram quase 29% num ano\n\nQuase como o Barreiro\n\n(Consultor e colega lado a lado. Etiquetas no ecrã: «SEIXAL 28,7%» sobre o consultor e «BARREIRO 27,8%» sobre o colega. Sobem como placares quando dizem os números.)\n\nConsultor: Segundo a RE/MAX, no Seixal o preço por metro quadrado subiu 28,7% num ano.\n\nColega: No Barreiro, 27,8%. Estou a ganhar!\n\nConsultor: Não é uma competição…\n\n(O consultor olha para a câmara.)\n\nConsultor: Mas a procura está a passar para a Margem Sul. A minha opinião: [vai continuar / está perto do limite], porque [razão baseada no que vê].\n\nConsultor: E o senhor, o que acha? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com só o número do Seixal.",
-     "palavras": 65,
+     "titulosAlternativos": null,
+     "palavras": 70,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor num local reconhecível do Seixal. O texto \"28,7%\" aparece pequeno e cresce (trend do texto a aumentar) quando o consultor abre os dedos. Segundo plano com o texto \"27,8%\" do Barreiro.",
+     "cena": null,
      "objetivo": null,
      "formato": null,
      "notas": [
@@ -3195,20 +3222,21 @@
      "titulo": "Cabeceiras de Basto: 5 anos sem IMI",
      "subtitulo": "Para quem compra para viver cá",
      "corpo": [
-      "Sou [Nome], consultor em Cabeceiras de Basto.",
-      "O orçamento de 2027 mantém o IMI na taxa mínima, 0,3%.",
-      "E alarga para 5 anos a isenção para habitação própria e permanente.",
-      "A minha opinião: [porque é uma boa razão para escolher cá viver].",
-      "Conhece alguém que devia saber isto? Partilhe e diga-me nos comentários."
+      "(O texto «IMI» aparece grande no ecrã. O consultor risca-o com um dedo e escreve «5 anos sem» por cima.)",
+      "Consultor: O orçamento de Cabeceiras de Basto para 2027 mantém o IMI na taxa mínima, 0,3%.",
+      "Colega: E para quem compra para viver cá?",
+      "Consultor: Alarga para 5 anos a isenção para habitação própria e permanente.",
+      "(O colega olha para a câmara com cara de «porque é que ninguém me disse?».)",
+      "Consultor: Para mim, é [razão]. Conhece alguém que devia saber isto? Partilhe e diga-me nos comentários."
      ],
-     "textoCompleto": "Cabeceiras de Basto: 5 anos sem IMI\n\nPara quem compra para viver cá\n\nSou [Nome], consultor em Cabeceiras de Basto.\n\nO orçamento de 2027 mantém o IMI na taxa mínima, 0,3%.\n\nE alarga para 5 anos a isenção para habitação própria e permanente.\n\nA minha opinião: [porque é uma boa razão para escolher cá viver].\n\nConhece alguém que devia saber isto? Partilhe e diga-me nos comentários.",
+     "textoCompleto": "Cabeceiras de Basto: 5 anos sem IMI\n\nPara quem compra para viver cá\n\n(O texto «IMI» aparece grande no ecrã. O consultor risca-o com um dedo e escreve «5 anos sem» por cima.)\n\nConsultor: O orçamento de Cabeceiras de Basto para 2027 mantém o IMI na taxa mínima, 0,3%.\n\nColega: E para quem compra para viver cá?\n\nConsultor: Alarga para 5 anos a isenção para habitação própria e permanente.\n\n(O colega olha para a câmara com cara de «porque é que ninguém me disse?».)\n\nConsultor: Para mim, é [razão]. Conhece alguém que devia saber isto? Partilhe e diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão a preto e branco, que passa a cores em \"5 anos sem\".",
-     "palavras": 66,
+     "titulosAlternativos": null,
+     "palavras": 61,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor num local reconhecível de Cabeceiras de Basto. Gancho visual: o texto \"IMI\" aparece grande, e o consultor risca-o e escreve \"5 anos sem\" por cima.",
+     "cena": null,
      "objetivo": null,
      "formato": null,
      "notas": [
@@ -3245,21 +3273,22 @@
      "titulo": "Guarda: o maior desconto das capitais. Eu não baixei",
      "subtitulo": "Vendi sem baixar o preço",
      "corpo": [
-      "Sou [Nome], consultor na Guarda.",
-      "Segundo o idealista, na Guarda os preços baixam em média 11%, o maior desconto entre as capitais de distrito.",
-      "Esta casa de [tipologia] não baixou.",
-      "Vendi-a por [valor] euros em [X] semanas.",
-      "A razão: [o que fez de diferente].",
-      "Já vendeu assim? Conte-me nos comentários."
+      "(Enquanto o consultor diz o título, aparece «11%» pequeno no ecrã. Ele afasta o polegar e o indicador como num zoom e o número cresce ao ritmo do gesto, ficando em tamanho final na frase seguinte. Depois o consultor risca o número.)",
+      "Consultor: Segundo o idealista, na Guarda os preços baixam em média 11%, o maior desconto entre as capitais.",
+      "Colega: E a sua casa de [tipologia]?",
+      "Consultor: Não baixou. (Passa a cores, com a placa «Vendido».) Vendida por [valor] euros em [X] semanas.",
+      "Colega: Como?",
+      "Consultor: [O que fez de diferente].",
+      "Consultor: Já vendeu assim? Conte-me nos comentários."
      ],
-     "textoCompleto": "Guarda: o maior desconto das capitais. Eu não baixei\n\nVendi sem baixar o preço\n\nSou [Nome], consultor na Guarda.\n\nSegundo o idealista, na Guarda os preços baixam em média 11%, o maior desconto entre as capitais de distrito.\n\nEsta casa de [tipologia] não baixou.\n\nVendi-a por [valor] euros em [X] semanas.\n\nA razão: [o que fez de diferente].\n\nJá vendeu assim? Conte-me nos comentários.",
+     "textoCompleto": "Guarda: o maior desconto das capitais. Eu não baixei\n\nVendi sem baixar o preço\n\n(Enquanto o consultor diz o título, aparece «11%» pequeno no ecrã. Ele afasta o polegar e o indicador como num zoom e o número cresce ao ritmo do gesto, ficando em tamanho final na frase seguinte. Depois o consultor risca o número.)\n\nConsultor: Segundo o idealista, na Guarda os preços baixam em média 11%, o maior desconto entre as capitais.\n\nColega: E a sua casa de [tipologia]?\n\nConsultor: Não baixou. (Passa a cores, com a placa «Vendido».) Vendida por [valor] euros em [X] semanas.\n\nColega: Como?\n\nConsultor: [O que fez de diferente].\n\nConsultor: Já vendeu assim? Conte-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão a preto e branco, com a casa vendida a cores.",
-     "palavras": 64,
+     "titulosAlternativos": null,
+     "palavras": 58,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Gancho visual (trend do texto a crescer): o número aparece pequeno no centro do ecrã e o consultor \"abre\" os dedos sobre o ecrã, de forma que o texto aumenta até ocupar tudo. Só depois começa a falar. Número: \"11%\", que o consultor depois risca. Plano final à porta da casa vendida.",
+     "cena": null,
      "objetivo": null,
      "formato": null,
      "notas": [
@@ -3297,26 +3326,26 @@
      "titulo": "Funchal: quem baixa o preço perde 83 mil euros",
      "subtitulo": "Em média, segundo o idealista",
      "corpo": [
-      "Sou [Nome], consultor no Funchal.",
-      "Segundo o idealista, quem baixou o preço tirou, em média, 83.768 euros.",
-      "É mais do dobro da média nacional.",
-      "Só 8% dos anúncios baixaram.",
-      "A minha opinião: acertar à partida custa menos do que corrigir depois.",
-      "Concorda? Diga-me nos comentários."
+      "(Enquanto o consultor diz o título, aparece «83.768 €» pequeno no ecrã. Ele afasta o polegar e o indicador como num zoom e o número cresce ao ritmo do gesto, ficando em tamanho final na frase seguinte. Rua reconhecível do Funchal ao fundo.)",
+      "Consultor: Segundo o idealista, no Funchal, quem baixou o preço tirou, em média, 83.768 euros. Mais do dobro da média nacional.",
+      "Colega: Só 83 mil?",
+      "Consultor: E só 8% dos anúncios baixaram.",
+      "(O colega leva as mãos à cabeça.)",
+      "Consultor: A minha opinião: acertar à partida custa menos do que corrigir depois. Concorda? Diga-me nos comentários."
      ],
-     "textoCompleto": "Funchal: quem baixa o preço perde 83 mil euros\n\nEm média, segundo o idealista\n\nSou [Nome], consultor no Funchal.\n\nSegundo o idealista, quem baixou o preço tirou, em média, 83.768 euros.\n\nÉ mais do dobro da média nacional.\n\nSó 8% dos anúncios baixaram.\n\nA minha opinião: acertar à partida custa menos do que corrigir depois.\n\nConcorda? Diga-me nos comentários.",
+     "textoCompleto": "Funchal: quem baixa o preço perde 83 mil euros\n\nEm média, segundo o idealista\n\n(Enquanto o consultor diz o título, aparece «83.768 €» pequeno no ecrã. Ele afasta o polegar e o indicador como num zoom e o número cresce ao ritmo do gesto, ficando em tamanho final na frase seguinte. Rua reconhecível do Funchal ao fundo.)\n\nConsultor: Segundo o idealista, no Funchal, quem baixou o preço tirou, em média, 83.768 euros. Mais do dobro da média nacional.\n\nColega: Só 83 mil?\n\nConsultor: E só 8% dos anúncios baixaram.\n\n(O colega leva as mãos à cabeça.)\n\nConsultor: A minha opinião: acertar à partida custa menos do que corrigir depois. Concorda? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com só o número e a opinião.",
+     "titulosAlternativos": null,
      "palavras": 59,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Gancho visual (trend do texto a crescer): o número aparece pequeno no centro do ecrã e o consultor \"abre\" os dedos sobre o ecrã, de forma que o texto aumenta até ocupar tudo. Só depois começa a falar. Número: \"83.768 €\". Rua reconhecível do Funchal ao fundo.",
+     "cena": null,
      "objetivo": null,
      "formato": null,
      "notas": [
       "Dado do 3.º trimestre de 2026.",
-      "\"Perde\" no título refere-se ao preço pedido: confirmar a redação com a Cristiana."
+      "«Perde» no título refere-se ao preço pedido: confirmar a redação."
      ]
     },
     "textoLegal": null,
@@ -3349,21 +3378,21 @@
      "titulo": "Aveiro: só 6% baixam o preço. Esta casa vendeu",
      "subtitulo": "Pelo valor pedido em [X] semanas",
      "corpo": [
-      "Sou [Nome], consultor em Aveiro.",
-      "Segundo o idealista, só 6% dos anúncios baixaram, e quem baixou tirou 5%.",
-      "Esta casa de [tipologia] foi pedida por [preço] euros.",
-      "Vendeu-se por [valor] euros em [X] semanas.",
-      "O que fiz: [uma coisa concreta].",
-      "Faz sentido? Conte-me nos comentários."
+      "(Vídeo a preto e branco, à porta da casa. Os números 6% e 5% crescem no ecrã como num zoom com os dedos.)",
+      "Consultor: Segundo o idealista, só 6% dos anúncios em Aveiro baixaram o preço, e quem baixou tirou 5%.",
+      "Colega: E a sua?",
+      "Consultor: Esta casa de [tipologia] foi pedida por [preço] euros. (Toca na placa «Vendido» e o vídeo passa a cores.) Vendeu-se por [valor] euros em [X] semanas.",
+      "Colega: O que fez?",
+      "Consultor: [Uma coisa concreta]. Faz sentido? Conte-me nos comentários."
      ],
-     "textoCompleto": "Aveiro: só 6% baixam o preço. Esta casa vendeu\n\nPelo valor pedido em [X] semanas\n\nSou [Nome], consultor em Aveiro.\n\nSegundo o idealista, só 6% dos anúncios baixaram, e quem baixou tirou 5%.\n\nEsta casa de [tipologia] foi pedida por [preço] euros.\n\nVendeu-se por [valor] euros em [X] semanas.\n\nO que fiz: [uma coisa concreta].\n\nFaz sentido? Conte-me nos comentários.",
+     "textoCompleto": "Aveiro: só 6% baixam o preço. Esta casa vendeu\n\nPelo valor pedido em [X] semanas\n\n(Vídeo a preto e branco, à porta da casa. Os números 6% e 5% crescem no ecrã como num zoom com os dedos.)\n\nConsultor: Segundo o idealista, só 6% dos anúncios em Aveiro baixaram o preço, e quem baixou tirou 5%.\n\nColega: E a sua?\n\nConsultor: Esta casa de [tipologia] foi pedida por [preço] euros. (Toca na placa «Vendido» e o vídeo passa a cores.) Vendeu-se por [valor] euros em [X] semanas.\n\nColega: O que fez?\n\nConsultor: [Uma coisa concreta]. Faz sentido? Conte-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão sem a parte do idealista.",
-     "palavras": 60,
+     "titulosAlternativos": null,
+     "palavras": 62,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor à porta da casa com a placa de \"Vendido\". O vídeo começa a preto e branco e passa a cores quando o consultor toca na placa. Os números 6% e 5% aparecem a crescer com os dedos.",
+     "cena": null,
      "objetivo": null,
      "formato": null,
      "notas": [
@@ -3384,6 +3413,88 @@
       "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/14/79471-apenas-1-em-cada-10-casas-a-venda-em-portugal-tem-desconto-no-preco"
      }
     ]
+   }
+  ],
+  "ganchosVisuais": [
+   {
+    "nome": "Texto que cresce com os dedos",
+    "como": "Uma palavra ou um número aparece pequeno no ecrã. A pessoa afasta o polegar e o indicador como num zoom e o texto cresce ao ritmo do gesto.",
+    "adaptar": "Revelar o número da semana (25%, 35%, 83.768 €) ou o nome da freguesia em alta.",
+    "origem": "Exemplo da Cristiana (Feira, Arrifana).",
+    "exemplo": {
+     "url": "https://www.instagram.com/reel/DfUPJqjBQqt/",
+     "label": "Instagram"
+    }
+   },
+   {
+    "nome": "Freeze frame a preto e branco",
+    "como": "A frase fica a meio, a imagem congela e passa a preto e branco. A pessoa vira-se para a câmara e comenta.",
+    "adaptar": "Frases como \"acho que a minha casa vale…\", seguidas de uma correção com dado de mercado.",
+    "origem": "Exemplo da Cristiana (Feira)."
+   },
+   {
+    "nome": "Do preto e branco às cores",
+    "como": "O vídeo começa a preto e branco. Quando o consultor toca na câmara, passa a cores.",
+    "adaptar": "Passar do problema (dúvida do senhorio, casa parada) para a solução ou o resultado (casa vendida).",
+    "origem": "Proposta da Cristiana."
+   },
+   {
+    "nome": "Lado a lado com etiquetas",
+    "como": "Duas pessoas no mesmo plano, cada uma com uma etiqueta fixa (COMPRADOR e VENDEDOR). O videógrafo dá a situação e cada um aconselha do seu lado.",
+    "adaptar": "Cenários de venda: casa há seis meses no mercado, proposta 10% abaixo, duas propostas ao mesmo tempo.",
+    "origem": "Exemplo da Cristiana (comprador vs vendedor)."
+   },
+   {
+    "nome": "Gag de áudio e reação",
+    "como": "Abre-se com um som que conta a piada (chamada não atendida, mensagem automática). A pessoa reage com exagero, por exemplo levar as mãos à cabeça ao ver um orçamento.",
+    "adaptar": "Empreiteiro que desaparece, orçamento de obras, fatura inesperada: o consultor entra a tranquilizar.",
+    "origem": "Exemplo da Cristiana (Margem Sul)."
+   },
+   {
+    "nome": "Aparte para a câmara",
+    "como": "Plano fechado: a pessoa vira-se para a lente e comenta em voz baixa (\"Aqui vamos nós…\"). Corte de volta ao plano geral, como se o aparte nunca tivesse existido.",
+    "adaptar": "Quando o colega diz uma má ideia (pedir mais para negociar, esperar para ver). O aparte conta a piada e o consultor corrige.",
+    "origem": "Exemplo da Cristiana (estratégia de preço)."
+   },
+   {
+    "nome": "\"Wearing vs Styling\": antes e depois na batida",
+    "como": "A mesma coisa mostrada duas vezes com texto, com corte na batida do som.",
+    "adaptar": "A mesma divisão tal como está e preparada para fotografar.",
+    "origem": "Virlo, 15 dez: 258,7 milhões de visualizações, já a perder força.",
+    "exemplo": {
+     "url": "https://www.tiktok.com/@ritaa.vibes/video/7716175638251441447",
+     "label": "TikTok @ritaa.vibes"
+    }
+   },
+   {
+    "nome": "Barra de carregamento 0 a 100%",
+    "como": "Uma percentagem no ecrã sobe enquanto a pessoa ou o objeto se transforma.",
+    "adaptar": "Checklist de preparação da casa: de 0% a 100% antes das fotografias.",
+    "origem": "Virlo, 15 dez: em fase de arquivo.",
+    "exemplo": {
+     "url": "https://www.tiktok.com/@deborahallal/video/7697139816583990549",
+     "label": "TikTok @deborahallal"
+    }
+   },
+   {
+    "nome": "Resumo do ano mês a mês",
+    "como": "Um plano por mês com o nome do mês no ecrã, em montagem rápida.",
+    "adaptar": "O ano do consultor em 12 momentos reais de clientes.",
+    "origem": "TikTok, pesquisa \"2026 recap\" (15 dez).",
+    "exemplo": {
+     "url": "https://www.tiktok.com/@newclassic_7/video/7716595671989505332",
+     "label": "TikTok @newclassic_7"
+    }
+   },
+   {
+    "nome": "\"Who's that?\" soft launch",
+    "como": "Mostra-se só um pormenor, em primeira mão, com a legenda \"quem é?\". A curiosidade cresce plano a plano.",
+    "adaptar": "Revelar uma casa aos bocadinhos antes de ir aos portais.",
+    "origem": "Virlo, novembro de 2026.",
+    "exemplo": {
+     "url": "https://www.tiktok.com/@dtbleee/video/7713628851095620877",
+     "label": "TikTok @dtbleee"
+    }
    }
   ]
  },
@@ -6703,7 +6814,8 @@
      }
     ]
    }
-  ]
+  ],
+  "ganchosVisuais": []
  },
  {
   "id": "2026-W49",
@@ -9508,7 +9620,8 @@
      }
     ]
    }
-  ]
+  ],
+  "ganchosVisuais": []
  },
  {
   "id": "2026-W48",
@@ -13155,7 +13268,8 @@
      }
     ]
    }
-  ]
+  ],
+  "ganchosVisuais": []
  },
  {
   "id": "2026-W47",
@@ -16287,6 +16401,7 @@
      }
     ]
    }
-  ]
+  ],
+  "ganchosVisuais": []
  }
 ]
