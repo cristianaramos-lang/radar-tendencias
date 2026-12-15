@@ -319,11 +319,24 @@
     "textoLegal": null,
     "tendenciaDetalhe": {
      "descricao": "10% dos anúncios baixaram o preço; o corte médio foi de 39.356 euros (7%). Setúbal, Lisboa e Évora são as capitais com mais descidas (13%); Vila Real e Aveiro as que têm menos (6%).",
-     "sinal": "Notícia do idealista de hoje, lida na fonte. Sem sinal medido nas redes.",
+     "sinal": "Notícia do idealista de hoje, lida na fonte. Sem sinal medido nas redes. Vídeo de referência (TikTok, 15 dez): @idealistapt com 880 gostos.",
      "comoAdaptar": "Info de mercado com o esquema da casa: facto nacional, \"E em [Região]?\", realidade local e opinião do consultor."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@idealistapt",
+      "url": "https://www.tiktok.com/@idealistapt/video/7715062085025123606",
+      "legenda": "Em novembro, as rendas interromperam quatro meses consecutivos de subidas. Entre as capitais de distrito, houve cidades a subir e outras a descer.",
+      "metrica": "880 gostos (15 dez)",
+      "data": "3 dez 2026"
+     }
+    ],
     "fontes": [
+     {
+      "nome": "TikTok, @idealistapt, 3 dez 2026",
+      "url": "https://www.tiktok.com/@idealistapt/video/7715062085025123606"
+     },
      {
       "nome": "idealista, 14/12/2026: Casas à venda com desconto: só 10% da oferta reduziu o preço",
       "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/14/79471-apenas-1-em-cada-10-casas-a-venda-em-portugal-tem-desconto-no-preco"
@@ -426,11 +439,24 @@
     "textoLegal": null,
     "tendenciaDetalhe": {
      "descricao": "A 12 dez houve protestos pela habitação em 18 cidades. Pedem tetos às rendas, um travão às compras de casas por fundos e a retirada da proposta de lei do arrendamento.",
-     "sinal": "ECO e Observador, 12 dez; O Minho, Diário de Aveiro e Região de Leiria (protestos locais). Sem sinal medido nas redes.",
+     "sinal": "ECO e Observador, 12 dez; O Minho, Diário de Aveiro e Região de Leiria (protestos locais). Sem sinal medido nas redes. Vídeo de referência (TikTok, 15 dez): @sicnoticiaspt com 15,5 mil gostos.",
      "comoAdaptar": "Branding de Cunho & Coragem: o consultor diz o que pensa sobre um tema sensível, com respeito e sem tomar partido político."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@sicnoticiaspt",
+      "url": "https://www.tiktok.com/@sicnoticiaspt/video/7718469614103006486",
+      "legenda": "Este sábado, os protestos pelo direito à habitação voltam às ruas. Na manifestação de Lisboa, uma das participantes partilhou o seu testemunho.",
+      "metrica": "15,5 mil gostos (15 dez)",
+      "data": "13 dez 2026"
+     }
+    ],
     "fontes": [
+     {
+      "nome": "TikTok, @sicnoticiaspt, 13 dez 2026",
+      "url": "https://www.tiktok.com/@sicnoticiaspt/video/7718469614103006486"
+     },
      {
       "nome": "ECO, 12/12/2026: Dia de luta pelos preços das casas regressa às ruas",
       "url": "https://eco.sapo.pt/2026/12/12/dia-de-luta-pelos-precos-das-casas-regressa-as-ruas/"
@@ -438,161 +464,6 @@
      {
       "nome": "Observador, 12/12/2026: Sem respostas na habitação, manifestantes em Lisboa prometem voltar à rua em 2027",
       "url": "https://observador.pt/2026/12/12/sem-respostas-na-habitacao-manifestantes-em-lisboa-prometem-voltar-a-rua-em-2027/"
-     }
-    ]
-   },
-   {
-    "id": "BR4",
-    "categoria": "branding",
-    "tipo": "dinamica",
-    "tema": "imobiliario",
-    "subtema": null,
-    "regiao": "nacional",
-    "forcaSinal": "novo",
-    "nome": "Frases da consoada",
-    "tendencia": "Fim do ano: as frases que a família diz à mesa da consoada, em formato \"certo ou errado\"",
-    "porqueFunciona": "Toda a gente já ouviu estas frases à mesa. É rápido de gravar e desfaz ideias feitas com uma justificação curta, como pede a metodologia nas dinâmicas.",
-    "adicionadoEm": "2026-12-14",
-    "copy": {
-     "titulo": "[Nome], frases que se ouvem na consoada. Certo ou errado?",
-     "subtitulo": null,
-     "corpo": [
-      "→ \"Agora não é altura de vender.\"",
-      "→ \"Arrendar é deitar dinheiro fora.\"",
-      "→ \"Espera, que os preços vão descer.\"",
-      "→ \"Casa no centro valoriza sempre.\"",
-      "→ \"Os bancos já não emprestam a ninguém.\"",
-      "→ \"Vender sozinho sai mais barato.\"",
-      "Qual destas já ouviu na sua família? Diga-me nos comentários."
-     ],
-     "textoCompleto": "[Nome], frases que se ouvem na consoada. Certo ou errado?\n\n→ \"Agora não é altura de vender.\"\n\n→ \"Arrendar é deitar dinheiro fora.\"\n\n→ \"Espera, que os preços vão descer.\"\n\n→ \"Casa no centro valoriza sempre.\"\n\n→ \"Os bancos já não emprestam a ninguém.\"\n\n→ \"Vender sozinho sai mais barato.\"\n\nQual destas já ouviu na sua família? Diga-me nos comentários.",
-     "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com dois consultores: um diz a frase, o outro responde.",
-     "palavras": 54,
-     "limitePalavras": 125
-    },
-    "gravacao": {
-     "cena": "Nota de gravação: o videógrafo diz a frase com tom de tio à mesa e o consultor responde \"certo\" ou \"errado\", rápido. Justificação de uma frase em 2 ou 3. Na edição, um gorro de Natal ou uma mesa posta no ecrã.",
-     "objetivo": null,
-     "formato": null,
-     "notas": [
-      "Atenção: próximo do W49 BR6 (Verdade ou mito). A novidade é o contexto da consoada e as frases da família."
-     ]
-    },
-    "textoLegal": null,
-    "tendenciaDetalhe": {
-     "descricao": "O videógrafo diz frases que se ouvem na consoada sobre casas e o consultor responde \"certo\" ou \"errado\".",
-     "sinal": "Formato original da época. Sem sinal medido nas redes.",
-     "comoAdaptar": "Cada frase é uma ideia feita sobre comprar e vender casa; a justificação curta é onde está o valor."
-    },
-    "videos": [],
-    "fontes": [
-     {
-      "nome": "Metodologia de Scripting NPMedia 5.0",
-      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
-     }
-    ]
-   },
-   {
-    "id": "BR5",
-    "categoria": "branding",
-    "tipo": "dinamica",
-    "tema": "imobiliario",
-    "subtema": null,
-    "regiao": "nacional",
-    "forcaSinal": "novo",
-    "nome": "Escolhe o mês",
-    "tendencia": "Início do ano: o calendário de 2027, com o melhor mês para cada passo de comprar e vender casa",
-    "porqueFunciona": "Formato novo, de uma palavra, que se grava em poucos minutos e deixa a quem vê um calendário para 2027. Bom para publicar no início de janeiro.",
-    "adicionadoEm": "2026-12-14",
-    "copy": {
-     "titulo": "[Nome], diz-me o mês de 2027 para…",
-     "subtitulo": null,
-     "corpo": [
-      "→ Pôr a casa à venda.",
-      "→ Pedir uma avaliação.",
-      "→ Fazer obras antes de vender.",
-      "→ Procurar casa para comprar.",
-      "→ Mudar de casa.",
-      "→ Tirar as fotografias do anúncio.",
-      "Concorda com o meu calendário? Diga-me nos comentários."
-     ],
-     "textoCompleto": "[Nome], diz-me o mês de 2027 para…\n\n→ Pôr a casa à venda.\n\n→ Pedir uma avaliação.\n\n→ Fazer obras antes de vender.\n\n→ Procurar casa para comprar.\n\n→ Mudar de casa.\n\n→ Tirar as fotografias do anúncio.\n\nConcorda com o meu calendário? Diga-me nos comentários.",
-     "ctaAlternativo": null,
-     "titulosAlternativos": "Versão para [Região]: os meses das festas e eventos locais.",
-     "palavras": 40,
-     "limitePalavras": 125
-    },
-    "gravacao": {
-     "cena": "Nota de gravação: o videógrafo diz a tarefa e o consultor responde com o mês, sem pensar muito. Justificação curta em 2 ou 3. Na edição, um calendário de 2027 com o mês a acender.",
-     "objetivo": null,
-     "formato": null,
-     "notas": [
-      "Os meses são opinião do consultor: não apresentar como regra."
-     ]
-    },
-    "textoLegal": null,
-    "tendenciaDetalhe": {
-     "descricao": "O videógrafo diz uma tarefa e o consultor responde com um mês de 2027.",
-     "sinal": "Formato original de respostas rápidas. Sem sinal medido nas redes.",
-     "comoAdaptar": "Respostas de uma palavra (o mês), com justificação curta em 2 ou 3. Dá um critério útil para planear o ano."
-    },
-    "videos": [],
-    "fontes": [
-     {
-      "nome": "Metodologia de Scripting NPMedia 5.0",
-      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
-     }
-    ]
-   },
-   {
-    "id": "BR6",
-    "categoria": "branding",
-    "tipo": "dinamica",
-    "tema": "imobiliario",
-    "subtema": null,
-    "regiao": "nacional",
-    "forcaSinal": "novo",
-    "nome": "Envelhece bem ou mal?",
-    "tendencia": "\"Isto envelhece bem ou mal?\": formato de moda e decoração aplicado aos pormenores de uma casa",
-    "porqueFunciona": "Vem de outro nicho e responde a uma dúvida real de quem faz obras: o que vai continuar a valer daqui a 10 anos. Simples de gravar e dá conversa nos comentários.",
-    "adicionadoEm": "2026-12-14",
-    "copy": {
-     "titulo": "[Nome], isto envelhece bem ou mal numa casa?",
-     "subtitulo": null,
-     "corpo": [
-      "→ Cozinha em open space.",
-      "→ Banheira.",
-      "→ Painéis solares.",
-      "→ Piscina.",
-      "→ Alcatifa.",
-      "→ Escritório em casa.",
-      "→ Porta blindada.",
-      "Qual destas tem na sua casa? Diga-me nos comentários."
-     ],
-     "textoCompleto": "[Nome], isto envelhece bem ou mal numa casa?\n\n→ Cozinha em open space.\n\n→ Banheira.\n\n→ Painéis solares.\n\n→ Piscina.\n\n→ Alcatifa.\n\n→ Escritório em casa.\n\n→ Porta blindada.\n\nQual destas tem na sua casa? Diga-me nos comentários.",
-     "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com dois consultores que respondem ao mesmo tempo e discordam.",
-     "palavras": 31,
-     "limitePalavras": 125
-    },
-    "gravacao": {
-     "cena": "Nota de gravação: respostas rápidas (\"bem\" ou \"mal\"), 5 a 10 segundos cada. Justificação de uma frase em 2 ou 3. Na edição, um polegar para cima ou para baixo.",
-     "objetivo": null,
-     "formato": null,
-     "notas": []
-    },
-    "textoLegal": null,
-    "tendenciaDetalhe": {
-     "descricao": "O videógrafo diz um pormenor de uma casa e o consultor responde se envelhece bem ou mal na hora de vender.",
-     "sinal": "Formato vindo da moda e da decoração. Sem sinal medido nas redes.",
-     "comoAdaptar": "Duas respostas possíveis, rápidas, com justificação curta. Mostra o que valoriza uma casa ao longo dos anos."
-    },
-    "videos": [],
-    "fontes": [
-     {
-      "nome": "Metodologia de Scripting NPMedia 5.0",
-      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
      }
     ]
    },
@@ -637,11 +508,24 @@
     "textoLegal": null,
     "tendenciaDetalhe": {
      "descricao": "O videógrafo dá duas opções (centro ou fora do centro) e o consultor escolhe uma.",
-     "sinal": "Diário Imobiliário, 11 dez (procura na periferia de Lisboa). Sem sinal medido nas redes.",
+     "sinal": "Diário Imobiliário, 11 dez (procura na periferia de Lisboa). Sem sinal medido nas redes. Vídeo de referência (TikTok, 15 dez): @samuelcosta_consultor com 1062 gostos.",
      "comoAdaptar": "Escolhas rápidas entre o centro e a periferia de [Região], com justificação curta nas mais difíceis."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@samuelcosta_consultor",
+      "url": "https://www.tiktok.com/@samuelcosta_consultor/video/7679449207245262112",
+      "legenda": "Trabalho todos os dias nestas 5 zonas, e cada uma tem um perfil diferente de comprador. Concordas com a ordem?",
+      "metrica": "1062 gostos (15 dez)",
+      "data": "29 ago 2026"
+     }
+    ],
     "fontes": [
+     {
+      "nome": "TikTok, @samuelcosta_consultor, 29 ago 2026",
+      "url": "https://www.tiktok.com/@samuelcosta_consultor/video/7679449207245262112"
+     },
      {
       "nome": "Diário Imobiliário, 11/12/2026: Procura de habitação desloca-se para a periferia de Lisboa e preços disparam na Margem Sul",
       "url": "https://www.diarioimobiliario.pt/Procura-de-habitacao-desloca-se-para-a-periferia-de-Lisboa-e-precos-disparam-na-Margem-Sul"
@@ -880,11 +764,24 @@
     "textoLegal": "[Firma], Lda., intermediário de crédito [vinculado / a título acessório / não vinculado], registado no Banco de Portugal sob o n.º [número de registo], que presta o(s) serviço(s) de [serviços autorizados], com vínculo a [denominação social completa dos bancos] [se aplicável: em exclusividade]. Tem de estar no ecrã durante todo o vídeo, em texto legível.",
     "tendenciaDetalhe": {
      "descricao": "Em 2025, 7,8% dos devedores de 36 a 45 anos e 7,1% dos de 18 a 35 renegociaram ou transferiram o crédito; com ensino superior 7%, com secundário 4%. As renegociações e transferências pesaram 62% das novas operações em 2023 e 27% em 2025.",
-     "sinal": "Jornal PT50/SAPO, 10 dez. Sem sinal medido nas redes.",
+     "sinal": "Jornal PT50/SAPO, 10 dez. Sem sinal medido nas redes. Vídeo de referência (TikTok, 15 dez): @diogopmarques com 394 gostos.",
      "comoAdaptar": "Branding de valor: três dados do Banco de Portugal e a leitura do intermediário."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@diogopmarques",
+      "url": "https://www.tiktok.com/@diogopmarques/video/7581188254876060961",
+      "legenda": "A transferência de crédito habitação continua a ser um dos “segredos” das finanças pessoais.",
+      "metrica": "394 gostos (15 dez)",
+      "data": "7 dez 2025"
+     }
+    ],
     "fontes": [
+     {
+      "nome": "TikTok, @diogopmarques, 7 dez 2025",
+      "url": "https://www.tiktok.com/@diogopmarques/video/7581188254876060961"
+     },
      {
       "nome": "Jornal PT50/SAPO, 10/12/2026: Subida dos juros leva quase 180 mil devedores a renegociarem ou transferirem empréstimos em 2023",
       "url": "https://sapo.pt/artigo/subida-dos-juros-leva-quase-180-mil-devedores-a-renegociarem-ou-transferirem-emprestimos-em-2023-6b1a8fa0fe173f2a74355739"
@@ -934,11 +831,40 @@
     "textoLegal": "[Firma], Lda., intermediário de crédito [vinculado / a título acessório / não vinculado], registado no Banco de Portugal sob o n.º [número de registo], que presta o(s) serviço(s) de [serviços autorizados], com vínculo a [denominação social completa dos bancos] [se aplicável: em exclusividade]. Tem de estar no ecrã durante todo o vídeo, em texto legível.",
     "tendenciaDetalhe": {
      "descricao": "O videógrafo diz uma tarefa e o intermediário responde \"antes\" ou \"depois\" da passagem de ano.",
-     "sinal": "Formato original de respostas rápidas. Sem sinal medido nas redes.",
+     "sinal": "Formato original de respostas rápidas. Sem sinal medido nas redes. Vídeo de referência (TikTok, 15 dez): @brunomartinspt com 1102 gostos.",
      "comoAdaptar": "Respostas de uma palavra, com justificação curta em 2 ou 3. Útil no fim do ano."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@brunomartinspt",
+      "url": "https://www.tiktok.com/@brunomartinspt/video/7708792639616781601",
+      "legenda": "Até que enfim!!! A partir de 2027 vai deixar de pagar para antecipar o seu empréstimo!",
+      "metrica": "1102 gostos (15 dez)",
+      "data": "16 nov 2026"
+     },
+     {
+      "plataforma": "Instagram",
+      "autor": "@rafafinancas.pt",
+      "url": "https://www.instagram.com/p/DWrqKXaDa-C/",
+      "legenda": "O teu banco espera que nunca aprendas isto. Um crédito habitação a 30 anos não significa 30 anos.",
+      "metrica": "12 mil gostos (15 dez)",
+      "data": "3 abr 2026"
+     },
+     {
+      "plataforma": "Instagram",
+      "autor": "@penny_sem_tretas",
+      "url": "https://www.instagram.com/p/DgxWR29yvu3/",
+      "legenda": "Amortizar o crédito habitação com 100 € por mês: quantos anos…",
+      "metrica": "n/d (15 dez)",
+      "data": "10 dez 2026"
+     }
+    ],
     "fontes": [
+     {
+      "nome": "TikTok, @brunomartinspt, 16 nov 2026",
+      "url": "https://www.tiktok.com/@brunomartinspt/video/7708792639616781601"
+     },
      {
       "nome": "Metodologia de Scripting NPMedia 5.0",
       "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
@@ -1137,68 +1063,27 @@
     "textoLegal": "[Firma], Lda., intermediário de crédito [vinculado / a título acessório / não vinculado], registado no Banco de Portugal sob o n.º [número de registo], que presta o(s) serviço(s) de [serviços autorizados], com vínculo a [denominação social completa dos bancos] [se aplicável: em exclusividade]. Tem de estar no ecrã durante todo o vídeo, em texto legível.",
     "tendenciaDetalhe": {
      "descricao": "Explicar, sem taxas, o que acontece em cada forma de pagar as compras de Natal: cartão não pago por inteiro, prestações que se somam, e poupança.",
-     "sinal": "e-konomista, 3 dez. Sem sinal medido nas redes.",
+     "sinal": "e-konomista, 3 dez. Sem sinal medido nas redes. Vídeo de referência (TikTok, 15 dez): @zedosalario com 27 gostos.",
      "comoAdaptar": "Branding de valor com 3 pontos e a opinião do intermediário."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@zedosalario",
+      "url": "https://www.tiktok.com/@zedosalario/video/7717070318258490631",
+      "legenda": "O Zé parcelou o Natal em 12x… e a última parcela cai no pior dia possível",
+      "metrica": "27 gostos (15 dez)",
+      "data": "dez 2026"
+     }
+    ],
     "fontes": [
+     {
+      "nome": "TikTok, @zedosalario, dez 2026",
+      "url": "https://www.tiktok.com/@zedosalario/video/7717070318258490631"
+     },
      {
       "nome": "e-konomista, 3/12/2026: Natal a crédito: a fatura das prendas que só chega em janeiro",
       "url": "https://www.e-konomista.pt/natal-a-credito/"
-     }
-    ]
-   },
-   {
-    "id": "CRG-BD1",
-    "categoria": "branding",
-    "tipo": "dinamica",
-    "tema": "credito",
-    "subtema": "geral",
-    "regiao": "nacional",
-    "forcaSinal": "novo",
-    "nome": "Frases da consoada: dinheiro",
-    "tendencia": "Fim do ano: as frases sobre dinheiro e créditos que a família diz à mesa da consoada, em formato \"certo ou errado\"",
-    "porqueFunciona": "Rápido de gravar e muito reconhecível. Desfaz ideias feitas sobre crédito sem números, como pede o guia de comunicação.",
-    "adicionadoEm": "2026-12-14",
-    "copy": {
-     "titulo": "[Nome], frases da consoada sobre dinheiro. Certo ou errado?",
-     "subtitulo": null,
-     "corpo": [
-      "→ \"Cartão de crédito é dinheiro extra.\"",
-      "→ \"Juntar os créditos todos resolve tudo.\"",
-      "→ \"Pagar o mínimo do cartão chega.\"",
-      "→ \"Crédito pessoal é sempre mau.\"",
-      "→ \"Quem tem dívidas não pode pedir mais nada.\"",
-      "→ \"Comprar em prestações não é crédito.\"",
-      "Qual destas já ouviste à mesa? Diz-me nos comentários."
-     ],
-     "textoCompleto": "[Nome], frases da consoada sobre dinheiro. Certo ou errado?\n\n→ \"Cartão de crédito é dinheiro extra.\"\n\n→ \"Juntar os créditos todos resolve tudo.\"\n\n→ \"Pagar o mínimo do cartão chega.\"\n\n→ \"Crédito pessoal é sempre mau.\"\n\n→ \"Quem tem dívidas não pode pedir mais nada.\"\n\n→ \"Comprar em prestações não é crédito.\"\n\nQual destas já ouviste à mesa? Diz-me nos comentários.",
-     "ctaAlternativo": null,
-     "titulosAlternativos": null,
-     "palavras": 55,
-     "limitePalavras": 125
-    },
-    "gravacao": {
-     "cena": "Nota de gravação: o videógrafo diz a frase com tom de tio à mesa e o intermediário responde \"certo\" ou \"errado\", rápido. Justificação de uma frase em 2 ou 3. Na edição, uma mesa posta no ecrã.",
-     "objetivo": null,
-     "formato": null,
-     "notas": [
-      "Na frase de juntar créditos: dizer que pode baixar a prestação mas aumentar o custo total.",
-      "Não prometer aprovação, melhores condições nem poupança.",
-      "**Texto legal obrigatório:** ver o bloco abaixo. Todo o vídeo de crédito leva a identificação do intermediário."
-     ]
-    },
-    "textoLegal": "[Firma], Lda., intermediário de crédito [vinculado / a título acessório / não vinculado], registado no Banco de Portugal sob o n.º [número de registo], que presta o(s) serviço(s) de [serviços autorizados], com vínculo a [denominação social completa dos bancos] [se aplicável: em exclusividade]. Tem de estar no ecrã durante todo o vídeo, em texto legível.",
-    "tendenciaDetalhe": {
-     "descricao": "O videógrafo diz frases sobre dinheiro que se ouvem na consoada e o intermediário responde \"certo\" ou \"errado\".",
-     "sinal": "Formato original da época. Sem sinal medido nas redes.",
-     "comoAdaptar": "Cada frase é uma ideia feita sobre créditos; a justificação curta entrega valor."
-    },
-    "videos": [],
-    "fontes": [
-     {
-      "nome": "Metodologia de Scripting NPMedia 5.0",
-      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
      }
     ]
    },
@@ -1287,11 +1172,24 @@
     "textoLegal": null,
     "tendenciaDetalhe": {
      "descricao": "A câmara aprovou a 11 dez o projeto do quarteirão da Portugália: 44 fogos, uma residência de estudantes com 171 unidades e 12 casas de renda acessível que passam para o município como contrapartida.",
-     "sinal": "NoticiasLx, 13 dez; Lisboa para Pessoas, 8 dez. Sem sinal medido nas redes.",
+     "sinal": "NoticiasLx, 13 dez; Lisboa para Pessoas, 8 dez. Sem sinal medido nas redes. Vídeo de referência (TikTok, 15 dez): @finezacapeleferna com 1951 gostos.",
      "comoAdaptar": "Surfar ondas local: o consultor explica o projeto em três números e dá a sua opinião."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@finezacapeleferna",
+      "url": "https://www.tiktok.com/@finezacapeleferna/video/7601983326014016776",
+      "legenda": "Rendas altas? Talvez isto lhe interesse!",
+      "metrica": "1951 gostos (15 dez)",
+      "data": "1 fev 2026"
+     }
+    ],
     "fontes": [
+     {
+      "nome": "TikTok, @finezacapeleferna, 1 fev 2026",
+      "url": "https://www.tiktok.com/@finezacapeleferna/video/7601983326014016776"
+     },
      {
       "nome": "NoticiasLx, 13/12/2026: Quarteirão da Portugália aprovado com 12 casas acessíveis",
       "url": "https://noticiaslx.pt/2026/12/13/quarteirao-da-portugalia-12-casas/"
@@ -1590,11 +1488,24 @@
     "textoLegal": null,
     "tendenciaDetalhe": {
      "descricao": "A Gaiurb abriu quatro concursos com 186 casas no regime de arrendamento acessível, para jovens, casais, forças de segurança e público em geral. Candidaturas de 5 dez a 10 jan; é preciso viver ou trabalhar em Gaia.",
-     "sinal": "Viva Porto, 7 dez. Sem sinal medido nas redes.",
+     "sinal": "Viva Porto, 7 dez. Sem sinal medido nas redes. Vídeo de referência (TikTok, 15 dez): @camaramunicipaldegaia com 196 gostos.",
      "comoAdaptar": "Branding de valor com informação útil e prazo: quem se pode candidatar e até quando."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@camaramunicipaldegaia",
+      "url": "https://www.tiktok.com/@camaramunicipaldegaia/video/7679126086277401878",
+      "legenda": "Mais habitação social e rendas acessíveis para o futuro de Gaia.",
+      "metrica": "196 gostos (15 dez)",
+      "data": "28 ago 2026"
+     }
+    ],
     "fontes": [
+     {
+      "nome": "TikTok, @camaramunicipaldegaia, 28 ago 2026",
+      "url": "https://www.tiktok.com/@camaramunicipaldegaia/video/7679126086277401878"
+     },
      {
       "nome": "Viva Porto, 7/12/2026: 186 casas para arrendar a preços acessíveis em Gaia: candidaturas abertas até 10 de janeiro",
       "url": "https://viva-porto.pt/186-casas-para-arrendar-a-precos-acessiveis-em-gaia-candidaturas-abertas-ate-10-de-janeiro/"
@@ -2567,57 +2478,6 @@
     ]
    },
    {
-    "id": "PI1",
-    "categoria": "lead",
-    "tipo": "pi",
-    "tema": "imobiliario",
-    "subtema": null,
-    "regiao": "nacional",
-    "forcaSinal": "novo",
-    "nome": "Uma consoada para a família toda",
-    "tendencia": "Época de Natal: a casa onde cabe a família toda",
-    "porqueFunciona": "Em dezembro, quem tem a família a crescer pensa no espaço para receber. Um PI que abre com a consoada mostra o benefício antes dos metros quadrados.",
-    "adicionadoEm": "2026-12-07",
-    "copy": {
-     "titulo": "Este ano, a consoada cabe toda aqui: [Moradia] [T4] em [Localização], por [Preço] euros.",
-     "subtitulo": null,
-     "corpo": [
-      "A sala de [X] metros quadrados tem espaço para uma mesa de [12] pessoas e [abre para o jardim].",
-      "A cozinha [equipada] [com ilha] deixa cozinhar e conversar ao mesmo tempo.",
-      "Os [quatro] quartos dão para receber quem vem de fora, [um deles em suite no piso térreo].",
-      "No exterior, [jardim / terraço / churrasqueira] para os dias de festa o ano todo.",
-      "E para completar, [garagem para dois carros / lareira / aquecimento central].",
-      "Casas com este espaço em [Localização] são poucas e não ficam à espera. Clique em \"Saber mais\" e agende a sua visita, sem compromisso."
-     ],
-     "textoCompleto": "Este ano, a consoada cabe toda aqui: [Moradia] [T4] em [Localização], por [Preço] euros.\n\nA sala de [X] metros quadrados tem espaço para uma mesa de [12] pessoas e [abre para o jardim].\n\nA cozinha [equipada] [com ilha] deixa cozinhar e conversar ao mesmo tempo.\n\nOs [quatro] quartos dão para receber quem vem de fora, [um deles em suite no piso térreo].\n\nNo exterior, [jardim / terraço / churrasqueira] para os dias de festa o ano todo.\n\nE para completar, [garagem para dois carros / lareira / aquecimento central].\n\nCasas com este espaço em [Localização] são poucas e não ficam à espera. Clique em \"Saber mais\" e agende a sua visita, sem compromisso.",
-     "ctaAlternativo": null,
-     "titulosAlternativos": "Para quem precisa de espaço para todos: [Moradia] [T4] em [Localização] por [Preço] euros.",
-     "palavras": 109,
-     "limitePalavras": 110
-    },
-    "gravacao": {
-     "cena": "abrir com a mesa posta na sala e o consultor a contar os lugares com o dedo. Na edição, o número de lugares a aparecer.",
-     "objetivo": null,
-     "formato": null,
-     "notas": [
-      "Só para imóveis com sala grande. Não montar uma mesa que a sala não comporta."
-     ]
-    },
-    "textoLegal": null,
-    "tendenciaDetalhe": {
-     "descricao": "Formato original da época: o gancho do título é a consoada com a família toda à mesa.",
-     "sinal": "Formato original da época. Sem sinal medido nas redes.",
-     "comoAdaptar": "O Natal entra só no gancho do título; os pontos dão prioridade à sala, à cozinha e aos quartos para receber."
-    },
-    "videos": [],
-    "fontes": [
-     {
-      "nome": "Metodologia de Scripting NPMedia 5.0",
-      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
-     }
-    ]
-   },
-   {
     "id": "PI2",
     "categoria": "lead",
     "tipo": "pi",
@@ -3142,162 +3002,6 @@
     ]
    },
    {
-    "id": "BR6",
-    "categoria": "branding",
-    "tipo": "dinamica",
-    "tema": "imobiliario",
-    "subtema": null,
-    "regiao": "nacional",
-    "forcaSinal": "novo",
-    "nome": "Um desejo para 2027",
-    "tendencia": "Fim do ano: pedidos e desejos para o ano novo, aplicados à habitação na zona",
-    "porqueFunciona": "Fácil de gravar e muito da época. Cada desejo mostra a opinião do consultor sobre o mercado local, por isso entrega valor sem parecer uma aula.",
-    "adicionadoEm": "2026-12-07",
-    "copy": {
-     "titulo": "[Nome], um desejo para 2027 em [Região]. Para…",
-     "subtitulo": null,
-     "corpo": [
-      "→ …quem vai vender casa?",
-      "→ …quem vai comprar a primeira casa?",
-      "→ …os senhorios?",
-      "→ …a câmara de [Concelho]?",
-      "→ …os seus clientes?",
-      "→ …e para si?",
-      "E o seu desejo para 2027, qual é? Diga-me nos comentários."
-     ],
-     "textoCompleto": "[Nome], um desejo para 2027 em [Região]. Para…\n\n→ …quem vai vender casa?\n\n→ …quem vai comprar a primeira casa?\n\n→ …os senhorios?\n\n→ …a câmara de [Concelho]?\n\n→ …os seus clientes?\n\n→ …e para si?\n\nE o seu desejo para 2027, qual é? Diga-me nos comentários.",
-     "ctaAlternativo": null,
-     "titulosAlternativos": "Versão \"12 passas, 12 desejos\": 12 respostas muito curtas.",
-     "palavras": 41,
-     "limitePalavras": 125
-    },
-    "gravacao": {
-     "cena": "Nota de gravação: o videógrafo diz \"para quem…\" e o consultor responde com um desejo numa frase, sem pensar muito, 5 a 10 segundos. Justificação curta em 2 ou 3 (quem vende, jovens, câmara). Na edição, uma estrela cadente ou passas de ano a cada resposta.",
-     "objetivo": null,
-     "formato": null,
-     "notas": [
-      "Publicar entre o Natal e o início de janeiro."
-     ]
-    },
-    "textoLegal": null,
-    "tendenciaDetalhe": {
-     "descricao": "O consultor diz um desejo para 2027 para cada pessoa do mercado: quem vende, quem compra, os jovens, os senhorios, a câmara e ele próprio.",
-     "sinal": "Formato original da época (desejos de ano novo), ainda não usado no radar. Sem sinal medido nas redes.",
-     "comoAdaptar": "Leve e pessoal, mas cada desejo diz o que o consultor acha que falta na zona. Justificação curta em 2 ou 3."
-    },
-    "videos": [],
-    "fontes": [
-     {
-      "nome": "Metodologia de Scripting NPMedia 5.0",
-      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
-     }
-    ]
-   },
-   {
-    "id": "BR7",
-    "categoria": "branding",
-    "tipo": "dinamica",
-    "tema": "imobiliario",
-    "subtema": null,
-    "regiao": "nacional",
-    "forcaSinal": "novo",
-    "nome": "Sim, não ou depende?",
-    "tendencia": "Respostas de uma palavra: \"sim, não ou depende\" às perguntas que os proprietários fazem",
-    "porqueFunciona": "Responde em 30 segundos às dúvidas que o consultor ouve todas as semanas. O \"depende\" é o gancho: obriga a uma justificação curta, que é onde está o valor.",
-    "adicionadoEm": "2026-12-07",
-    "copy": {
-     "titulo": "[Nome], só pode responder sim, não ou depende.",
-     "subtitulo": null,
-     "corpo": [
-      "→ Vale a pena vender casa no inverno?",
-      "→ Fazer obras antes de vender aumenta o preço?",
-      "→ Pôr um preço alto para ter margem de negociação funciona?",
-      "→ Uma casa vazia vende pior?",
-      "→ Posso vender uma casa herdada sem todos os herdeiros?",
-      "→ Vender sozinho poupa dinheiro?",
-      "Concorda com as minhas respostas? Diga-me nos comentários."
-     ],
-     "textoCompleto": "[Nome], só pode responder sim, não ou depende.\n\n→ Vale a pena vender casa no inverno?\n\n→ Fazer obras antes de vender aumenta o preço?\n\n→ Pôr um preço alto para ter margem de negociação funciona?\n\n→ Uma casa vazia vende pior?\n\n→ Posso vender uma casa herdada sem todos os herdeiros?\n\n→ Vender sozinho poupa dinheiro?\n\nConcorda com as minhas respostas? Diga-me nos comentários.",
-     "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com dois consultores a responder ao mesmo tempo.",
-     "palavras": 59,
-     "limitePalavras": 125
-    },
-    "gravacao": {
-     "cena": "Nota de gravação: o videógrafo faz a pergunta e o consultor responde numa palavra, rápido. Justificação de uma frase em 2 ou 3 (os \"depende\"). Na edição, as três palavras no ecrã e a escolhida acende.",
-     "objetivo": null,
-     "formato": null,
-     "notas": [
-      "Na pergunta dos herdeiros, a resposta é \"não\" sem acordo de todos: não aprofundar a lei."
-     ]
-    },
-    "textoLegal": null,
-    "tendenciaDetalhe": {
-     "descricao": "O videógrafo faz perguntas rápidas sobre vender casa e o consultor só pode responder \"sim\", \"não\" ou \"depende\".",
-     "sinal": "Formato original de perguntas rápidas, ainda não usado no radar. Sem sinal medido nas redes.",
-     "comoAdaptar": "Respostas de uma palavra, com justificação curta nas que forem \"depende\". Mostra critério e desfaz ideias feitas."
-    },
-    "videos": [],
-    "fontes": [
-     {
-      "nome": "Metodologia de Scripting NPMedia 5.0",
-      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
-     }
-    ]
-   },
-   {
-    "id": "BR8",
-    "categoria": "branding",
-    "tipo": "dinamica",
-    "tema": "imobiliario",
-    "subtema": null,
-    "regiao": "nacional",
-    "forcaSinal": "novo",
-    "nome": "Os prémios de 2026",
-    "tendencia": "Fim do ano: \"prémios\" do ano (o melhor, o mais estranho, o mais rápido), à maneira das cerimónias de prémios",
-    "porqueFunciona": "Leve, curioso e cheio de bastidores, que aproximam o consultor da audiência. A \"zona revelação\" e a \"pergunta do ano\" entregam informação útil sobre a região.",
-    "adicionadoEm": "2026-12-07",
-    "copy": {
-     "titulo": "[Nome], os prémios de 2026 em [Região]. E o prémio vai para…",
-     "subtitulo": null,
-     "corpo": [
-      "→ …a zona revelação do ano.",
-      "→ …a visita mais rápida até à proposta.",
-      "→ …o pedido mais estranho de um comprador.",
-      "→ …a pergunta que mais ouvi.",
-      "→ …o momento mais emocionante.",
-      "Que prémio dava ao seu 2026? Diga-me nos comentários."
-     ],
-     "textoCompleto": "[Nome], os prémios de 2026 em [Região]. E o prémio vai para…\n\n→ …a zona revelação do ano.\n\n→ …a visita mais rápida até à proposta.\n\n→ …o pedido mais estranho de um comprador.\n\n→ …a pergunta que mais ouvi.\n\n→ …o momento mais emocionante.\n\nQue prémio dava ao seu 2026? Diga-me nos comentários.",
-     "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com dois consultores, um entrega e o outro recebe os prémios.",
-     "palavras": 49,
-     "limitePalavras": 125
-    },
-    "gravacao": {
-     "cena": "Nota de gravação: o videógrafo anuncia cada prémio e o consultor responde de imediato, 5 a 10 segundos. Justificação curta em 2 ou 3 (zona revelação, pergunta do ano). Na edição, um envelope a abrir e uma estatueta.",
-     "objetivo": null,
-     "formato": null,
-     "notas": [
-      "Sem nomes de clientes nem moradas.",
-      "Não gravar com BR2 nem com o W49 BR9 na mesma sessão (mesmo tema de balanço)."
-     ]
-    },
-    "textoLegal": null,
-    "tendenciaDetalhe": {
-     "descricao": "O consultor entrega os seus \"prémios de 2026\": a visita mais rápida, o pedido mais estranho, a zona revelação, a pergunta que mais ouviu.",
-     "sinal": "Formato original de fim de ano. Sem sinal medido nas redes.",
-     "comoAdaptar": "Respostas rápidas e verdadeiras, sem nomes de clientes. Cada prémio mostra um pedaço do dia a dia e do mercado local."
-    },
-    "videos": [],
-    "fontes": [
-     {
-      "nome": "Metodologia de Scripting NPMedia 5.0",
-      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
-     }
-    ]
-   },
-   {
     "id": "BR11",
     "categoria": "branding",
     "tipo": "branding-extenso",
@@ -3811,60 +3515,6 @@
      {
       "nome": "ECO, 2/12/2026: Juros do novo crédito da casa sobem para máximos de ano e meio",
       "url": "https://eco.sapo.pt/2026/12/02/juros-do-novo-credito-da-casa-sobem-para-maximos-de-ano-e-meio/"
-     }
-    ]
-   },
-   {
-    "id": "CRD-BD1",
-    "categoria": "branding",
-    "tipo": "dinamica",
-    "tema": "credito",
-    "subtema": "habitacao",
-    "regiao": "nacional",
-    "forcaSinal": "novo",
-    "nome": "Sim, não ou depende: crédito habitação",
-    "tendencia": "Respostas de uma palavra: \"sim, não ou depende\" às perguntas sobre crédito habitação",
-    "porqueFunciona": "Responde em 30 segundos às dúvidas mais repetidas, sem números. O \"depende\" mostra que cada caso é um caso, o que reforça a confiança no intermediário.",
-    "adicionadoEm": "2026-12-07",
-    "copy": {
-     "titulo": "[Nome], crédito habitação: só podes responder sim, não ou depende.",
-     "subtitulo": null,
-     "corpo": [
-      "→ Taxa fixa é mais segura?",
-      "→ Posso pedir crédito sem entrada?",
-      "→ Mudar de banco compensa?",
-      "→ Recibos verdes dificultam o crédito?",
-      "→ A pré-aprovação garante o crédito?",
-      "→ Amortizar é sempre boa ideia?",
-      "Concordas com as minhas respostas? Diz-me nos comentários."
-     ],
-     "textoCompleto": "[Nome], crédito habitação: só podes responder sim, não ou depende.\n\n→ Taxa fixa é mais segura?\n\n→ Posso pedir crédito sem entrada?\n\n→ Mudar de banco compensa?\n\n→ Recibos verdes dificultam o crédito?\n\n→ A pré-aprovação garante o crédito?\n\n→ Amortizar é sempre boa ideia?\n\nConcordas com as minhas respostas? Diz-me nos comentários.",
-     "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com dois intermediários a responder ao mesmo tempo.",
-     "palavras": 47,
-     "limitePalavras": 125
-    },
-    "gravacao": {
-     "cena": "Nota de gravação: o videógrafo faz a pergunta e o intermediário responde numa palavra. Justificação de uma frase em 2 ou 3 (os \"depende\"). Na edição, as três palavras no ecrã e a escolhida acende.",
-     "objetivo": null,
-     "formato": null,
-     "notas": [
-      "Respostas como opinião geral, não conselho para cada caso.",
-      "A pré-aprovação não garante o crédito: a resposta certa é \"não\".",
-      "**Texto legal obrigatório:** ver o bloco abaixo. Todo o vídeo de crédito leva a identificação do intermediário."
-     ]
-    },
-    "textoLegal": "[Firma], Lda., intermediário de crédito [vinculado / a título acessório / não vinculado], registado no Banco de Portugal sob o n.º [número de registo], que presta o(s) serviço(s) de [serviços autorizados], com vínculo a [denominação social completa dos bancos] [se aplicável: em exclusividade]. Tem de estar no ecrã durante todo o vídeo, em texto legível.",
-    "tendenciaDetalhe": {
-     "descricao": "O videógrafo faz perguntas rápidas sobre crédito habitação e o intermediário só pode responder \"sim\", \"não\" ou \"depende\".",
-     "sinal": "Formato original de perguntas rápidas, ainda não usado no Crédito. Sem sinal medido nas redes.",
-     "comoAdaptar": "Respostas de uma palavra; os \"depende\" levam uma frase de justificação."
-    },
-    "videos": [],
-    "fontes": [
-     {
-      "nome": "Metodologia de Scripting NPMedia 5.0",
-      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
      }
     ]
    },
@@ -12618,216 +12268,6 @@
      {
       "nome": "Instagram, @corretorluistoniazzo, 17 set 2026",
       "url": "https://www.instagram.com/p/DdaDhQZAE3z/"
-     }
-    ]
-   },
-   {
-    "id": "BR2",
-    "categoria": "branding",
-    "tipo": "dinamica",
-    "tema": "imobiliario",
-    "subtema": null,
-    "regiao": "nacional",
-    "forcaSinal": "novo",
-    "nome": "Desculpa ou motivo?",
-    "tendencia": "Dinâmica \"desculpa ou motivo?\": as frases que os proprietários usam para adiar a venda",
-    "porqueFunciona": "Mostra a forma de pensar do consultor sobre as dúvidas reais de quem vende, em 30 segundos. Cada justificação é uma ideia útil, como pede a metodologia nas dinâmicas.",
-    "adicionadoEm": "2026-11-17",
-    "copy": {
-     "titulo": "[Nome], esta frase é uma desculpa ou um motivo para adiar a venda?",
-     "subtitulo": null,
-     "corpo": [
-      "→ \"Vou esperar pela primavera.\"",
-      "→ \"Primeiro tenho de encontrar a próxima casa.\"",
-      "→ \"Os meus irmãos ainda não decidiram.\"",
-      "→ \"Vou esperar que os preços subam mais.\"",
-      "→ \"A casa precisa de obras.\"",
-      "→ \"Não tenho tempo para visitas.\"",
-      "E a sua, é desculpa ou motivo? Diga-me nos comentários."
-     ],
-     "textoCompleto": "[Nome], esta frase é uma desculpa ou um motivo para adiar a venda?\n\n→ \"Vou esperar pela primavera.\"\n\n→ \"Primeiro tenho de encontrar a próxima casa.\"\n\n→ \"Os meus irmãos ainda não decidiram.\"\n\n→ \"Vou esperar que os preços subam mais.\"\n\n→ \"A casa precisa de obras.\"\n\n→ \"Não tenho tempo para visitas.\"\n\nE a sua, é desculpa ou motivo? Diga-me nos comentários.",
-     "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com dois consultores: um lê a frase, o outro responde.",
-     "palavras": 57,
-     "limitePalavras": 125
-    },
-    "gravacao": {
-     "cena": "Nota de gravação: o videógrafo lê cada frase e o consultor responde rápido (5 a 10 segundos): \"desculpa\" ou \"motivo\". Justificação curta em 2 ou 3 (primavera, próxima casa, obras). Na edição, carimbo \"DESCULPA\" ou \"MOTIVO\" no ecrã.",
-     "objetivo": null,
-     "formato": null,
-     "notas": [
-      "Tom leve, sem gozar com quem adia: o consultor reconhece quando é um motivo real."
-     ]
-    },
-    "textoLegal": null,
-    "tendenciaDetalhe": {
-     "descricao": "O videógrafo lê frases que os proprietários dizem para adiar a venda e o consultor responde se é uma desculpa ou um motivo real.",
-     "sinal": "Formato original. Parte das \"frases exatas que os proprietários usam para adiar a venda\", da matriz de extração da metodologia 5.0. Sem sinal medido nas redes.",
-     "comoAdaptar": "Respostas rápidas, com uma frase de justificação em 2 ou 3. O consultor mostra que conhece as dúvidas de quem vende."
-    },
-    "videos": [],
-    "fontes": [
-     {
-      "nome": "Metodologia de Scripting NPMedia 5.0, matriz de extração residencial",
-      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
-     }
-    ]
-   },
-   {
-    "id": "BR3",
-    "categoria": "branding",
-    "tipo": "dinamica",
-    "tema": "imobiliario",
-    "subtema": null,
-    "regiao": "nacional",
-    "forcaSinal": "novo",
-    "nome": "Antes ou depois da escritura?",
-    "tendencia": "Dinâmica \"antes ou depois da escritura?\": os passos da compra e venda por ordem",
-    "porqueFunciona": "Responde à dúvida mais comum de quem nunca vendeu: o que vem primeiro. É útil, rápido de gravar e não repete as escolhas binárias já usadas.",
-    "adicionadoEm": "2026-11-17",
-    "copy": {
-     "titulo": "[Nome], em [Região], isto faz-se antes ou depois da escritura?",
-     "subtitulo": null,
-     "corpo": [
-      "→ Assinar o contrato-promessa?",
-      "→ Pagar o IMT?",
-      "→ A avaliação do banco?",
-      "→ Mudar a luz e a água para o nome do comprador?",
-      "→ Pedir o certificado energético?",
-      "→ Entregar as chaves?",
-      "→ Registar a casa em nome do comprador?",
-      "Alguma destas surpreendeu-o? Diga-me nos comentários."
-     ],
-     "textoCompleto": "[Nome], em [Região], isto faz-se antes ou depois da escritura?\n\n→ Assinar o contrato-promessa?\n\n→ Pagar o IMT?\n\n→ A avaliação do banco?\n\n→ Mudar a luz e a água para o nome do comprador?\n\n→ Pedir o certificado energético?\n\n→ Entregar as chaves?\n\n→ Registar a casa em nome do comprador?\n\nAlguma destas surpreendeu-o? Diga-me nos comentários.",
-     "ctaAlternativo": null,
-     "titulosAlternativos": null,
-     "palavras": 51,
-     "limitePalavras": 125
-    },
-    "gravacao": {
-     "cena": "Nota de gravação: o videógrafo lê cada passo e o consultor aponta para a esquerda (antes) ou para a direita (depois), 5 a 10 segundos cada. Justificação curta em 2 ou 3 (IMT, chaves, registo). Na edição, \"ANTES\" e \"DEPOIS\" nos lados do ecrã.",
-     "objetivo": null,
-     "formato": null,
-     "notas": [
-      "Confirmar as respostas com um solicitador antes de gravar: as chaves e o registo podem variar."
-     ]
-    },
-    "textoLegal": null,
-    "tendenciaDetalhe": {
-     "descricao": "O videógrafo diz um passo do processo de compra e venda e o consultor responde se acontece antes ou depois da escritura.",
-     "sinal": "Formato original. Sem sinal medido nas redes.",
-     "comoAdaptar": "Escolha rápida que ensina a ordem do processo a quem vai comprar ou vender pela primeira vez."
-    },
-    "videos": [],
-    "fontes": [
-     {
-      "nome": "Metodologia de Scripting NPMedia 5.0, dinâmicas",
-      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
-     }
-    ]
-   },
-   {
-    "id": "BR4",
-    "categoria": "branding",
-    "tipo": "dinamica",
-    "tema": "imobiliario",
-    "subtema": null,
-    "regiao": "nacional",
-    "forcaSinal": "novo",
-    "nome": "Normal ou estranho?",
-    "tendencia": "Dinâmica \"normal ou estranho?\": situações das visitas e das propostas",
-    "porqueFunciona": "Situações concretas que o proprietário reconhece, respondidas com a experiência do consultor. Gera comentários com histórias, que é o objetivo do branding.",
-    "adicionadoEm": "2026-11-17",
-    "copy": {
-     "titulo": "[Nome], numa venda de casa em [Região], isto é normal ou estranho?",
-     "subtitulo": null,
-     "corpo": [
-      "→ O comprador pedir para ver a casa duas vezes?",
-      "→ Pedir para visitar a casa à noite?",
-      "→ O comprador trazer os pais à visita?",
-      "→ O proprietário ficar em casa durante a visita?",
-      "→ O comprador abrir todos os armários?",
-      "→ Receber uma proposta no próprio dia da visita?",
-      "Já lhe aconteceu alguma? Diga-me nos comentários."
-     ],
-     "textoCompleto": "[Nome], numa venda de casa em [Região], isto é normal ou estranho?\n\n→ O comprador pedir para ver a casa duas vezes?\n\n→ Pedir para visitar a casa à noite?\n\n→ O comprador trazer os pais à visita?\n\n→ O proprietário ficar em casa durante a visita?\n\n→ O comprador abrir todos os armários?\n\n→ Receber uma proposta no próprio dia da visita?\n\nJá lhe aconteceu alguma? Diga-me nos comentários.",
-     "ctaAlternativo": null,
-     "titulosAlternativos": null,
-     "palavras": 64,
-     "limitePalavras": 125
-    },
-    "gravacao": {
-     "cena": "Nota de gravação: o videógrafo lê a situação e o consultor responde \"normal\" ou \"estranho\" (5 a 10 segundos). Justificação curta em 2 ou 3 (visita à noite, proprietário presente, proposta no dia). Reações espontâneas.",
-     "objetivo": null,
-     "formato": null,
-     "notas": [
-      "Respostas pela experiência do consultor: sem números."
-     ]
-    },
-    "textoLegal": null,
-    "tendenciaDetalhe": {
-     "descricao": "O videógrafo descreve uma situação de uma visita ou negociação e o consultor diz se é normal ou estranho.",
-     "sinal": "Formato original. Sem sinal medido nas redes.",
-     "comoAdaptar": "Mostra a experiência do consultor com situações reais e tranquiliza quem vai vender."
-    },
-    "videos": [],
-    "fontes": [
-     {
-      "nome": "Metodologia de Scripting NPMedia 5.0, dinâmicas",
-      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
-     }
-    ]
-   },
-   {
-    "id": "BR5",
-    "categoria": "branding",
-    "tipo": "dinamica",
-    "tema": "imobiliario",
-    "subtema": null,
-    "regiao": "nacional",
-    "forcaSinal": "novo",
-    "nome": "Na moda ou fora de moda?",
-    "tendencia": "Dinâmica \"na moda ou fora de moda?\": as listas de fim de ano da moda aplicadas à casa",
-    "porqueFunciona": "Ideia de outro sector, a moda, adaptada com valor: o proprietário fica a saber o que pesa na venda. Boa época para a gravar, a chegar ao fim do ano.",
-    "adicionadoEm": "2026-11-17",
-    "copy": {
-     "titulo": "[Nome], para quem compra casa em [Região], isto está na moda ou fora de moda?",
-     "subtitulo": null,
-     "corpo": [
-      "→ Cozinha aberta para a sala?",
-      "→ Banheira?",
-      "→ Alcatifa nos quartos?",
-      "→ Um canto para trabalhar em casa?",
-      "→ Painéis solares?",
-      "→ Marquise?",
-      "→ Piscina?",
-      "Concorda? Diga-me nos comentários."
-     ],
-     "textoCompleto": "[Nome], para quem compra casa em [Região], isto está na moda ou fora de moda?\n\n→ Cozinha aberta para a sala?\n\n→ Banheira?\n\n→ Alcatifa nos quartos?\n\n→ Um canto para trabalhar em casa?\n\n→ Painéis solares?\n\n→ Marquise?\n\n→ Piscina?\n\nConcorda? Diga-me nos comentários.",
-     "ctaAlternativo": null,
-     "titulosAlternativos": "Versão para dois consultores: cada um responde e veem se concordam.",
-     "palavras": 38,
-     "limitePalavras": 125
-    },
-    "gravacao": {
-     "cena": "Nota de gravação: o videógrafo diz o elemento e o consultor responde \"na moda\" ou \"fora de moda\" (5 a 10 segundos), com o polegar para cima ou para baixo. Justificação curta em 2 ou 3, pelo que ouve dos compradores. Na edição, \"IN\" ou \"OUT\" no ecrã.",
-     "objetivo": null,
-     "formato": null,
-     "notas": [
-      "As respostas são opinião do consultor sobre a zona: não as apresentar como dados."
-     ]
-    },
-    "textoLegal": null,
-    "tendenciaDetalhe": {
-     "descricao": "No fim do ano, a moda faz listas do que entra e do que sai. Aqui, o consultor diz o que os compradores da zona procuram numa casa e o que já não valorizam.",
-     "sinal": "Formato inspirado nas listas de fim de ano da moda. Sem sinal medido nas redes.",
-     "comoAdaptar": "Uma escolha rápida por elemento da casa, com a justificação pelo que o consultor ouve dos compradores de [Região]."
-    },
-    "videos": [],
-    "fontes": [
-     {
-      "nome": "Metodologia de Scripting NPMedia 5.0, dinâmicas",
-      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
      }
     ]
    },
