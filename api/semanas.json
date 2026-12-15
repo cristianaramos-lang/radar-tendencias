@@ -2364,42 +2364,52 @@
     "subtema": null,
     "regiao": "nacional",
     "forcaSinal": "novo",
-    "nome": "Baixar o preço: sim ou não?",
-    "tendencia": "Adaptação do lead da semana: 1 em 10 casas baixou o preço (idealista, 14 dez)",
-    "porqueFunciona": "Só uma em cada dez casas baixa o preço, por isso quem vende tem dúvidas. Responder a situações concretas mostra critério e dá confiança.",
+    "nome": "Baixar o preço em [Região]: sim ou não?",
+    "tendencia": "Dinâmica de decisão rápida com o dado do idealista (14 dez): só 1 em 10 casas baixou o preço",
+    "porqueFunciona": "Todos os proprietários têm esta dúvida. A resposta rápida prende e a justificação entrega valor.",
     "adicionadoEm": "2026-12-15",
     "copy": {
-     "titulo": "[Nome], baixar o preço da casa: sim ou não?",
-     "subtitulo": null,
+     "titulo": "Baixar o preço da casa em [Região]: sim ou não?",
+     "subtitulo": "Respondo em 3 segundos",
      "corpo": [
-      "→ Poucas visitas no primeiro mês? Rever o preço.",
-      "→ Muitas visitas e nenhuma proposta? Rever o preço e as fotografias.",
-      "→ Visitas e propostas abaixo do pedido? Falar e ouvir antes de decidir.",
-      "→ Casa com procura e boas propostas? Manter.",
-      "Segundo o idealista, só uma em cada dez casas baixou o preço. Qual é o seu caso? Diga-me nos comentários."
+      "Segundo o idealista, só 1 em 10 casas baixou o preço.",
+      "→ Um mês, poucas visitas? Sim.",
+      "→ Muitas visitas, zero propostas? Não: mude as fotografias.",
+      "→ Propostas abaixo do pedido? Ainda não: negoceie primeiro.",
+      "A minha opinião: baixar à primeira dúvida é desistir cedo.",
+      "E o senhor, baixava ou esperava? Diga-me nos comentários."
      ],
-     "textoCompleto": "[Nome], baixar o preço da casa: sim ou não?\n\n→ Poucas visitas no primeiro mês? Rever o preço.\n\n→ Muitas visitas e nenhuma proposta? Rever o preço e as fotografias.\n\n→ Visitas e propostas abaixo do pedido? Falar e ouvir antes de decidir.\n\n→ Casa com procura e boas propostas? Manter.\n\nSegundo o idealista, só uma em cada dez casas baixou o preço. Qual é o seu caso? Diga-me nos comentários.",
+     "textoCompleto": "Baixar o preço da casa em [Região]: sim ou não?\n\nRespondo em 3 segundos\n\nSegundo o idealista, só 1 em 10 casas baixou o preço.\n\n→ Um mês, poucas visitas? Sim.\n\n→ Muitas visitas, zero propostas? Não: mude as fotografias.\n\n→ Propostas abaixo do pedido? Ainda não: negoceie primeiro.\n\nA minha opinião: baixar à primeira dúvida é desistir cedo.\n\nE o senhor, baixava ou esperava? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com os cenários de [Região].",
-     "palavras": 67,
+     "titulosAlternativos": "Versão a preto e branco, com a placa a cores só no último cenário.",
+     "palavras": 65,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "O consultor responde \"sim\" ou \"não\" ao cenário lido em texto no ecrã, com uma justificação de uma frase. Planos rápidos, um por cenário.",
+     "cena": "Fundo neutro, consultor de pé com duas placas na mão, \"SIM\" (verde) e \"NÃO\" (vermelha). Lê cada cenário em texto no ecrã e levanta a placa de imediato, antes de justificar numa frase. Energia rápida, sem decorar. Referência de formato: vídeo de \"centro ou periferia\" do @samuelcosta_consultor (link nos vídeos de referência).",
      "objetivo": null,
      "formato": null,
      "notas": [
       "Não prometer prazos nem preços.",
-      "Formato \"Isto ou aquilo\" da casa; a novidade é o dado do idealista."
+      "Dinâmica \"Isto ou aquilo\": o valor está na justificação de cada resposta."
      ]
     },
     "textoLegal": null,
     "tendenciaDetalhe": {
      "descricao": "Segundo o idealista, 10% dos anúncios de casas à venda baixaram o preço no 3.º trimestre de 2026. Quem baixou cortou, em média, 39.356 euros, 7% do preço inicial.",
      "sinal": "Notícia do idealista de hoje (14 dez), lida na fonte. Sem sinal medido nas redes.",
-     "comoAdaptar": "Em vez de pedir a avaliação, o consultor responde a quatro situações reais de preço, rápido e sem rodeios."
+     "comoAdaptar": "Quatro cenários de preço respondidos com placas SIM/NÃO e uma frase de justificação cada."
     },
-    "videos": [],
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@samuelcosta_consultor",
+      "url": "https://www.tiktok.com/@samuelcosta_consultor/video/7679449207245262112",
+      "legenda": "Trabalho todos os dias nestas 5 zonas, e cada uma tem um perfil diferente de comprador. Concordas com a ordem?",
+      "metrica": "1062 gostos (15 dez)",
+      "data": "29 ago 2026"
+     }
+    ],
     "fontes": [
      {
       "nome": "idealista, 14/12/2026: Casas à venda com desconto: só 10% da oferta reduziu o preço",
@@ -2415,32 +2425,32 @@
     "subtema": null,
     "regiao": "nacional",
     "forcaSinal": "novo",
-    "nome": "2027 para senhorios: o que ainda não se sabe",
+    "nome": "Senhorios de [Região]: 2027 começa com dúvidas",
     "tendencia": "Adaptação do lead: dúvidas dos senhorios em 2027 (ECO/Lusa, 8 dez)",
-    "porqueFunciona": "Os senhorios estão a decidir se renovam, arrendam ou vendem. Quem explica com calma ganha confiança.",
+    "porqueFunciona": "Os senhorios estão indecisos. Quem separa factos de dúvidas e se posiciona ganha confiança.",
     "adicionadoEm": "2026-12-15",
     "copy": {
-     "titulo": "2027 para senhorios: o que ainda não se sabe",
-     "subtitulo": null,
+     "titulo": "Senhorios de [Região]: 2027 começa com dúvidas",
+     "subtitulo": "Digo o que se sabe e o que ninguém sabe",
      "corpo": [
-      "Se tem uma casa arrendada, 2027 começa com dúvidas.",
-      "Segundo o ECO, está em causa o fim da taxa de 10% no IRS das rendas.",
-      "E a reforma da lei do arrendamento ainda não tem data para a especialidade.",
-      "Até haver decisões, vale a pena ter o contrato à mão e as contas por escrito.",
-      "Eu acompanho isto. Tem dúvidas de senhorio? Escreva-me nos comentários."
+      "Sou [Nome], consultor em [Região].",
+      "Sabe-se: segundo o ECO, está em causa o fim da taxa de 10% no IRS das rendas.",
+      "Ninguém sabe: quando a reforma do arrendamento chega à especialidade.",
+      "A minha opinião: decidir às cegas é o pior que um senhorio pode fazer.",
+      "Fale primeiro com o contabilista. Concorda ou decidiria já? Diga-me nos comentários."
      ],
-     "textoCompleto": "2027 para senhorios: o que ainda não se sabe\n\nSe tem uma casa arrendada, 2027 começa com dúvidas.\n\nSegundo o ECO, está em causa o fim da taxa de 10% no IRS das rendas.\n\nE a reforma da lei do arrendamento ainda não tem data para a especialidade.\n\nAté haver decisões, vale a pena ter o contrato à mão e as contas por escrito.\n\nEu acompanho isto. Tem dúvidas de senhorio? Escreva-me nos comentários.",
+     "textoCompleto": "Senhorios de [Região]: 2027 começa com dúvidas\n\nDigo o que se sabe e o que ninguém sabe\n\nSou [Nome], consultor em [Região].\n\nSabe-se: segundo o ECO, está em causa o fim da taxa de 10% no IRS das rendas.\n\nNinguém sabe: quando a reforma do arrendamento chega à especialidade.\n\nA minha opinião: decidir às cegas é o pior que um senhorio pode fazer.\n\nFale primeiro com o contabilista. Concorda ou decidiria já? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com apenas os dois temas: IRS e lei do arrendamento.",
-     "palavras": 74,
+     "titulosAlternativos": "Versão com a pergunta \"Renova o contrato ou vende?\" no início.",
+     "palavras": 75,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor a falar de frente, com os três pontos escritos no ecrã à medida que os diz.",
+     "cena": "O vídeo começa a preto e branco, com o consultor parado, a olhar para a câmara e o texto \"2027?\" no ecrã. Na frase \"Sabe-se\", toca na câmara e o vídeo passa a cores. Plano médio, num local reconhecível de [Região].",
      "objetivo": null,
      "formato": null,
      "notas": [
-      "Confirmar com contabilista ou advogado antes de dar conselhos fiscais.",
+      "Confirmar o tema fiscal com contabilista ou advogado antes de gravar.",
       "Não prever o que a lei vai decidir."
      ]
     },
@@ -2448,7 +2458,7 @@
     "tendenciaDetalhe": {
      "descricao": "Segundo o ECO/Lusa (8 dez), 2027 começa com dúvidas para senhorios: o fim da taxa de 10% no IRS das rendas e a reforma da lei do arrendamento, ainda sem data para a especialidade.",
      "sinal": "ECO/Lusa, 8 dez. Sem sinal medido nas redes.",
-     "comoAdaptar": "Explicar, sem dramatizar, o que já está dito e o que falta decidir, e dar um passo prático ao senhorio."
+     "comoAdaptar": "Separar o que se sabe do que não se sabe e dar uma opinião clara ao senhorio."
     },
     "videos": [],
     "fontes": [
@@ -2466,40 +2476,41 @@
     "subtema": null,
     "regiao": "nacional",
     "forcaSinal": "novo",
-    "nome": "Como se acerta o preço de uma casa",
-    "tendencia": "Adaptação do lead (anúncio Marisa Alves e idealista): preço certo desde o primeiro dia",
-    "porqueFunciona": "Um processo explicado em voz alta mostra competência e leva o proprietário a procurar o consultor sem pressão.",
+    "nome": "A casa parada há [X] meses em [Região]",
+    "tendencia": "Branding de Resultados: o que o consultor fez para vender uma casa parada no mercado",
+    "porqueFunciona": "Mostra resultado real e método, que é o que os proprietários querem ver antes de escolher um consultor.",
     "adicionadoEm": "2026-12-15",
     "copy": {
-     "titulo": "Como acerto o preço de uma casa",
-     "subtitulo": null,
+     "titulo": "A casa parada há [X] meses em [Região]",
+     "subtitulo": "Vendi-a. Eis o que mudei",
      "corpo": [
-      "Primeiro, olho para o que se vendeu na zona, não para o que está anunciado.",
-      "Depois, vejo o estado da casa e o que a distingue das outras.",
-      "Por fim, cruzo com os compradores que já procuram em [Localização].",
-      "Só então falamos de um número.",
-      "Segundo o idealista, só uma em cada dez casas baixa o preço. O resto acertou ou esperou. Pergunte-me como faço."
+      "Sou [Nome], consultor em [Região].",
+      "Estava há [X] meses no mercado por [preço] euros.",
+      "Os proprietários queriam baixar o preço.",
+      "Mudei três coisas: [as fotografias], [a forma de a mostrar] e [a quem a mostrei].",
+      "Vendi-a por [valor] euros em [X] semanas.",
+      "Já teve uma casa assim? Conte-me nos comentários."
      ],
-     "textoCompleto": "Como acerto o preço de uma casa\n\nPrimeiro, olho para o que se vendeu na zona, não para o que está anunciado.\n\nDepois, vejo o estado da casa e o que a distingue das outras.\n\nPor fim, cruzo com os compradores que já procuram em [Localização].\n\nSó então falamos de um número.\n\nSegundo o idealista, só uma em cada dez casas baixa o preço. O resto acertou ou esperou. Pergunte-me como faço.",
+     "textoCompleto": "A casa parada há [X] meses em [Região]\n\nVendi-a. Eis o que mudei\n\nSou [Nome], consultor em [Região].\n\nEstava há [X] meses no mercado por [preço] euros.\n\nOs proprietários queriam baixar o preço.\n\nMudei três coisas: [as fotografias], [a forma de a mostrar] e [a quem a mostrei].\n\nVendi-a por [valor] euros em [X] semanas.\n\nJá teve uma casa assim? Conte-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão para o ecrã: três cartões com cada passo.",
-     "palavras": 72,
+     "titulosAlternativos": "Versão com antes e depois das fotografias lado a lado.",
+     "palavras": 63,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor numa casa vazia ou à porta de um prédio, a contar pelos dedos os três passos. Cortes simples.",
+     "cena": "O vídeo começa a preto e branco, com o anúncio antigo no ecrã. Na frase \"Mudei três coisas\", o consultor toca na câmara e o vídeo passa a cores. No fim, plano da placa de \"Vendido\" à porta do imóvel.",
      "objetivo": null,
      "formato": null,
      "notas": [
-      "Não dizer que isto garante venda mais rápida.",
-      "Fonte do anúncio usado como inspiração: processo de cruzar compradores com imóvel."
+      "Só gravar com um caso real e com autorização dos proprietários.",
+      "Todos os números entre parênteses retos têm de ser os do caso real. Nunca inventar."
      ]
     },
     "textoLegal": null,
     "tendenciaDetalhe": {
      "descricao": "O dado do idealista entra só no gancho do título: este imóvel chega ao mercado com o preço certo.",
      "sinal": "Notícia do idealista de hoje, lida na fonte. Sem sinal medido nas redes.",
-     "comoAdaptar": "Mostrar o método de fixar o preço em três passos, sem pedir avaliação no vídeo."
+     "comoAdaptar": "O consultor conta um caso real de uma casa há meses no mercado, o que mudou e o resultado."
     },
     "videos": [
      {
@@ -2534,40 +2545,41 @@
     "subtema": null,
     "regiao": "nacional",
     "forcaSinal": "novo",
-    "nome": "O que realmente vende uma casa",
+    "nome": "Em [Região], o que realmente vende uma casa",
     "tendencia": "Adaptação do lead (anúncio Sofia Matazova, Meta Ad Library): o que vende não é o vídeo bonito",
-    "porqueFunciona": "Desmonta a ideia de que basta publicar bem. Mostra trabalho invisível do consultor e dá razão para o escolher.",
+    "porqueFunciona": "Desmonta a ideia de que basta publicar bem e mostra o trabalho invisível do consultor.",
     "adicionadoEm": "2026-12-15",
     "copy": {
-     "titulo": "O que realmente vende uma casa",
-     "subtitulo": null,
+     "titulo": "Em [Região], o que realmente vende uma casa",
+     "subtitulo": "Não é o vídeo bonito",
      "corpo": [
-      "Uma fotografia bonita não vende uma casa.",
-      "Vende conhecer a zona: quem procura, quanto paga e porquê.",
-      "Vende uma estratégia pensada para este imóvel, não para todos.",
-      "E vende uma rede de contactos que encontra o comprador certo.",
-      "Em [Localização], é isto que faço. Quer saber como? Diga-me nos comentários."
+      "Sou [Nome], consultor em [Região].",
+      "Uma casa vende-se por três coisas.",
+      "Conhecer a zona: quem procura e quanto paga.",
+      "Uma estratégia feita para este imóvel, não para todos.",
+      "Contactos que encontram o comprador certo.",
+      "O vídeo bonito só ajuda. Concorda ou acha que não é bem assim? Diga-me nos comentários."
      ],
-     "textoCompleto": "O que realmente vende uma casa\n\nUma fotografia bonita não vende uma casa.\n\nVende conhecer a zona: quem procura, quanto paga e porquê.\n\nVende uma estratégia pensada para este imóvel, não para todos.\n\nE vende uma rede de contactos que encontra o comprador certo.\n\nEm [Localização], é isto que faço. Quer saber como? Diga-me nos comentários.",
+     "textoCompleto": "Em [Região], o que realmente vende uma casa\n\nNão é o vídeo bonito\n\nSou [Nome], consultor em [Região].\n\nUma casa vende-se por três coisas.\n\nConhecer a zona: quem procura e quanto paga.\n\nUma estratégia feita para este imóvel, não para todos.\n\nContactos que encontram o comprador certo.\n\nO vídeo bonito só ajuda. Concorda ou acha que não é bem assim? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com um exemplo real de cada ponto.",
-     "palavras": 56,
+     "titulosAlternativos": "Versão a preto e branco, que fica a cores no terceiro ponto.",
+     "palavras": 63,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor em frente a uma casa. Cada frase tem um corte e uma palavra-chave em texto no ecrã: zona, estratégia, rede.",
+     "cena": "Plano fixo à porta de uma casa. Gancho visual (trend do texto a crescer): a frase \"Um vídeo bonito vende casas?\" aparece pequena e o consultor expande-a com os dedos até ocupar o ecrã; depois risca \"vende\" e escreve \"ajuda\". Cada um dos três pontos entra como cartão com uma palavra: ZONA, ESTRATÉGIA, REDE.",
      "objetivo": null,
      "formato": null,
      "notas": [
       "Não prometer resultados.",
-      "Usar só exemplos reais e autorizados."
+      "Opinião do consultor é o cunho do vídeo: manter."
      ]
     },
     "textoLegal": null,
     "tendenciaDetalhe": {
      "descricao": "Segundo dados da RE/MAX (Diário Imobiliário, 11 dez), a procura passa para a periferia: Moita +35,3%, Seixal +28,7% e Barreiro +27,8% num ano, contra +16,1% no concelho de Lisboa.",
      "sinal": "Diário Imobiliário, 11 dez. Sem sinal medido nas redes.",
-     "comoAdaptar": "Contar o que o consultor faz além do vídeo e da fotografia, com três tarefas concretas."
+     "comoAdaptar": "Explicar o que de facto vende uma casa, com uma opinião clara sobre o vídeo bonito."
     },
     "videos": [
      {
@@ -2602,41 +2614,41 @@
     "subtema": null,
     "regiao": "nacional",
     "forcaSinal": "novo",
-    "nome": "Fechava negócio? Eu digo-lhe",
+    "nome": "Fechava negócio? [T3] em [Região]",
     "tendencia": "Adaptação do lead (formato \"Fechava negócio?\", TikTok): visita comentada com opinião honesta",
-    "porqueFunciona": "Mostrar um ponto fraco além dos fortes dá credibilidade e puxa comentários.",
+    "porqueFunciona": "Mostrar um ponto negativo dá credibilidade e puxa comentários de quem acha que fechava ou não.",
     "adicionadoEm": "2026-12-15",
     "copy": {
-     "titulo": "Fechava negócio? [Apartamento] [T3] em [Localização]",
-     "subtitulo": null,
+     "titulo": "Fechava negócio? [Apartamento] [T3] em [Região]",
+     "subtitulo": "Digo-lhe o que gosto e o que não gosto",
      "corpo": [
-      "Gosto: a sala [em open space] com [janelas de alto a baixo].",
-      "Gosto: a cozinha [equipada], com [lavandaria separada].",
-      "Gosto: [três] quartos, [um em suite].",
+      "Gosto: a sala em open space com janelas de alto a baixo.",
+      "Gosto: a cozinha equipada, com lavandaria separada.",
+      "Gosto: três quartos, um em suite.",
       "Não gosto: [o ruído da rua / o piso sem elevador].",
       "Preço: [Preço] euros.",
       "E o senhor, fechava negócio? Diga-me nos comentários."
      ],
-     "textoCompleto": "Fechava negócio? [Apartamento] [T3] em [Localização]\n\nGosto: a sala [em open space] com [janelas de alto a baixo].\n\nGosto: a cozinha [equipada], com [lavandaria separada].\n\nGosto: [três] quartos, [um em suite].\n\nNão gosto: [o ruído da rua / o piso sem elevador].\n\nPreço: [Preço] euros.\n\nE o senhor, fechava negócio? Diga-me nos comentários.",
+     "textoCompleto": "Fechava negócio? [Apartamento] [T3] em [Região]\n\nDigo-lhe o que gosto e o que não gosto\n\nGosto: a sala em open space com janelas de alto a baixo.\n\nGosto: a cozinha equipada, com lavandaria separada.\n\nGosto: três quartos, um em suite.\n\nNão gosto: [o ruído da rua / o piso sem elevador].\n\nPreço: [Preço] euros.\n\nE o senhor, fechava negócio? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão só com 2 pontos a favor e 1 contra.",
-     "palavras": 52,
+     "titulosAlternativos": "Versão com só dois pontos a favor e um contra.",
+     "palavras": 61,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Visita rápida, uma divisão por plano, com \"Gosto\" ou \"Não gosto\" em texto. No fim, plano de frente a perguntar.",
+     "cena": "Visita rápida, uma divisão por plano, de telemóvel e com energia natural. No ecrã, \"Gosto\" a verde ou \"Não gosto\" a vermelho em cada plano. No último plano, consultor de frente a perguntar. Referência de formato: TikTok do @lucasvsconsultor (nos vídeos de referência).",
      "objetivo": null,
      "formato": null,
      "notas": [
-      "Dizer sempre um ponto fraco real do imóvel.",
-      "Substituir os exemplos pelos dados do imóvel."
+      "Dizer sempre um ponto fraco real do imóvel: é o que dá coragem e credibilidade.",
+      "Trocar os exemplos pelos dados do imóvel."
      ]
     },
     "textoLegal": null,
     "tendenciaDetalhe": {
      "descricao": "Vídeos de consultores portugueses que abrem com a pergunta \"ficava fechado?\" e mostram o imóvel e o preço.",
      "sinal": "TikTok: @lucasvsconsultor, 7132 visualizações (8 set 2025). Formato ainda pouco usado em PI.",
-     "comoAdaptar": "O consultor mostra um imóvel real, diz o que gosta e o que o preocupa, e pergunta ao público se fechava."
+     "comoAdaptar": "Visita comentada de um imóvel real com opinião honesta, incluindo um ponto fraco."
     },
     "videos": [
      {
@@ -2667,32 +2679,33 @@
     "subtema": "habitacao",
     "regiao": "nacional",
     "forcaSinal": "novo",
-    "nome": "90 mil mudaram de crédito em 2025",
+    "nome": "Crédito habitação em [Região]: 90 mil mudaram",
     "tendencia": "Adaptação do lead: renegociações e transferências do crédito habitação (Banco de Portugal, 10 dez)",
-    "porqueFunciona": "A pessoa percebe que mudar de crédito é comum e que há duas vias distintas.",
+    "porqueFunciona": "A maioria não sabe a diferença entre renegociar e transferir. Dá valor e convida a rever o contrato.",
     "adicionadoEm": "2026-12-15",
     "copy": {
-     "titulo": "Cerca de 90 mil mudaram de crédito em 2025",
-     "subtitulo": null,
+     "titulo": "Crédito habitação em [Região]: 90 mil mudaram em 2025",
+     "subtitulo": "Em 2023 tinham sido quase 180 mil",
      "corpo": [
-      "Segundo o Banco de Portugal, cerca de 90 mil pessoas renegociaram ou mudaram o crédito à habitação em 2025.",
-      "Em 2023, tinham sido quase 180 mil.",
+      "Sou [Nome], intermediário de crédito em [Região].",
+      "Segundo o Banco de Portugal, cerca de 90 mil pessoas renegociaram ou transferiram o crédito em 2025.",
       "Renegociar é mudar as condições no mesmo banco.",
-      "Transferir é passar o crédito para outro banco.",
-      "São caminhos diferentes. Tem dúvidas sobre o seu? Escreva-me nos comentários."
+      "Transferir é mudar de banco.",
+      "A minha opinião: o erro é nem olhar para o contrato.",
+      "Já olhou para o seu? Diga-me nos comentários."
      ],
-     "textoCompleto": "Cerca de 90 mil mudaram de crédito em 2025\n\nSegundo o Banco de Portugal, cerca de 90 mil pessoas renegociaram ou mudaram o crédito à habitação em 2025.\n\nEm 2023, tinham sido quase 180 mil.\n\nRenegociar é mudar as condições no mesmo banco.\n\nTransferir é passar o crédito para outro banco.\n\nSão caminhos diferentes. Tem dúvidas sobre o seu? Escreva-me nos comentários.",
+     "textoCompleto": "Crédito habitação em [Região]: 90 mil mudaram em 2025\n\nEm 2023 tinham sido quase 180 mil\n\nSou [Nome], intermediário de crédito em [Região].\n\nSegundo o Banco de Portugal, cerca de 90 mil pessoas renegociaram ou transferiram o crédito em 2025.\n\nRenegociar é mudar as condições no mesmo banco.\n\nTransferir é mudar de banco.\n\nA minha opinião: o erro é nem olhar para o contrato.\n\nJá olhou para o seu? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão só com o dado de 2025.",
-     "palavras": 62,
+     "titulosAlternativos": "Versão só com o primeiro dado e a pergunta final.",
+     "palavras": 72,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor de frente, com os dois números em texto grande e as duas palavras (renegociar, transferir) como cartões.",
+     "cena": "Vídeo a preto e branco com o número \"90 mil\" pequeno no ecrã. Gancho visual (trend do texto a crescer): o consultor abre os dedos e o número cresce até ocupar o ecrã, e o vídeo passa a cores. Depois, duas palavras em cartão: RENEGOCIAR e TRANSFERIR.",
      "objetivo": null,
      "formato": null,
      "notas": [
-      "Não dizer taxas médias nem prometer poupança ou aprovação.",
+      "Não dizer taxas nem prometer poupança ou aprovação.",
       "Texto legal obrigatório no ecrã durante todo o vídeo."
      ]
     },
@@ -2700,7 +2713,7 @@
     "tendenciaDetalhe": {
      "descricao": "Segundo o Banco de Portugal (Jornal PT50/SAPO, 10 dez), cerca de 90 mil devedores renegociaram ou transferiram o crédito à habitação em 2025, cinco em cada 100. Em 2023 tinham sido quase 180 mil.",
      "sinal": "Jornal PT50/SAPO, 10 dez. Sem sinal medido nas redes nesta semana.",
-     "comoAdaptar": "Dar o dado e explicar o que é renegociar e o que é transferir, sem taxas nem promessas."
+     "comoAdaptar": "Dado nacional com explicação simples das duas vias e uma opinião do consultor."
     },
     "videos": [],
     "fontes": [
@@ -2718,30 +2731,28 @@
     "subtema": "habitacao",
     "regiao": "nacional",
     "forcaSinal": "novo",
-    "nome": "A prestação mudou em dezembro?",
+    "nome": "[Região]: a prestação mudou em dezembro?",
     "tendencia": "Adaptação do lead: Euribor sobe e prestações revistas em dezembro",
-    "porqueFunciona": "A subida da Euribor assusta. Mostrar onde olhar tranquiliza e é útil.",
+    "porqueFunciona": "Quem sente a prestação a subir quer saber onde olhar. Um passo concreto tranquiliza.",
     "adicionadoEm": "2026-12-15",
     "copy": {
-     "titulo": "A prestação mudou em dezembro? Onde olhar",
-     "subtitulo": null,
+     "titulo": "[Região]: a prestação do crédito mudou em dezembro?",
+     "subtitulo": "Três sítios do contrato onde está a resposta",
      "corpo": [
-      "A Euribor subiu em novembro nos três prazos.",
-      "Segundo a Lusa, quem reviu a prestação em dezembro vê o valor mudar.",
-      "No contrato, olhe para três coisas.",
-      "O indexante: a Euribor a 3, 6 ou 12 meses.",
-      "A data da próxima revisão.",
-      "E o prazo que ainda falta.",
-      "Com isto, não há surpresas. Dúvidas? Escreva-me nos comentários."
+      "Segundo a Lusa, a Euribor subiu em novembro nos três prazos.",
+      "Sou [Nome], intermediário de crédito.",
+      "No contrato, procure: o indexante, a data da próxima revisão e o prazo que falta.",
+      "A minha opinião: sem isto, falar de prestação é adivinhar.",
+      "Tem o contrato à mão? Diga-me nos comentários."
      ],
-     "textoCompleto": "A prestação mudou em dezembro? Onde olhar\n\nA Euribor subiu em novembro nos três prazos.\n\nSegundo a Lusa, quem reviu a prestação em dezembro vê o valor mudar.\n\nNo contrato, olhe para três coisas.\n\nO indexante: a Euribor a 3, 6 ou 12 meses.\n\nA data da próxima revisão.\n\nE o prazo que ainda falta.\n\nCom isto, não há surpresas. Dúvidas? Escreva-me nos comentários.",
+     "textoCompleto": "[Região]: a prestação do crédito mudou em dezembro?\n\nTrês sítios do contrato onde está a resposta\n\nSegundo a Lusa, a Euribor subiu em novembro nos três prazos.\n\nSou [Nome], intermediário de crédito.\n\nNo contrato, procure: o indexante, a data da próxima revisão e o prazo que falta.\n\nA minha opinião: sem isto, falar de prestação é adivinhar.\n\nTem o contrato à mão? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com só a data da revisão.",
-     "palavras": 64,
+     "titulosAlternativos": "Versão com só um ponto: a data da revisão.",
+     "palavras": 65,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Três cartões no ecrã com cada item, enquanto o consultor aponta.",
+     "cena": "Consultor à secretária com um contrato aberto e uma caneta. A cada ponto, circunda a palavra no contrato (indexante, data, prazo), com um corte para o texto no ecrã. Plano final de frente.",
      "objetivo": null,
      "formato": null,
      "notas": [
@@ -2753,7 +2764,7 @@
     "tendenciaDetalhe": {
      "descricao": "A Euribor subiu em novembro nos três prazos e as prestações revistas em dezembro sobem. O BCE reúne a 16 e 17 dez e os mercados esperam nova subida dos juros (DN, 4 dez).",
      "sinal": "TikTok: @wilsonsilva.imoveis (cerca de 11 dez, 0 visualizações) e, em Espanha, @sergioexcellencecircle (cerca de 10 dez, 191 visualizações). Notícias ao Minuto e ECO (Euribor, 7 a 11 dez).",
-     "comoAdaptar": "Explicar três coisas a olhar no contrato: o indexante, a data de revisão e o prazo."
+     "comoAdaptar": "Mostrar onde olhar no contrato, com gestos reais num contrato."
     },
     "videos": [
      {
@@ -2792,29 +2803,28 @@
     "subtema": "habitacao",
     "regiao": "nacional",
     "forcaSinal": "novo",
-    "nome": "Garantia pública: o que mudou esta semana",
+    "nome": "Menos de 35 anos em [Região]: garantia pública",
     "tendencia": "Adaptação do lead: bancos reforçam a garantia pública para menores de 35 anos (Despacho 14961/2026)",
-    "porqueFunciona": "Jovens com dúvidas sobre a entrada. Informação clara cria confiança.",
+    "porqueFunciona": "Os jovens têm dúvidas sobre a entrada. Distinguir o que está confirmado do que não está dá confiança.",
     "adicionadoEm": "2026-12-15",
     "copy": {
-     "titulo": "Garantia pública: o que mudou esta semana",
-     "subtitulo": null,
+     "titulo": "Menos de 35 anos em [Região]: a garantia pública reforçou",
+     "subtitulo": "Falta confirmar uma parte",
      "corpo": [
-      "Menos de 35 anos e a pensar comprar casa?",
-      "A garantia pública ajuda na entrada.",
-      "Esta semana, um despacho reforçou-a em cerca de 62,9 milhões de euros.",
-      "O BCP, por exemplo, reforçou 60 milhões.",
-      "O prolongamento até ao fim de 2027 ainda não está confirmado.",
-      "Dúvidas sobre isto? Escreva-me nos comentários."
+      "Sou [Nome], intermediário de crédito.",
+      "Um despacho desta semana reforçou a garantia pública em cerca de 62,9 milhões de euros. O BCP, 60 milhões.",
+      "O prolongamento até ao fim de 2027 ainda não tem portaria confirmada.",
+      "A minha opinião: prepare já os documentos, sem esperar.",
+      "Concorda? Diga-me nos comentários."
      ],
-     "textoCompleto": "Garantia pública: o que mudou esta semana\n\nMenos de 35 anos e a pensar comprar casa?\n\nA garantia pública ajuda na entrada.\n\nEsta semana, um despacho reforçou-a em cerca de 62,9 milhões de euros.\n\nO BCP, por exemplo, reforçou 60 milhões.\n\nO prolongamento até ao fim de 2027 ainda não está confirmado.\n\nDúvidas sobre isto? Escreva-me nos comentários.",
+     "textoCompleto": "Menos de 35 anos em [Região]: a garantia pública reforçou\n\nFalta confirmar uma parte\n\nSou [Nome], intermediário de crédito.\n\nUm despacho desta semana reforçou a garantia pública em cerca de 62,9 milhões de euros. O BCP, 60 milhões.\n\nO prolongamento até ao fim de 2027 ainda não tem portaria confirmada.\n\nA minha opinião: prepare já os documentos, sem esperar.\n\nConcorda? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com um só número.",
-     "palavras": 58,
+     "titulosAlternativos": "Versão só com o reforço de 62,9 milhões e o aviso final.",
+     "palavras": 63,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor de frente, com os números em texto e o selo de \"ainda não confirmado\" no último ponto.",
+     "cena": "Consultor de frente, com uma pasta de documentos na mão. No \"ainda não tem portaria confirmada\", pousa a pasta e o texto \"Por confirmar\" aparece a carimbar. Gancho visual simples, sem música.",
      "objetivo": null,
      "formato": null,
      "notas": [
@@ -2827,7 +2837,7 @@
     "tendenciaDetalhe": {
      "descricao": "O Despacho n.º 14961/2026 (11 dez) reforça a garantia pública em cerca de 62,9 milhões: BCP 60 milhões, Caixa Económica da Misericórdia de Angra do Heroísmo e Crédito Agrícola de Leiria. A portaria do prolongamento até ao fim de 2027 ainda não foi confirmada.",
      "sinal": "TikTok: @rodrigocpardal, 1630 visualizações (cerca de 9 dez); @santanderpt, 975 visualizações (19 nov). Jornal PT50/SAPO, 11 dez.",
-     "comoAdaptar": "Explicar em linguagem simples o que é a garantia pública e o que foi reforçado, sem prometer aprovação."
+     "comoAdaptar": "Explicar o reforço da garantia, o que falta confirmar e dar uma opinião prática."
     },
     "videos": [
      {
@@ -2862,29 +2872,29 @@
     "subtema": "geral",
     "regiao": "nacional",
     "forcaSinal": "novo",
-    "nome": "A fatura das prendas chega em janeiro",
+    "nome": "Prendas no cartão em [Região]: a fatura chega",
     "tendencia": "Adaptação do lead: prendas de Natal pagas no cartão (e-konomista, 3 dez)",
-    "porqueFunciona": "Natal é o pico de gastos. Quem avisa antes de a fatura chegar ganha atenção.",
+    "porqueFunciona": "No Natal gasta-se mais e a fatura só chega em janeiro. Um passo prático evita surpresas.",
     "adicionadoEm": "2026-12-15",
     "copy": {
-     "titulo": "A fatura das prendas chega em janeiro",
-     "subtitulo": null,
+     "titulo": "Prendas no cartão? Em [Região], a fatura chega em janeiro",
+     "subtitulo": "Faça esta folha antes",
      "corpo": [
-      "Pagou as prendas com o cartão?",
+      "Sou [Nome], intermediário de crédito em [Região].",
       "Se não pagar a fatura toda, o resto fica a render juros.",
       "Segundo o e-konomista, pode levar meses a pagar.",
-      "Antes de janeiro, ponha numa folha o que deve e quanto paga por mês.",
-      "Assim começa o ano com as contas claras.",
-      "Quer a folha? Escreva-me nos comentários."
+      "Antes de janeiro, escreva numa folha o que deve e quanto paga por mês.",
+      "A minha opinião: contas claras valem mais do que boas intenções.",
+      "Faz sentido? Partilhe com quem pagou o Natal no cartão."
      ],
-     "textoCompleto": "A fatura das prendas chega em janeiro\n\nPagou as prendas com o cartão?\n\nSe não pagar a fatura toda, o resto fica a render juros.\n\nSegundo o e-konomista, pode levar meses a pagar.\n\nAntes de janeiro, ponha numa folha o que deve e quanto paga por mês.\n\nAssim começa o ano com as contas claras.\n\nQuer a folha? Escreva-me nos comentários.",
+     "textoCompleto": "Prendas no cartão? Em [Região], a fatura chega em janeiro\n\nFaça esta folha antes\n\nSou [Nome], intermediário de crédito em [Região].\n\nSe não pagar a fatura toda, o resto fica a render juros.\n\nSegundo o e-konomista, pode levar meses a pagar.\n\nAntes de janeiro, escreva numa folha o que deve e quanto paga por mês.\n\nA minha opinião: contas claras valem mais do que boas intenções.\n\nFaz sentido? Partilhe com quem pagou o Natal no cartão.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão só com os 3 passos finais.",
-     "palavras": 61,
+     "titulosAlternativos": "Versão só com a folha e a frase final.",
+     "palavras": 76,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor com um cartão na mão e uma folha em branco, que vai preenchendo.",
+     "cena": "Consultor com um cartão na mão e uma folha em branco. A cada ponto escreve uma linha na folha, filmada por cima. No fim mostra a folha preenchida (exemplo).",
      "objetivo": null,
      "formato": null,
      "notas": [
@@ -2896,7 +2906,7 @@
     "tendenciaDetalhe": {
      "descricao": "O e-konomista (3 dez) mostra como as prendas pagas com cartão de crédito, se não forem pagas por inteiro, podem levar meses a pagar e acumular juros.",
      "sinal": "e-konomista, 3 dez. Sem sinal medido nas redes nesta semana.",
-     "comoAdaptar": "Mostrar como as prendas pagas no cartão podem arrastar-se e o que fazer antes de janeiro."
+     "comoAdaptar": "Mostrar uma folha de contas simples antes de a fatura chegar."
     },
     "videos": [],
     "fontes": [
@@ -2914,32 +2924,33 @@
     "subtema": "geral",
     "regiao": "nacional",
     "forcaSinal": "novo",
-    "nome": "Prendas em 3 vezes: faz a conta",
+    "nome": "Prendas em 3 vezes em [Região]? Faça a conta",
     "tendencia": "Adaptação do lead: pagamentos em prestações (e-konomista; Klarna via 4gnews)",
-    "porqueFunciona": "A conta feita no ecrã torna visível o que as prestações juntam e é fácil de partilhar.",
+    "porqueFunciona": "Uma conta feita no ecrã mostra o efeito acumulado e é fácil de partilhar.",
     "adicionadoEm": "2026-12-15",
     "copy": {
-     "titulo": "Prendas em 3 vezes: faz a conta",
-     "subtitulo": null,
+     "titulo": "Quatro prendas em 3 vezes em [Região]? Faça a conta",
+     "subtitulo": "Janeiro e fevereiro vão sentir",
      "corpo": [
+      "Sou [Nome], intermediário de crédito.",
       "Quatro prendas, três prestações cada.",
-      "Em janeiro, são quatro prestações a chegar.",
-      "Em fevereiro, as mesmas quatro.",
+      "Em janeiro, chegam quatro prestações. Em fevereiro, as mesmas quatro.",
       "Segundo a Klarna, 32% dos portugueses usaram pagamento fracionado em 12 meses.",
+      "A minha opinião: o problema não é uma prestação. São as que somam.",
       "Somou as suas? Diga-me quanto dá nos comentários."
      ],
-     "textoCompleto": "Prendas em 3 vezes: faz a conta\n\nQuatro prendas, três prestações cada.\n\nEm janeiro, são quatro prestações a chegar.\n\nEm fevereiro, as mesmas quatro.\n\nSegundo a Klarna, 32% dos portugueses usaram pagamento fracionado em 12 meses.\n\nSomou as suas? Diga-me quanto dá nos comentários.",
+     "textoCompleto": "Quatro prendas em 3 vezes em [Região]? Faça a conta\n\nJaneiro e fevereiro vão sentir\n\nSou [Nome], intermediário de crédito.\n\nQuatro prendas, três prestações cada.\n\nEm janeiro, chegam quatro prestações. Em fevereiro, as mesmas quatro.\n\nSegundo a Klarna, 32% dos portugueses usaram pagamento fracionado em 12 meses.\n\nA minha opinião: o problema não é uma prestação. São as que somam.\n\nSomou as suas? Diga-me quanto dá nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com 3 prendas.",
-     "palavras": 44,
+     "titulosAlternativos": "Versão com três prendas.",
+     "palavras": 68,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Folha ou calculadora no ecrã. A cada mês, uma coluna cresce. Final: plano de frente a perguntar.",
+     "cena": "Calculadora no ecrã. Cada prestação entra como uma coluna que cresce até ocupar o ecrã (efeito do texto a aumentar). O consultor aponta para a coluna final em janeiro.",
      "objetivo": null,
      "formato": null,
      "notas": [
-      "Usar valores de exemplo marcados como tal.",
+      "Valores de exemplo marcados como tal.",
       "Sem taxas nem promessas. Texto legal no ecrã."
      ]
     },
@@ -2947,7 +2958,7 @@
     "tendenciaDetalhe": {
      "descricao": "O e-konomista (3 dez) dá o exemplo de quatro prendas divididas em três vezes, que se somam nos primeiros meses do ano. A Klarna diz que 32% dos portugueses usaram pagamento fracionado em 12 meses (4gnews, 1 nov).",
      "sinal": "e-konomista, 3 dez; 4gnews, 1 nov. Sem sinal medido nas redes nesta semana.",
-     "comoAdaptar": "O consultor faz uma conta com quatro prendas divididas em três vezes e mostra a soma em janeiro."
+     "comoAdaptar": "Conta visual das prestações das prendas a somar-se em janeiro e fevereiro."
     },
     "videos": [],
     "fontes": [
@@ -2969,32 +2980,33 @@
     "subtema": "geral",
     "regiao": "nacional",
     "forcaSinal": "novo",
-    "nome": "Limites de juro de 2027: o que mudou",
+    "nome": "Limites de juro de 2027: o que mudou para si",
     "tendencia": "Adaptação do lead: limites máximos de juro do crédito ao consumo no 1.º trimestre de 2027",
-    "porqueFunciona": "Dá segurança a quem tem cartões ou créditos pessoais. Fonte secundária, por isso a mensagem é prudente.",
+    "porqueFunciona": "Dá segurança a quem tem cartões ou créditos pessoais.",
     "adicionadoEm": "2026-12-15",
     "copy": {
-     "titulo": "Limites de juro de 2027: o que mudou",
-     "subtitulo": null,
+     "titulo": "Limites de juro de 2027 em [Região]: o que mudou",
+     "subtitulo": "Para cartões e para crédito pessoal",
      "corpo": [
+      "Sou [Nome], intermediário de crédito.",
       "O Banco de Portugal fixou os limites máximos de juro para o início de 2027.",
-      "Os limites são o máximo que um banco pode cobrar.",
-      "Nos cartões e descobertos, mantêm-se.",
-      "No crédito pessoal para outras finalidades, sobem ligeiramente.",
-      "Quer perceber o que isto muda nos seus créditos? Escreva-me nos comentários."
+      "É o máximo que um banco pode cobrar.",
+      "Cartões e descobertos: mantêm-se.",
+      "Crédito pessoal para outras finalidades: sobe ligeiramente.",
+      "Tem algum destes créditos? Diga-me nos comentários."
      ],
-     "textoCompleto": "Limites de juro de 2027: o que mudou\n\nO Banco de Portugal fixou os limites máximos de juro para o início de 2027.\n\nOs limites são o máximo que um banco pode cobrar.\n\nNos cartões e descobertos, mantêm-se.\n\nNo crédito pessoal para outras finalidades, sobem ligeiramente.\n\nQuer perceber o que isto muda nos seus créditos? Escreva-me nos comentários.",
+     "textoCompleto": "Limites de juro de 2027 em [Região]: o que mudou\n\nPara cartões e para crédito pessoal\n\nSou [Nome], intermediário de crédito.\n\nO Banco de Portugal fixou os limites máximos de juro para o início de 2027.\n\nÉ o máximo que um banco pode cobrar.\n\nCartões e descobertos: mantêm-se.\n\nCrédito pessoal para outras finalidades: sobe ligeiramente.\n\nTem algum destes créditos? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão só com a primeira frase.",
-     "palavras": 58,
+     "titulosAlternativos": "Versão só com a primeira frase e a pergunta.",
+     "palavras": 62,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor de frente, com dois cartões: \"mantêm-se\" e \"sobem ligeiramente\".",
+     "cena": "Dois cartões no ecrã, \"MANTÊM-SE\" e \"SOBE LIGEIRAMENTE\", que o consultor arrasta para cada lado ao dizer cada frase. Plano médio de frente.",
      "objetivo": null,
      "formato": null,
      "notas": [
-      "Confirmar na publicação do Banco de Portugal antes de gravar (fonte lida em secundária).",
+      "Fonte secundária: confirmar no Banco de Portugal antes de gravar.",
       "Não dizer percentagens. Texto legal no ecrã."
      ]
     },
@@ -3002,7 +3014,7 @@
     "tendenciaDetalhe": {
      "descricao": "O Banco de Portugal publicou os limites máximos de juro do crédito ao consumo para o 1.º trimestre de 2027: cartões e descobertos mantêm-se, o crédito pessoal para outras finalidades sobe ligeiramente.",
      "sinal": "economiafinancas.com, 9 dez (fonte secundária). Sem sinal medido nas redes.",
-     "comoAdaptar": "Explicar o que são os limites máximos e o que ficou igual ou mudou, sem números de taxa."
+     "comoAdaptar": "Explicar o que são os limites e o que ficou igual ou mudou."
     },
     "videos": [],
     "fontes": [
@@ -3022,30 +3034,31 @@
     "forcaSinal": "novo",
     "nome": "Sintra subiu 25%, Lisboa 16%",
     "tendencia": "Adaptação do lead: preço por m² em Sintra +25% em 12 meses (RE/MAX, Diário Imobiliário)",
-    "porqueFunciona": "Um dado local com comparação ao concelho de Lisboa é fácil de partilhar e mostra conhecimento da zona.",
+    "porqueFunciona": "Dado forte e local, com comparação à capital, fácil de partilhar.",
     "adicionadoEm": "2026-12-15",
     "copy": {
-     "titulo": "Sintra subiu 25%, Lisboa 16%",
-     "subtitulo": null,
+     "titulo": "Sintra subiu 25% num ano. Lisboa, 16%",
+     "subtitulo": "Eis o que isso diz sobre quem compra",
      "corpo": [
-      "Segundo a RE/MAX, o preço por metro quadrado em Sintra subiu 25% em 12 meses.",
+      "Sou [Nome], consultor em Sintra.",
+      "Segundo a RE/MAX, o preço por metro quadrado em Sintra subiu 25% em 12 meses até setembro.",
       "No concelho de Lisboa, subiu 16,1%.",
-      "Até setembro, Sintra subiu mais do que a capital.",
-      "Cada vez mais gente procura casa fora de Lisboa.",
-      "Sou [Nome], de Sintra. O que acha desta subida? Diga-me nos comentários."
+      "A minha leitura: quem procura casa já olha para fora da capital, por [razão que ouve dos compradores].",
+      "Concorda ou vê outra razão? Diga-me nos comentários."
      ],
-     "textoCompleto": "Sintra subiu 25%, Lisboa 16%\n\nSegundo a RE/MAX, o preço por metro quadrado em Sintra subiu 25% em 12 meses.\n\nNo concelho de Lisboa, subiu 16,1%.\n\nAté setembro, Sintra subiu mais do que a capital.\n\nCada vez mais gente procura casa fora de Lisboa.\n\nSou [Nome], de Sintra. O que acha desta subida? Diga-me nos comentários.",
+     "textoCompleto": "Sintra subiu 25% num ano. Lisboa, 16%\n\nEis o que isso diz sobre quem compra\n\nSou [Nome], consultor em Sintra.\n\nSegundo a RE/MAX, o preço por metro quadrado em Sintra subiu 25% em 12 meses até setembro.\n\nNo concelho de Lisboa, subiu 16,1%.\n\nA minha leitura: quem procura casa já olha para fora da capital, por [razão que ouve dos compradores].\n\nConcorda ou vê outra razão? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com a pergunta no início.",
-     "palavras": 56,
+     "titulosAlternativos": "Versão a preto e branco, que passa a cores no número de Lisboa.",
+     "palavras": 69,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor num local reconhecível de Sintra, com os dois números em texto grande.",
+     "cena": "Gancho visual (trend do texto a crescer): o número aparece pequeno no centro do ecrã e o consultor \"abre\" os dedos sobre o ecrã, de forma que o texto aumenta até ocupar tudo. Só depois começa a falar. Número: \"25%\". Local reconhecível de Sintra ao fundo.",
      "objetivo": null,
      "formato": null,
      "notas": [
       "Dado até setembro de 2026.",
+      "A razão entre parênteses tem de ser real, ouvida ao consultor.",
       "Não prever subidas futuras."
      ]
     },
@@ -3053,7 +3066,7 @@
     "tendenciaDetalhe": {
      "descricao": "Segundo dados da RE/MAX (Diário Imobiliário, 11 dez), o preço mediano de venda por metro quadrado em Sintra subiu 25% nos 12 meses até setembro; no concelho de Lisboa, 16,1%.",
      "sinal": "Diário Imobiliário, 11 dez. Sem sinal medido nas redes.",
-     "comoAdaptar": "Dar o dado e o que significa para quem tem casa em Sintra, sem pedir avaliação."
+     "comoAdaptar": "Dado local com comparação a Lisboa e leitura pessoal do consultor."
     },
     "videos": [],
     "fontes": [
@@ -3077,26 +3090,27 @@
     "adicionadoEm": "2026-12-15",
     "copy": {
      "titulo": "A Moita subiu 35% num ano",
-     "subtitulo": null,
+     "subtitulo": "A maior subida da periferia de Lisboa",
      "corpo": [
-      "Segundo a RE/MAX, o preço por metro quadrado na Moita subiu 35,3% num ano.",
+      "Sou [Nome], consultor na Moita.",
+      "Segundo a RE/MAX, o preço por metro quadrado subiu 35,3%.",
       "Está nos 2.872 euros, cerca de metade de Lisboa.",
-      "É a maior subida da periferia da capital.",
-      "Quem procura casa está a olhar para cá.",
-      "Sou [Nome], da Moita. Surpreendeu-o? Diga-me nos comentários."
+      "Eu vejo isto todos os dias: [o que vê na procura].",
+      "Surpreendeu-o? Diga-me nos comentários."
      ],
-     "textoCompleto": "A Moita subiu 35% num ano\n\nSegundo a RE/MAX, o preço por metro quadrado na Moita subiu 35,3% num ano.\n\nEstá nos 2.872 euros, cerca de metade de Lisboa.\n\nÉ a maior subida da periferia da capital.\n\nQuem procura casa está a olhar para cá.\n\nSou [Nome], da Moita. Surpreendeu-o? Diga-me nos comentários.",
+     "textoCompleto": "A Moita subiu 35% num ano\n\nA maior subida da periferia de Lisboa\n\nSou [Nome], consultor na Moita.\n\nSegundo a RE/MAX, o preço por metro quadrado subiu 35,3%.\n\nEstá nos 2.872 euros, cerca de metade de Lisboa.\n\nEu vejo isto todos os dias: [o que vê na procura].\n\nSurpreendeu-o? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão curta só com o número principal.",
-     "palavras": 53,
+     "titulosAlternativos": "Versão com o vídeo a preto e branco e o número a cores.",
+     "palavras": 52,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor num sítio reconhecível da Moita; os dois números em texto no ecrã.",
+     "cena": "Gancho visual (trend do texto a crescer): o número aparece pequeno no centro do ecrã e o consultor \"abre\" os dedos sobre o ecrã, de forma que o texto aumenta até ocupar tudo. Só depois começa a falar. Número: \"35%\". Local reconhecível da Moita.",
      "objetivo": null,
      "formato": null,
      "notas": [
       "Dado até setembro de 2026.",
+      "O que o consultor vê na procura tem de ser real.",
       "Não prever subidas."
      ]
     },
@@ -3104,7 +3118,7 @@
     "tendenciaDetalhe": {
      "descricao": "Segundo dados da RE/MAX (Diário Imobiliário, 11 dez), o preço mediano de venda por metro quadrado na Moita subiu 35,3% nos 12 meses até setembro e está nos 2.872 €, cerca de metade de Lisboa.",
      "sinal": "Diário Imobiliário, 11 dez. Sem sinal medido nas redes.",
-     "comoAdaptar": "Dar o dado, comparar com Lisboa e contar o que o consultor vê na procura da zona."
+     "comoAdaptar": "Dado local forte com o que o consultor observa na procura."
     },
     "videos": [],
     "fontes": [
@@ -3122,39 +3136,40 @@
     "subtema": null,
     "regiao": "setubal",
     "forcaSinal": "novo",
-    "nome": "Seixal: +28,7% num ano",
+    "nome": "Seixal: as casas subiram quase 29%",
     "tendencia": "Adaptação do lead: Seixal +28,7% por m² (RE/MAX, Diário Imobiliário)",
     "porqueFunciona": "Dado local e forte com pergunta simples.",
     "adicionadoEm": "2026-12-15",
     "copy": {
-     "titulo": "Seixal: as casas subiram quase 29%",
-     "subtitulo": null,
+     "titulo": "Seixal: as casas subiram quase 29% num ano",
+     "subtitulo": "Quase como o Barreiro",
      "corpo": [
-      "Segundo a RE/MAX, o preço por metro quadrado no Seixal subiu 28,7% num ano.",
-      "Está entre os concelhos que mais sobem à volta de Lisboa.",
-      "A procura está a deslocar-se para a Margem Sul.",
-      "Acha que a subida vai continuar? Diga-me nos comentários."
+      "Sou [Nome], consultor no Seixal.",
+      "Segundo a RE/MAX, o preço por metro quadrado subiu 28,7%. No Barreiro, 27,8%.",
+      "A procura está a passar para a Margem Sul.",
+      "A minha opinião: [a subida vai continuar / está perto do limite], porque [razão baseada no que vê].",
+      "E o senhor, o que acha? Diga-me nos comentários."
      ],
-     "textoCompleto": "Seixal: as casas subiram quase 29%\n\nSegundo a RE/MAX, o preço por metro quadrado no Seixal subiu 28,7% num ano.\n\nEstá entre os concelhos que mais sobem à volta de Lisboa.\n\nA procura está a deslocar-se para a Margem Sul.\n\nAcha que a subida vai continuar? Diga-me nos comentários.",
+     "textoCompleto": "Seixal: as casas subiram quase 29% num ano\n\nQuase como o Barreiro\n\nSou [Nome], consultor no Seixal.\n\nSegundo a RE/MAX, o preço por metro quadrado subiu 28,7%. No Barreiro, 27,8%.\n\nA procura está a passar para a Margem Sul.\n\nA minha opinião: [a subida vai continuar / está perto do limite], porque [razão baseada no que vê].\n\nE o senhor, o que acha? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Com a comparação ao Barreiro (+27,8%).",
-     "palavras": 49,
+     "titulosAlternativos": "Versão com só o número do Seixal.",
+     "palavras": 65,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor num local do Seixal com o número em texto grande.",
+     "cena": "Consultor num local reconhecível do Seixal. O texto \"28,7%\" aparece pequeno e cresce (trend do texto a aumentar) quando o consultor abre os dedos. Segundo plano com o texto \"27,8%\" do Barreiro.",
      "objetivo": null,
      "formato": null,
      "notas": [
       "Dado até setembro de 2026.",
-      "Não prever o futuro."
+      "A opinião tem de ser do consultor e justificada, sem prever o futuro como certo."
      ]
     },
     "textoLegal": null,
     "tendenciaDetalhe": {
      "descricao": "Segundo dados da RE/MAX (Diário Imobiliário, 11 dez), o preço mediano de venda por metro quadrado no Seixal subiu 28,7% nos 12 meses até setembro.",
      "sinal": "Diário Imobiliário, 11 dez. Sem sinal medido nas redes.",
-     "comoAdaptar": "Dar o dado e fazer uma pergunta que obriga a comentar."
+     "comoAdaptar": "Dado local e comparação com o Barreiro, com opinião do consultor."
     },
     "videos": [],
     "fontes": [
@@ -3172,27 +3187,28 @@
     "subtema": null,
     "regiao": "braga",
     "forcaSinal": "novo",
-    "nome": "5 anos sem IMI em Cabeceiras de Basto",
+    "nome": "Cabeceiras de Basto: 5 anos sem IMI",
     "tendencia": "Adaptação do lead: orçamento 2027 de Cabeceiras de Basto (Correio do Minho, 11 dez)",
     "porqueFunciona": "Benefício local concreto, fácil de explicar e de partilhar.",
     "adicionadoEm": "2026-12-15",
     "copy": {
-     "titulo": "5 anos sem IMI em Cabeceiras de Basto",
-     "subtitulo": null,
+     "titulo": "Cabeceiras de Basto: 5 anos sem IMI",
+     "subtitulo": "Para quem compra para viver cá",
      "corpo": [
-      "O orçamento de Cabeceiras de Basto para 2027 mantém o IMI na taxa mínima, 0,3%.",
-      "E alarga para cinco anos a isenção de IMI para habitação própria e permanente.",
-      "Quem compra para viver cá fica cinco anos sem IMI.",
-      "Se pensa nisto, escreva-me nos comentários."
+      "Sou [Nome], consultor em Cabeceiras de Basto.",
+      "O orçamento de 2027 mantém o IMI na taxa mínima, 0,3%.",
+      "E alarga para 5 anos a isenção para habitação própria e permanente.",
+      "A minha opinião: [porque é uma boa razão para escolher cá viver].",
+      "Conhece alguém que devia saber isto? Partilhe e diga-me nos comentários."
      ],
-     "textoCompleto": "5 anos sem IMI em Cabeceiras de Basto\n\nO orçamento de Cabeceiras de Basto para 2027 mantém o IMI na taxa mínima, 0,3%.\n\nE alarga para cinco anos a isenção de IMI para habitação própria e permanente.\n\nQuem compra para viver cá fica cinco anos sem IMI.\n\nSe pensa nisto, escreva-me nos comentários.",
+     "textoCompleto": "Cabeceiras de Basto: 5 anos sem IMI\n\nPara quem compra para viver cá\n\nSou [Nome], consultor em Cabeceiras de Basto.\n\nO orçamento de 2027 mantém o IMI na taxa mínima, 0,3%.\n\nE alarga para 5 anos a isenção para habitação própria e permanente.\n\nA minha opinião: [porque é uma boa razão para escolher cá viver].\n\nConhece alguém que devia saber isto? Partilhe e diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com a pergunta no início.",
-     "palavras": 53,
+     "titulosAlternativos": "Versão a preto e branco, que passa a cores em \"5 anos sem\".",
+     "palavras": 66,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor num sítio reconhecível de Cabeceiras de Basto, com \"5 anos sem IMI\" em texto.",
+     "cena": "Consultor num local reconhecível de Cabeceiras de Basto. Gancho visual: o texto \"IMI\" aparece grande, e o consultor risca-o e escreve \"5 anos sem\" por cima.",
      "objetivo": null,
      "formato": null,
      "notas": [
@@ -3203,7 +3219,7 @@
     "tendenciaDetalhe": {
      "descricao": "O orçamento de Cabeceiras de Basto para 2027 mantém o IMI na taxa mínima (0,3%) e alarga para 5 anos a isenção de IMI para habitação própria e permanente.",
      "sinal": "Correio do Minho, 11 dez. Sem sinal medido nas redes.",
-     "comoAdaptar": "Explicar a medida a quem pensa comprar casa para viver no concelho."
+     "comoAdaptar": "Explicar a medida e dar a opinião do consultor, com gancho de riscar o IMI."
     },
     "videos": [],
     "fontes": [
@@ -3222,38 +3238,40 @@
     "regiao": "guarda",
     "forcaSinal": "novo",
     "nome": "Guarda: o maior desconto das capitais",
-    "tendencia": "Adaptação do lead: Guarda com 11% de desconto médio (idealista, 14 dez)",
-    "porqueFunciona": "Dado local forte e comparação com as outras capitais.",
+    "tendencia": "Branding de Resultados: vender sem baixar o preço onde a média baixa 11% (idealista, 14 dez)",
+    "porqueFunciona": "Prova de resultado contra a média local, que é o que o proprietário quer ver.",
     "adicionadoEm": "2026-12-15",
     "copy": {
-     "titulo": "Guarda: o maior desconto entre capitais",
-     "subtitulo": null,
+     "titulo": "Guarda: o maior desconto das capitais. Eu não baixei",
+     "subtitulo": "Vendi sem baixar o preço",
      "corpo": [
-      "Segundo o idealista, na Guarda 11% dos anúncios baixaram o preço.",
-      "O desconto médio foi de 11%, o maior entre as capitais de distrito.",
-      "A média nacional é de 7%.",
-      "Isto diz muito sobre o preço pedido à partida.",
-      "Sou [Nome], da Guarda. O que acha? Diga-me nos comentários."
+      "Sou [Nome], consultor na Guarda.",
+      "Segundo o idealista, na Guarda os preços baixam em média 11%, o maior desconto entre as capitais de distrito.",
+      "Esta casa de [tipologia] não baixou.",
+      "Vendi-a por [valor] euros em [X] semanas.",
+      "A razão: [o que fez de diferente].",
+      "Já vendeu assim? Conte-me nos comentários."
      ],
-     "textoCompleto": "Guarda: o maior desconto entre capitais\n\nSegundo o idealista, na Guarda 11% dos anúncios baixaram o preço.\n\nO desconto médio foi de 11%, o maior entre as capitais de distrito.\n\nA média nacional é de 7%.\n\nIsto diz muito sobre o preço pedido à partida.\n\nSou [Nome], da Guarda. O que acha? Diga-me nos comentários.",
+     "textoCompleto": "Guarda: o maior desconto das capitais. Eu não baixei\n\nVendi sem baixar o preço\n\nSou [Nome], consultor na Guarda.\n\nSegundo o idealista, na Guarda os preços baixam em média 11%, o maior desconto entre as capitais de distrito.\n\nEsta casa de [tipologia] não baixou.\n\nVendi-a por [valor] euros em [X] semanas.\n\nA razão: [o que fez de diferente].\n\nJá vendeu assim? Conte-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão só com 11% vs 7%.",
-     "palavras": 55,
+     "titulosAlternativos": "Versão a preto e branco, com a casa vendida a cores.",
+     "palavras": 64,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor num sítio reconhecível da Guarda, com os números em texto.",
+     "cena": "Gancho visual (trend do texto a crescer): o número aparece pequeno no centro do ecrã e o consultor \"abre\" os dedos sobre o ecrã, de forma que o texto aumenta até ocupar tudo. Só depois começa a falar. Número: \"11%\", que o consultor depois risca. Plano final à porta da casa vendida.",
      "objetivo": null,
      "formato": null,
      "notas": [
-      "Dado do 3.º trimestre de 2026."
+      "Só gravar com caso real e autorização.",
+      "Todos os números entre parênteses retos são do caso real. Nunca inventar."
      ]
     },
     "textoLegal": null,
     "tendenciaDetalhe": {
      "descricao": "Segundo o idealista, na cidade da Guarda 11% dos anúncios baixaram o preço no 3.º trimestre e o desconto médio foi de 11% do preço inicial, o maior entre as capitais de distrito.",
      "sinal": "idealista, 14 dez. Sem sinal medido nas redes.",
-     "comoAdaptar": "Dar o dado local e o que o preço pedido costuma dizer."
+     "comoAdaptar": "O consultor mostra um caso real em que vendeu sem baixar o preço, contra o desconto médio da cidade."
     },
     "videos": [],
     "fontes": [
@@ -3276,34 +3294,36 @@
     "porqueFunciona": "Número alto e local, que atrai atenção.",
     "adicionadoEm": "2026-12-15",
     "copy": {
-     "titulo": "Funchal: 83 mil euros de desconto médio",
-     "subtitulo": null,
+     "titulo": "Funchal: quem baixa o preço perde 83 mil euros",
+     "subtitulo": "Em média, segundo o idealista",
      "corpo": [
-      "Segundo o idealista, no Funchal, quem baixou o preço tirou, em média, 83.768 euros.",
+      "Sou [Nome], consultor no Funchal.",
+      "Segundo o idealista, quem baixou o preço tirou, em média, 83.768 euros.",
       "É mais do dobro da média nacional.",
-      "Só 8% dos anúncios baixaram o preço.",
-      "Quase todos mantêm o preço pedido.",
-      "Sou [Nome], do Funchal. Surpreendeu-o? Diga-me nos comentários."
+      "Só 8% dos anúncios baixaram.",
+      "A minha opinião: acertar à partida custa menos do que corrigir depois.",
+      "Concorda? Diga-me nos comentários."
      ],
-     "textoCompleto": "Funchal: 83 mil euros de desconto médio\n\nSegundo o idealista, no Funchal, quem baixou o preço tirou, em média, 83.768 euros.\n\nÉ mais do dobro da média nacional.\n\nSó 8% dos anúncios baixaram o preço.\n\nQuase todos mantêm o preço pedido.\n\nSou [Nome], do Funchal. Surpreendeu-o? Diga-me nos comentários.",
+     "textoCompleto": "Funchal: quem baixa o preço perde 83 mil euros\n\nEm média, segundo o idealista\n\nSou [Nome], consultor no Funchal.\n\nSegundo o idealista, quem baixou o preço tirou, em média, 83.768 euros.\n\nÉ mais do dobro da média nacional.\n\nSó 8% dos anúncios baixaram.\n\nA minha opinião: acertar à partida custa menos do que corrigir depois.\n\nConcorda? Diga-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão com a pergunta no início.",
-     "palavras": 49,
+     "titulosAlternativos": "Versão com só o número e a opinião.",
+     "palavras": 59,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor numa rua reconhecível do Funchal, com o número em texto grande.",
+     "cena": "Gancho visual (trend do texto a crescer): o número aparece pequeno no centro do ecrã e o consultor \"abre\" os dedos sobre o ecrã, de forma que o texto aumenta até ocupar tudo. Só depois começa a falar. Número: \"83.768 €\". Rua reconhecível do Funchal ao fundo.",
      "objetivo": null,
      "formato": null,
      "notas": [
-      "Dado do 3.º trimestre de 2026."
+      "Dado do 3.º trimestre de 2026.",
+      "\"Perde\" no título refere-se ao preço pedido: confirmar a redação com a Cristiana."
      ]
     },
     "textoLegal": null,
     "tendenciaDetalhe": {
      "descricao": "Segundo o idealista, no Funchal quem baixou o preço da casa à venda tirou, em média, 83.768 euros no 3.º trimestre, mais do dobro da média nacional. Só 8% dos anúncios baixaram o preço.",
      "sinal": "idealista, 14 dez. Sem sinal medido nas redes.",
-     "comoAdaptar": "Dar o dado e comparar com a média nacional."
+     "comoAdaptar": "Dado local com opinião do consultor sobre acertar o preço à partida."
     },
     "videos": [],
     "fontes": [
@@ -3321,38 +3341,41 @@
     "subtema": null,
     "regiao": "aveiro",
     "forcaSinal": "novo",
-    "nome": "Aveiro: onde menos se baixa o preço",
-    "tendencia": "Adaptação do lead: Aveiro com 6% de anúncios a baixar (idealista, 14 dez)",
-    "porqueFunciona": "É um dado positivo, raro nas notícias de preço.",
+    "nome": "Aveiro: só 6% baixam o preço",
+    "tendencia": "Branding de Resultados: vender sem baixar onde menos se baixa o preço (idealista, 14 dez)",
+    "porqueFunciona": "Prova de resultado com contexto local.",
     "adicionadoEm": "2026-12-15",
     "copy": {
-     "titulo": "Aveiro: onde menos se baixa o preço",
-     "subtitulo": null,
+     "titulo": "Aveiro: só 6% baixam o preço. Esta casa vendeu",
+     "subtitulo": "Pelo valor pedido em [X] semanas",
      "corpo": [
-      "Segundo o idealista, só 6% dos anúncios em Aveiro baixaram o preço.",
-      "E quem baixou tirou 5%, o menor desconto das capitais de distrito.",
-      "Em Aveiro, a maioria mantém o preço pedido.",
-      "Sou [Nome], de Aveiro. O que acha? Diga-me nos comentários."
+      "Sou [Nome], consultor em Aveiro.",
+      "Segundo o idealista, só 6% dos anúncios baixaram, e quem baixou tirou 5%.",
+      "Esta casa de [tipologia] foi pedida por [preço] euros.",
+      "Vendeu-se por [valor] euros em [X] semanas.",
+      "O que fiz: [uma coisa concreta].",
+      "Faz sentido? Conte-me nos comentários."
      ],
-     "textoCompleto": "Aveiro: onde menos se baixa o preço\n\nSegundo o idealista, só 6% dos anúncios em Aveiro baixaram o preço.\n\nE quem baixou tirou 5%, o menor desconto das capitais de distrito.\n\nEm Aveiro, a maioria mantém o preço pedido.\n\nSou [Nome], de Aveiro. O que acha? Diga-me nos comentários.",
+     "textoCompleto": "Aveiro: só 6% baixam o preço. Esta casa vendeu\n\nPelo valor pedido em [X] semanas\n\nSou [Nome], consultor em Aveiro.\n\nSegundo o idealista, só 6% dos anúncios baixaram, e quem baixou tirou 5%.\n\nEsta casa de [tipologia] foi pedida por [preço] euros.\n\nVendeu-se por [valor] euros em [X] semanas.\n\nO que fiz: [uma coisa concreta].\n\nFaz sentido? Conte-me nos comentários.",
      "ctaAlternativo": null,
-     "titulosAlternativos": "Versão só com os dois números.",
-     "palavras": 49,
+     "titulosAlternativos": "Versão sem a parte do idealista.",
+     "palavras": 60,
      "limitePalavras": 125
     },
     "gravacao": {
-     "cena": "Consultor num sítio reconhecível de Aveiro, com 6% e 5% em texto.",
+     "cena": "Consultor à porta da casa com a placa de \"Vendido\". O vídeo começa a preto e branco e passa a cores quando o consultor toca na placa. Os números 6% e 5% aparecem a crescer com os dedos.",
      "objetivo": null,
      "formato": null,
      "notas": [
-      "Dado do 3.º trimestre de 2026."
+      "Só gravar com caso real e autorização.",
+      "Todos os números entre parênteses retos são do caso real."
      ]
     },
     "textoLegal": null,
     "tendenciaDetalhe": {
      "descricao": "Segundo o idealista, só 6% dos anúncios de casas à venda na cidade de Aveiro baixaram o preço no 3.º trimestre, e quem baixou tirou 5%, o menor desconto entre as capitais.",
      "sinal": "idealista, 14 dez. Sem sinal medido nas redes.",
-     "comoAdaptar": "Dar a boa notícia para quem vende e o que o dado diz sobre a procura."
+     "comoAdaptar": "Caso real de venda pelo valor pedido, contra a média local."
     },
     "videos": [],
     "fontes": [
