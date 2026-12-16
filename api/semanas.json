@@ -4,7 +4,7 @@
   "inicio": "2026-12-14",
   "fim": "2026-12-20",
   "titulo": "14 a 20 dez 2026",
-  "atualizadoEm": "2026-12-15",
+  "atualizadoEm": "2026-12-16",
   "itens": [
    {
     "id": "GA1",
@@ -3705,6 +3705,143 @@
       "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/14/79471-apenas-1-em-cada-10-casas-a-venda-em-portugal-tem-desconto-no-preco"
      }
     ]
+   },
+   {
+    "id": "BR8",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "novo",
+    "nome": "10 mil casas da câmara com humidade. E a sua?",
+    "tendencia": "Info de mercado: relatório da Provedoria de Justiça sobre a conservação das casas municipais (DN/Lusa, 4 dez)",
+    "porqueFunciona": "Um número oficial e um problema que todos conhecem em casa. O consultor entrega um conselho prático, com opinião, sem prometer preços.",
+    "ideia": "Parte de um número oficial (mais de 10 mil casas das câmaras com humidade) para dar um conselho que todo o proprietário entende: tratar a causa antes de vender. O aparte para a câmara põe humor e mostra a opinião do consultor.",
+    "exemploCopy": [
+     "Videógrafo: Sabias que mais de 18 mil casas das câmaras precisam de obras?",
+     "Consultor: Segundo a Provedoria de Justiça, sim. E em mais de 10 mil o problema é o mesmo: infiltrações e humidade.",
+     "(Vira-se para a câmara.) Consultor: Sou o [Nome], consultor imobiliário em [Região]. Vamos por partes.",
+     "(Plano fechado do consultor, voz baixa, aparte para a câmara.) Consultor: Aqui vamos nós…"
+    ],
+    "adicionadoEm": "2026-12-16",
+    "copy": {
+     "titulo": "10 mil casas da câmara com humidade. E a sua?",
+     "subtitulo": "O que eu verificava antes de pôr a sua à venda em [Região]",
+     "corpo": [
+      "(Gravar numa sala em [Região]. O consultor passa a mão pela parede; na edição, uma mancha de humidade desenhada cresce ao ritmo dos dedos dele.)",
+      "Videógrafo: Sabias que mais de 18 mil casas das câmaras precisam de obras?",
+      "Consultor: Segundo a Provedoria de Justiça, sim. E em mais de 10 mil o problema é o mesmo: infiltrações e humidade.",
+      "(Vira-se para a câmara.) Consultor: Sou o [Nome], consultor imobiliário em [Região]. Vamos por partes.",
+      "→ Uma mancha no teto vê-se logo na fotografia do anúncio.",
+      "→ Na minha opinião, tratar a causa antes de vender dá menos trabalho do que explicar a mancha a cada comprador.",
+      "Videógrafo: E se pintar só por cima?",
+      "(Plano fechado do consultor, voz baixa, aparte para a câmara.) Consultor: Aqui vamos nós…",
+      "(Volta ao plano dos dois.) Consultor: Quem compra acaba por descobrir. Mostre a reparação feita.",
+      "Consultor: Já teve humidade em casa? Diga-me nos comentários como resolveu."
+     ],
+     "textoCompleto": "10 mil casas da câmara com humidade. E a sua?\n\nO que eu verificava antes de pôr a sua à venda em [Região]\n\n(Gravar numa sala em [Região]. O consultor passa a mão pela parede; na edição, uma mancha de humidade desenhada cresce ao ritmo dos dedos dele.)\n\nVideógrafo: Sabias que mais de 18 mil casas das câmaras precisam de obras?\n\nConsultor: Segundo a Provedoria de Justiça, sim. E em mais de 10 mil o problema é o mesmo: infiltrações e humidade.\n\n(Vira-se para a câmara.) Consultor: Sou o [Nome], consultor imobiliário em [Região]. Vamos por partes.\n\n→ Uma mancha no teto vê-se logo na fotografia do anúncio.\n\n→ Na minha opinião, tratar a causa antes de vender dá menos trabalho do que explicar a mancha a cada comprador.\n\nVideógrafo: E se pintar só por cima?\n\n(Plano fechado do consultor, voz baixa, aparte para a câmara.) Consultor: Aqui vamos nós…\n\n(Volta ao plano dos dois.) Consultor: Quem compra acaba por descobrir. Mostre a reparação feita.\n\nConsultor: Já teve humidade em casa? Diga-me nos comentários como resolveu.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": null,
+     "palavras": 123,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": null,
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Os números são casas municipais (habitação pública), não o parque total. Não dizer que a humidade baixa o preço em X%."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "A Provedoria de Justiça diz que 18.549 casas municipais precisam de obras (21,5% das que foram contabilizadas). O problema mais comum são infiltrações e humidade, em 10.418 casas.",
+     "sinal": "Notícia DN/Lusa de 4 dez 2026, lida na fonte. Ainda não usada no Radar. Sem sinal medido nas redes (Chrome indisponível a 16 dez).",
+     "comoAdaptar": "Usar o dado nacional como gancho para falar de um problema que qualquer proprietário reconhece: a humidade, e o que fazer antes de pôr a casa à venda."
+    },
+    "videos": [],
+    "fontes": [
+     {
+      "nome": "DN/Lusa, 04/12/2026: Mais de 18.500 fogos municipais no país carecem de obras e maioria está habitado",
+      "url": "https://www.dn.pt/sociedade/mais-de-18500-fogos-municipais-no-pas-carecem-de-obras-e-maioria-est-habitado"
+     }
+    ]
+   },
+   {
+    "id": "INT-BD3",
+    "categoria": "branding",
+    "tipo": "dinamica",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "medio",
+    "nome": "Em [Região] vai tudo à festa. Menos eu",
+    "tendencia": "Formato \"In this town everybody goes out partying except me\": toda a gente sai à noite, menos o criador, que mostra o que está a fazer",
+    "porqueFunciona": "Formato conhecido e leve, que encaixa nas festas de dezembro. Mostra o trabalho do consultor com humor e deixa uma ideia útil: janeiro prepara-se em dezembro.",
+    "ideia": "Uma trend internacional muito vista, adaptada às festas: toda a gente vai ao jantar de Natal, menos o consultor, que mostra com humor o que está a preparar para janeiro. Fica simpático e mostra trabalho a sério.",
+    "exemploCopy": [
+     "(Plano fixo. O consultor faz lip-sync do som original do formato; quando se ouve o «Huss!», corte seco para ele à secretária, com pastas e o portátil.)",
+     "Videógrafo: (fora de campo, com um chapéu de festa) Vens ao jantar de Natal?",
+     "Consultor: Já vou. Primeiro isto:",
+     "→ (Levanta uma pasta.) Preparar as casas que entram à venda em janeiro."
+    ],
+    "adicionadoEm": "2026-12-16",
+    "copy": {
+     "titulo": "Em [Região] vai tudo à festa. Menos eu",
+     "subtitulo": "O que um consultor faz em dezembro",
+     "corpo": [
+      "(Plano fixo. O consultor faz lip-sync do som original do formato; quando se ouve o «Huss!», corte seco para ele à secretária, com pastas e o portátil.)",
+      "Videógrafo: (fora de campo, com um chapéu de festa) Vens ao jantar de Natal?",
+      "Consultor: Já vou. Primeiro isto:",
+      "→ (Levanta uma pasta.) Preparar as casas que entram à venda em janeiro.",
+      "→ (Aponta para o portátil.) Ver o que se vendeu este ano em [Região].",
+      "→ (Atende o telemóvel.) Responder a quem quer saber quanto vale a casa.",
+      "Videógrafo: E a festa?",
+      "(O consultor vira-se para a câmara, com um sorriso.) Consultor: A festa é quando a casa se vende.",
+      "Consultor: E você, já pensa em vender em 2027? Diga-me nos comentários."
+     ],
+     "textoCompleto": "Em [Região] vai tudo à festa. Menos eu\n\nO que um consultor faz em dezembro\n\n(Plano fixo. O consultor faz lip-sync do som original do formato; quando se ouve o «Huss!», corte seco para ele à secretária, com pastas e o portátil.)\n\nVideógrafo: (fora de campo, com um chapéu de festa) Vens ao jantar de Natal?\n\nConsultor: Já vou. Primeiro isto:\n\n→ (Levanta uma pasta.) Preparar as casas que entram à venda em janeiro.\n\n→ (Aponta para o portátil.) Ver o que se vendeu este ano em [Região].\n\n→ (Atende o telemóvel.) Responder a quem quer saber quanto vale a casa.\n\nVideógrafo: E a festa?\n\n(O consultor vira-se para a câmara, com um sorriso.) Consultor: A festa é quando a casa se vende.\n\nConsultor: E você, já pensa em vender em 2027? Diga-me nos comentários.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": null,
+     "palavras": 73,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": null,
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Ver o vídeo de referência antes de gravar para acertar o corte no «Huss!».",
+      "Tendência em queda: só vale a pena se gravar esta semana."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Lip-sync ao som \"In this town\" com o efeito \"Huss!\": o criador mostra-se a fazer algo produtivo ou peculiar enquanto os outros vão à festa. A atividade é o que muda de vídeo para vídeo.",
+     "sinal": "Virlo, 16 dez: 1.771 vídeos e 486 milhões de visualizações, mas a perder força (9 criadores nos últimos 7 dias contra 50 na semana anterior). Exemplo: @lucyloutheawsomedoodle com 9,1 milhões de visualizações. Vale pelo momento das festas de Natal; gravar já.",
+     "comoAdaptar": "Em época de jantares de Natal, o consultor mostra o que faz enquanto os outros festejam: preparar casas para janeiro, ver as vendas do ano, responder a pedidos de avaliação."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@lucyloutheawsomedoodle",
+      "url": "https://www.tiktok.com/@lucyloutheawsomedoodle/video/7711188638578642190",
+      "legenda": "n/d",
+      "metrica": "9,1 milhões de visualizações (Virlo, 16 dez)",
+      "data": "n/d"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "TikTok, @lucyloutheawsomedoodle (via Virlo)",
+      "url": "https://www.tiktok.com/@lucyloutheawsomedoodle/video/7711188638578642190"
+     },
+     {
+      "nome": "Virlo, In This Town Everybody Goes Out Partying Except Me",
+      "url": "https://virlo.ai/trends/in-this-town-everybody-goes-out-partying-except"
+     }
+    ]
    }
   ],
   "ganchosVisuais": [
@@ -3786,6 +3923,16 @@
     "exemplo": {
      "url": "https://www.tiktok.com/@dtbleee/video/7713628851095620877",
      "label": "TikTok @dtbleee"
+    }
+   },
+   {
+    "nome": "Corte no «Huss!»",
+    "como": "Lip-sync de uma frase e, no efeito sonoro, corte seco para a realidade do criador.",
+    "adaptar": "Do «toda a gente vai à festa» para o consultor à secretária com pastas e o telemóvel.",
+    "origem": "Virlo, dezembro de 2026.",
+    "exemplo": {
+     "url": "https://www.tiktok.com/@lucyloutheawsomedoodle/video/7711188638578642190",
+     "label": "TikTok @lucyloutheawsomedoodle"
     }
    }
   ]
