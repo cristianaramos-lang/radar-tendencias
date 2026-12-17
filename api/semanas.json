@@ -4,7 +4,7 @@
   "inicio": "2026-12-14",
   "fim": "2026-12-20",
   "titulo": "14 a 20 dez 2026",
-  "atualizadoEm": "2026-12-16",
+  "atualizadoEm": "2026-12-17",
   "itens": [
    {
     "id": "GA1",
@@ -3840,6 +3840,77 @@
      {
       "nome": "Virlo, In This Town Everybody Goes Out Partying Except Me",
       "url": "https://virlo.ai/trends/in-this-town-everybody-goes-out-partying-except"
+     }
+    ]
+   },
+   {
+    "id": "BR9",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "novo",
+    "nome": "Renda acessível: até 2.066 euros. Compensa ao senhorio?",
+    "tendencia": "Surfar ondas: proprietários (ALP) voltam a queixar-se do arrendamento acessível (idealista, 16 dez)",
+    "porqueFunciona": "Tema que volta à conversa esta semana e que mexe com quem tem casa para arrendar. O consultor mostra que sabe a regra do seu concelho e dá opinião, sem prometer valores.",
+    "ideia": "Quem tem uma casa para arrendar quer saber se a renda acessível compensa. O consultor mostra o teto do seu concelho, dá a sua opinião e fica como a pessoa a quem se pergunta antes de decidir.",
+    "exemploCopy": [
+     "Videógrafo: Isto é o quê, a renda de um T2?",
+     "Consultor: São os limites da renda acessível. Variam entre 224 e 2.066 euros, consoante a casa e o concelho.",
+     "(Vira-se para a câmara.) Consultor: Sou o [Nome], consultor imobiliário em [Região]. Vamos por partes.",
+     "Consultor: Na minha opinião, só depois de fazer as contas à sua casa. (Aparte, voz baixa, para a câmara.) E sem pressas."
+    ],
+    "adicionadoEm": "2026-12-17",
+    "copy": {
+     "titulo": "Renda acessível: até 2.066 euros. Compensa ao senhorio?",
+     "subtitulo": "O que eu via antes de arrendar a sua casa em [Região]",
+     "corpo": [
+      "(Gravar numa sala vazia em [Região]. O consultor segura uma placa com «224 €»; na edição, o número cresce até «2.066 €» quando ele abre os dedos.)",
+      "Videógrafo: Isto é o quê, a renda de um T2?",
+      "Consultor: São os limites da renda acessível. Variam entre 224 e 2.066 euros, consoante a casa e o concelho.",
+      "(Vira-se para a câmara.) Consultor: Sou o [Nome], consultor imobiliário em [Região]. Vamos por partes.",
+      "→ Cada concelho tem um teto por tipologia. Veja o de [Concelho] antes de decidir.",
+      "→ Os proprietários queixam-se de que a adesão ainda tem obstáculos.",
+      "Videógrafo: Então vale a pena ou não?",
+      "Consultor: Na minha opinião, só depois de fazer as contas à sua casa. (Aparte, voz baixa, para a câmara.) E sem pressas.",
+      "Consultor: Arrendava a sua casa com renda acessível? Diga-me nos comentários."
+     ],
+     "textoCompleto": "Renda acessível: até 2.066 euros. Compensa ao senhorio?\n\nO que eu via antes de arrendar a sua casa em [Região]\n\n(Gravar numa sala vazia em [Região]. O consultor segura uma placa com «224 €»; na edição, o número cresce até «2.066 €» quando ele abre os dedos.)\n\nVideógrafo: Isto é o quê, a renda de um T2?\n\nConsultor: São os limites da renda acessível. Variam entre 224 e 2.066 euros, consoante a casa e o concelho.\n\n(Vira-se para a câmara.) Consultor: Sou o [Nome], consultor imobiliário em [Região]. Vamos por partes.\n\n→ Cada concelho tem um teto por tipologia. Veja o de [Concelho] antes de decidir.\n\n→ Os proprietários queixam-se de que a adesão ainda tem obstáculos.\n\nVideógrafo: Então vale a pena ou não?\n\nConsultor: Na minha opinião, só depois de fazer as contas à sua casa. (Aparte, voz baixa, para a câmara.) E sem pressas.\n\nConsultor: Arrendava a sua casa com renda acessível? Diga-me nos comentários.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": null,
+     "palavras": 112,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": null,
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Confirmar o teto de [Concelho] e tipologia na Portaria n.º 454/2026/1 antes de gravar.",
+      "Confirmar no idealista o que mudou a 16 dez (a página não abriu nesta atualização).",
+      "Não prometer rendimentos nem benefícios fiscais."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "A Portaria n.º 454/2026/1 fixou os limites da renda acessível entre 224 e 2.066 euros por mês, por tipologia e concelho. A Associação Lisbonense de Proprietários diz que a adesão ainda tem obstáculos.",
+     "sinal": "Notícia do idealista de 16 dez 2026 (vista só no resultado da pesquisa; a página dá 403, confirmar na fonte). Limites confirmados no Observador e no Jornal Económico (13 out). Sem sinal medido nas redes (Chrome indisponível a 17 dez).",
+     "comoAdaptar": "O consultor explica a quem tem casa para arrendar o que são os limites da renda acessível e dá a sua opinião, sem prometer rendimentos."
+    },
+    "videos": [],
+    "fontes": [
+     {
+      "nome": "idealista/news, 16/12/2026: Arrendamento acessível: ALP queixa-se por falta de resposta do Governo",
+      "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/16/79599-arrendamento-acessivel-alp-queixa-se-por-falta-de-resposta-do-governo"
+     },
+     {
+      "nome": "Observador, 13/10/2026: Valores máximos para regime das rendas acessíveis entre 224 e 2.066 euros mensais",
+      "url": "https://observador.pt/2026/10/13/valores-maximos-para-regime-das-rendas-acessiveis-entre-224-e-2-066-euros-mensais/"
+     },
+     {
+      "nome": "Renascença, 13/10/2026: Portaria que fixa limites de rendas acessíveis tardia e mantém obstáculos, diz ALP",
+      "url": "https://rr.pt/noticia/pais/2026/10/13/portaria-que-fixa-limites-de-rendas-acessiveis-tardia-e-mantem-obstaculos-diz-associacao-lisbonense-de-proprietarios/489075/"
      }
     ]
    }
