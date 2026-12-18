@@ -4,7 +4,7 @@
   "inicio": "2026-12-14",
   "fim": "2026-12-20",
   "titulo": "14 a 20 dez 2026",
-  "atualizadoEm": "2026-12-17",
+  "atualizadoEm": "2026-12-18",
   "itens": [
    {
     "id": "GA1",
@@ -3934,6 +3934,154 @@
       "url": "https://rr.pt/noticia/pais/2026/10/13/portaria-que-fixa-limites-de-rendas-acessiveis-tardia-e-mantem-obstaculos-diz-associacao-lisbonense-de-proprietarios/489075/"
      }
     ]
+   },
+   {
+    "id": "BR10",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "medio",
+    "nome": "Os juros subiram. Quem vende em [Região] perde?",
+    "tendencia": "Surfar ondas: o BCE subiu as taxas de juro diretoras a 17 dez 2026",
+    "porqueFunciona": "É a notícia económica da semana e toda a gente vai falar dela. O consultor aparece calmo e informado, sem alarmismo, e deixa a mensagem que mais ajuda a vender: preço certo desde o início.",
+    "ideia": "O BCE subiu os juros e há quem tenha medo de não conseguir vender. Neste vídeo o consultor explica com calma o que muda de facto e passa por quem sabe ler o mercado.",
+    "exemploCopy": [
+     "Colega: O BCE subiu os juros! Quem vende casa em [Região] vai perder compradores?",
+     "Consultor: Calma. (Toca na lente e o vídeo passa a cores.) Sou [Nome], consultor em [Região]. Vamos por partes.",
+     "→ (Levanta um dedo; surge «1.» no ecrã.) A subida foi de 0,25 pontos e conta a partir de 23 de dezembro."
+    ],
+    "adicionadoEm": "2026-12-18",
+    "copy": {
+     "titulo": "Os juros subiram. Quem vende em [Região] perde?",
+     "subtitulo": "O que muda para quem vende, e o que não muda",
+     "corpo": [
+      "(Vídeo a preto e branco. O consultor está sentado; o colega entra com o telemóvel na mão.)",
+      "Colega: O BCE subiu os juros! Quem vende casa em [Região] vai perder compradores?",
+      "Consultor: Calma. (Toca na lente e o vídeo passa a cores.) Sou [Nome], consultor em [Região]. Vamos por partes.",
+      "→ (Levanta um dedo; surge «1.» no ecrã.) A subida foi de 0,25 pontos e conta a partir de 23 de dezembro.",
+      "→ («2.») Quem compra com crédito pode sentir a conta mais apertada e rever o orçamento.",
+      "→ («3.») Quem compra compara mais. Um preço acima do mercado nota-se mais depressa.",
+      "Colega: (Aparte para a câmara, aliviado.) Então não é o fim do mundo…",
+      "Consultor: Não é. Mas pede o preço certo desde o primeiro dia.",
+      "Consultor: Os juros vão travar as vendas em [Região]? Diga-me nos comentários."
+     ],
+     "textoCompleto": "Os juros subiram. Quem vende em [Região] perde?\n\nO que muda para quem vende, e o que não muda\n\n(Vídeo a preto e branco. O consultor está sentado; o colega entra com o telemóvel na mão.)\n\nColega: O BCE subiu os juros! Quem vende casa em [Região] vai perder compradores?\n\nConsultor: Calma. (Toca na lente e o vídeo passa a cores.) Sou [Nome], consultor em [Região]. Vamos por partes.\n\n→ (Levanta um dedo; surge «1.» no ecrã.) A subida foi de 0,25 pontos e conta a partir de 23 de dezembro.\n\n→ («2.») Quem compra com crédito pode sentir a conta mais apertada e rever o orçamento.\n\n→ («3.») Quem compra compara mais. Um preço acima do mercado nota-se mais depressa.\n\nColega: (Aparte para a câmara, aliviado.) Então não é o fim do mundo…\n\nConsultor: Não é. Mas pede o preço certo desde o primeiro dia.\n\nConsultor: Os juros vão travar as vendas em [Região]? Diga-me nos comentários.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": null,
+     "palavras": 110,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": null,
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Gravar esta semana, enquanto a notícia está fresca.",
+      "Não prever preços nem prazos de venda."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "O BCE subiu as três taxas diretoras em 0,25 pontos (depósito a 2,75%), com efeitos a 23 de dezembro de 2026, por causa do choque energético na inflação.",
+     "sinal": "Comunicado oficial do BCE de 17 dez. Nas redes, a reação de consultores ao tema já tinha formato: @cr7dosfechos (consultor ERA) falou da subida de junho com 72 gostos (18 dez). Pesquisa no TikTok a 18 dez com notícias da decisão publicadas há poucas horas.",
+     "comoAdaptar": "O consultor acalma quem vende: explica o que a subida muda para os compradores e porque o preço certo pesa ainda mais."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@cr7dosfechos",
+      "url": "https://www.tiktok.com/@cr7dosfechos/video/7650631797184662816",
+      "legenda": "A sua prestação vai aumentar? Fale com a ERA Caparica antes da próxima revisão do seu crédito.",
+      "metrica": "72 gostos (18 dez)",
+      "data": "12 jun 2026"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "TikTok, @cr7dosfechos, 12 jun 2026",
+      "url": "https://www.tiktok.com/@cr7dosfechos/video/7650631797184662816"
+     },
+     {
+      "nome": "BCE, 17/12/2026: Decisões de política monetária (taxas diretoras +0,25 pontos, em vigor a 23 dez)",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.pt.html"
+     }
+    ]
+   },
+   {
+    "id": "CRD-BE2",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "credito",
+    "subtema": "habitacao",
+    "regiao": "nacional",
+    "forcaSinal": "medio",
+    "nome": "O BCE subiu os juros. O teu crédito sente?",
+    "tendencia": "Info de mercado: subida das taxas diretoras do BCE (17 dez 2026, em vigor a 23 dez)",
+    "porqueFunciona": "Toda a gente vai perguntar se a prestação sobe já. Responder em três passos simples mostra competência e leva quem vê a abrir o contrato, sem prometer nada.",
+    "ideia": "Depois da subida dos juros, a pergunta é sempre a mesma: a minha prestação sobe já? O intermediário responde em três passos simples e ganha a confiança de quem tem crédito.",
+    "exemploCopy": [
+     "Colega: O BCE subiu os juros ontem. A minha prestação sobe já?",
+     "Intermediário: Não é automático. Vamos por partes. (Abre a mão; a cada ponto surge um número no ecrã.)",
+     "→ «1.» Se tens taxa fixa, enquanto durar o período fixo nada muda."
+    ],
+    "adicionadoEm": "2026-12-18",
+    "copy": {
+     "titulo": "O BCE subiu os juros. O teu crédito sente?",
+     "subtitulo": "Três coisas a ver no teu contrato",
+     "corpo": [
+      "(Intermediário à secretária. O colega lê a notícia no telemóvel, preocupado.)",
+      "Colega: O BCE subiu os juros ontem. A minha prestação sobe já?",
+      "Intermediário: Não é automático. Vamos por partes. (Abre a mão; a cada ponto surge um número no ecrã.)",
+      "→ «1.» Se tens taxa fixa, enquanto durar o período fixo nada muda.",
+      "→ «2.» Se tens taxa variável, conta a Euribor do teu contrato na data da revisão.",
+      "→ «3.» Vê no contrato quando é a próxima revisão: pode ser de 3, 6 ou 12 meses.",
+      "Colega: (Aparte para a câmara.) E eu que nunca abri o contrato…",
+      "Intermediário: Sabes quando é a tua próxima revisão? Diz-me nos comentários."
+     ],
+     "textoCompleto": "O BCE subiu os juros. O teu crédito sente?\n\nTrês coisas a ver no teu contrato\n\n(Intermediário à secretária. O colega lê a notícia no telemóvel, preocupado.)\n\nColega: O BCE subiu os juros ontem. A minha prestação sobe já?\n\nIntermediário: Não é automático. Vamos por partes. (Abre a mão; a cada ponto surge um número no ecrã.)\n\n→ «1.» Se tens taxa fixa, enquanto durar o período fixo nada muda.\n\n→ «2.» Se tens taxa variável, conta a Euribor do teu contrato na data da revisão.\n\n→ «3.» Vê no contrato quando é a próxima revisão: pode ser de 3, 6 ou 12 meses.\n\nColega: (Aparte para a câmara.) E eu que nunca abri o contrato…\n\nIntermediário: Sabes quando é a tua próxima revisão? Diz-me nos comentários.",
+     "ctaAlternativo": "Queres ver o teu contrato com tempo? Fala comigo.",
+     "titulosAlternativos": "T2: A tua prestação sobe já? Não é automático",
+     "palavras": 96,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": null,
+     "objetivo": "Mostrar que o intermediário acompanha as decisões do BCE e explica sem jargão.",
+     "formato": null,
+     "notas": [
+      "Não dizer taxas, spreads nem valores de prestação.",
+      "Não prometer aprovação, melhores condições nem poupança.",
+      "**Texto legal obrigatório:** ver o bloco abaixo."
+     ]
+    },
+    "textoLegal": "[Firma], Lda., intermediário de crédito [vinculado / a título acessório / não vinculado], registado no Banco de Portugal sob o n.º [número de registo], que presta o(s) serviço(s) de [serviços autorizados], com vínculo a [denominação social completa dos bancos] [se aplicável: em exclusividade]. Tem de estar no ecrã durante todo o vídeo, em texto legível.",
+    "tendenciaDetalhe": {
+     "descricao": "O BCE subiu as três taxas diretoras em 0,25 pontos a 17 de dezembro, com efeitos a 23 de dezembro de 2026. O efeito no crédito depende do tipo de taxa e da data de revisão de cada contrato.",
+     "sinal": "Comunicado do BCE de 17 dez. Vídeo de referência com formato de lista numerada: @financasdajana (\"4 sítios onde isso já te toca\") com 34 gostos (18 dez). No TikTok, várias notícias da decisão publicadas há menos de 16 horas.",
+     "comoAdaptar": "O intermediário explica em três passos quando a subida chega ao crédito de quem ouve, sem falar de taxas nem de valores."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@financasdajana",
+      "url": "https://www.tiktok.com/@financasdajana/video/7699421775389592864",
+      "legenda": "O BCE subiu as taxas de juro. Aqui estão os 4 sítios onde isso já te toca.",
+      "metrica": "34 gostos (18 dez)",
+      "data": "22 out 2026"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "TikTok, @financasdajana, 22 out 2026",
+      "url": "https://www.tiktok.com/@financasdajana/video/7699421775389592864"
+     },
+     {
+      "nome": "BCE, 17/12/2026: Decisões de política monetária (taxas diretoras +0,25 pontos, em vigor a 23 dez)",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.pt.html"
+     }
+    ]
    }
   ],
   "ganchosVisuais": [
@@ -4025,6 +4173,16 @@
     "exemplo": {
      "url": "https://www.tiktok.com/@lucyloutheawsomedoodle/video/7711188638578642190",
      "label": "TikTok @lucyloutheawsomedoodle"
+    }
+   },
+   {
+    "nome": "Lista numerada que aparece no ecrã",
+    "como": "Antes de explicar, o criador anuncia quantos pontos vai dar e os números «1. 2. 3. 4.» aparecem de uma vez no ecrã, ao lado da cara; cada um acende quando é dito.",
+    "adaptar": "Em notícias de mercado (juros, impostos, regras novas), o consultor diz «são 3 coisas» e os números surgem ao abrir a mão. Prende até ao fim: quem vê quer chegar ao último ponto.",
+    "origem": "TikTok, 22 out 2026 (34 gostos a 18 dez).",
+    "exemplo": {
+     "url": "https://www.tiktok.com/@financasdajana/video/7699421775389592864",
+     "label": "TikTok @financasdajana"
     }
    }
   ]
