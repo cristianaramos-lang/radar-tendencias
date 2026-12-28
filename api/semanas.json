@@ -4,7 +4,7 @@
   "inicio": "2026-12-21",
   "fim": "2026-12-27",
   "titulo": "21 a 27 dez 2026",
-  "atualizadoEm": "2026-12-26",
+  "atualizadoEm": "2026-12-27",
   "itens": [
    {
     "id": "GA1",
@@ -2732,6 +2732,231 @@
       "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
      }
     ]
+   },
+   {
+    "id": "BR5",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "medio",
+    "nome": "Em 2026 disse «ainda não» a [X] pessoas em [Região]",
+    "tendencia": "\"O meu 2026 em números\" com o número de que o consultor mais se orgulha",
+    "porqueFunciona": "Branding de Resultados com coragem: em vez de só mostrar vendas, mostra quando travou um negócio. Gera confiança e conversa nos comentários. Os números ficam por preencher com os dados reais.",
+    "ideia": "O consultor faz o balanço do ano, mas o número de que mais se orgulha é o das vezes em que disse «ainda não é o momento». Mostra honestidade, não só vendas, e quem vê fica a confiar mais nele.",
+    "exemploCopy": [
+     "(Consultor à secretária, portátil aberto. A cada número aparece uma linha de lista no ecrã que se marca com um visto.)",
+     "Consultor: Em [Região], o meu 2026 em números: [X] casas vendidas.",
+     "Colega: (fora de campo) E visitas?",
+     "Consultor: [X] visitas. Mas o número de que mais me orgulho é este: [X] pessoas a quem disse «ainda não é o momento»."
+    ],
+    "adicionadoEm": "2026-12-27",
+    "copy": {
+     "titulo": "Em 2026 disse «ainda não» a [X] pessoas em [Região]",
+     "subtitulo": null,
+     "corpo": [
+      "(Consultor à secretária, portátil aberto. A cada número aparece uma linha de lista no ecrã que se marca com um visto.)",
+      "Consultor: Em [Região], o meu 2026 em números: [X] casas vendidas.",
+      "Colega: (fora de campo) E visitas?",
+      "Consultor: [X] visitas. Mas o número de que mais me orgulho é este: [X] pessoas a quem disse «ainda não é o momento».",
+      "Colega: (entra no plano, espantado) Perdeste negócio de propósito?",
+      "Consultor: Sou [Nome], consultor em [Região]. Vamos por partes:",
+      "→ Quem ainda não tinha para onde ir, esperou.",
+      "→ Quem só queria «ver quanto dava», pensou primeiro.",
+      "→ [X] voltaram mais tarde, prontos, e venderam.",
+      "Colega: (aparte para a câmara) Afinal era estratégia.",
+      "Consultor: Já alguém lhe disse «ainda não» quando queria vender? Diga-me nos comentários."
+     ],
+     "textoCompleto": "Em 2026 disse «ainda não» a [X] pessoas em [Região]\n\n(Consultor à secretária, portátil aberto. A cada número aparece uma linha de lista no ecrã que se marca com um visto.)\n\nConsultor: Em [Região], o meu 2026 em números: [X] casas vendidas.\n\nColega: (fora de campo) E visitas?\n\nConsultor: [X] visitas. Mas o número de que mais me orgulho é este: [X] pessoas a quem disse «ainda não é o momento».\n\nColega: (entra no plano, espantado) Perdeste negócio de propósito?\n\nConsultor: Sou [Nome], consultor em [Região]. Vamos por partes:\n\n→ Quem ainda não tinha para onde ir, esperou.\n\n→ Quem só queria «ver quanto dava», pensou primeiro.\n\n→ [X] voltaram mais tarde, prontos, e venderam.\n\nColega: (aparte para a câmara) Afinal era estratégia.\n\nConsultor: Já alguém lhe disse «ainda não» quando queria vender? Diga-me nos comentários.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": null,
+     "palavras": 94,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": null,
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Todos os números entre [ ] são do consultor: nunca inventar.",
+      "Atenção: BD4 (\"Fim de 2026 em [Região]: [X] casas vendidas\") também é balanço do ano. Gravar só um dos dois na mesma sessão."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Consultores fazem o balanço do ano em números, mas destacam um número inesperado: as vezes que disseram a alguém que ainda não era o momento de vender ou comprar.",
+     "sinal": "TikTok, @sarabarbosasoeiro, 18 dez: \"O meu 2026 em números: 30 escrituras, 100 visitas, 10 pessoas a quem disse 'ainda não é o momento'\". 5 gostos, 1 comentário (28 dez). Sinal fraco, ângulo novo.",
+     "comoAdaptar": "O consultor mostra os números reais do ano com uma lista que se vai marcando e fecha no número dos «ainda não», explicando porquê."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@sarabarbosasoeiro",
+      "url": "https://www.tiktok.com/@sarabarbosasoeiro/video/7720705988831087905",
+      "legenda": "O meu 2026 em números: 30 escrituras, 100 visitas, 10 pessoas a quem disse \"ainda não é o momento\"",
+      "metrica": "5 gostos (28 dez)",
+      "data": "18 dez 2026"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "TikTok, @sarabarbosasoeiro, 18 dez 2026",
+      "url": "https://www.tiktok.com/@sarabarbosasoeiro/video/7720705988831087905"
+     },
+     {
+      "nome": "Metodologia de Scripting NPMedia 5.0",
+      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
+     }
+    ]
+   },
+   {
+    "id": "BD5",
+    "categoria": "branding",
+    "tipo": "dinamica",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "medio",
+    "nome": "Em [Região], aparentemente, todos percebem de casas",
+    "tendencia": "\"2026, aparentemente, somos todos especialistas\": humor com o palpite de quem não é da área",
+    "porqueFunciona": "Aproveita as conversas de família do Natal: todos ouviram estas frases. Desmonta mitos com humor, sem dados difíceis, e puxa comentários.",
+    "ideia": "Toda a família tem um «especialista em casas» na ceia de Natal. O colega faz dele e o consultor responde às frases feitas com graça. É divertido, rápido de gravar e mostra que o consultor sabe do que fala.",
+    "exemploCopy": [
+     "(O Colega de cachecol e óculos escuros faz de «tio da ceia». Sempre que o Consultor diz «aparentemente», a palavra aparece a brilhar no ecrã.)",
+     "Consultor: Em [Região], aparentemente, este Natal toda a gente percebia de casas.",
+     "→ Colega: «Põe mais caro, que eles negoceiam.» Consultor: Casa cara demais fica meses parada.",
+     "→ Colega: «Faz obras antes de vender, sempre.» Consultor: Às vezes. Primeiro saiba quanto vale assim."
+    ],
+    "adicionadoEm": "2026-12-27",
+    "copy": {
+     "titulo": "Em [Região], aparentemente, todos percebem de casas",
+     "subtitulo": null,
+     "corpo": [
+      "(O Colega de cachecol e óculos escuros faz de «tio da ceia». Sempre que o Consultor diz «aparentemente», a palavra aparece a brilhar no ecrã.)",
+      "Consultor: Em [Região], aparentemente, este Natal toda a gente percebia de casas.",
+      "→ Colega: «Põe mais caro, que eles negoceiam.» Consultor: Casa cara demais fica meses parada.",
+      "→ Colega: «Faz obras antes de vender, sempre.» Consultor: Às vezes. Primeiro saiba quanto vale assim.",
+      "→ Colega: «Vende em janeiro, que ninguém compra.» Consultor: Quem procura casa não tira férias.",
+      "→ Colega: «Com a internet já não precisas de consultor.» Consultor: (sorri e olha para a câmara) Aparentemente.",
+      "Colega: (tira os óculos, para a câmara) Está bem, eu só percebo de bacalhau.",
+      "Consultor: Qual destas ouviu na sua ceia? Diga-me nos comentários."
+     ],
+     "textoCompleto": "Em [Região], aparentemente, todos percebem de casas\n\n(O Colega de cachecol e óculos escuros faz de «tio da ceia». Sempre que o Consultor diz «aparentemente», a palavra aparece a brilhar no ecrã.)\n\nConsultor: Em [Região], aparentemente, este Natal toda a gente percebia de casas.\n\n→ Colega: «Põe mais caro, que eles negoceiam.» Consultor: Casa cara demais fica meses parada.\n\n→ Colega: «Faz obras antes de vender, sempre.» Consultor: Às vezes. Primeiro saiba quanto vale assim.\n\n→ Colega: «Vende em janeiro, que ninguém compra.» Consultor: Quem procura casa não tira férias.\n\n→ Colega: «Com a internet já não precisas de consultor.» Consultor: (sorri e olha para a câmara) Aparentemente.\n\nColega: (tira os óculos, para a câmara) Está bem, eu só percebo de bacalhau.\n\nConsultor: Qual destas ouviu na sua ceia? Diga-me nos comentários.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": null,
+     "palavras": 88,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": null,
+     "objetivo": null,
+     "formato": null,
+     "notas": []
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Consultores gozam com os conselhos de quem «percebe de tudo», com a palavra «Aparentemente» a brilhar no ecrã.",
+     "sinal": "TikTok, @diogoroque.consultor, 19 dez: \"2026, aparentemente, somos todos especialistas\". Gostos n/d (contagem escondida na página, 28 dez).",
+     "comoAdaptar": "O colega faz de «tio da ceia de Natal» com frases feitas sobre casas e o consultor responde a cada uma numa frase."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@diogoroque.consultor",
+      "url": "https://www.tiktok.com/@diogoroque.consultor/video/7721091789985238305",
+      "legenda": "2026, aparentemente, somos todos especialistas",
+      "metrica": "n/d",
+      "data": "19 dez 2026"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "TikTok, @diogoroque.consultor, 19 dez 2026",
+      "url": "https://www.tiktok.com/@diogoroque.consultor/video/7721091789985238305"
+     },
+     {
+      "nome": "Metodologia de Scripting NPMedia 5.0",
+      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
+     }
+    ]
+   },
+   {
+    "id": "INT-BD4",
+    "categoria": "branding",
+    "tipo": "dinamica",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "forte",
+    "nome": "Qual é o seu desejo de casa para 2027 em [Região]?",
+    "tendencia": "Trend \"What's your wish for 2027?\": a pergunta no ecrã e, na batida, o desejo realizado",
+    "porqueFunciona": "Pergunta de Ano Novo que toda a gente faz nesta semana, com o efeito da batida que está nas redes. Dá ao consultor um vídeo leve, ligado ao que as famílias querem em 2027.",
+    "ideia": "Pega na trend dos desejos para 2027 que está em todo o lado e troca o dinheiro por desejos de casa. É leve, rápida de gravar e põe as pessoas a escrever o seu desejo nos comentários.",
+    "exemploCopy": [
+     "(Primeira batida: o Consultor olha para a câmara, com o texto «Qual é o seu desejo para 2027?». Em cada batida seguinte, corte para um desejo.)",
+     "Consultor: Em [Região], cada família tem um desejo de casa para 2027. Quatro deles:",
+     "→ (Batida. O Colega levanta uma chave.) Colega: A primeira casa antes dos 35.",
+     "→ (Batida. O Consultor mostra uma placa VENDIDO.) Consultor: Vender pelo valor certo, sem meses à espera."
+    ],
+    "adicionadoEm": "2026-12-27",
+    "copy": {
+     "titulo": "Qual é o seu desejo de casa para 2027 em [Região]?",
+     "subtitulo": null,
+     "corpo": [
+      "(Primeira batida: o Consultor olha para a câmara, com o texto «Qual é o seu desejo para 2027?». Em cada batida seguinte, corte para um desejo.)",
+      "Consultor: Em [Região], cada família tem um desejo de casa para 2027. Quatro deles:",
+      "→ (Batida. O Colega levanta uma chave.) Colega: A primeira casa antes dos 35.",
+      "→ (Batida. O Consultor mostra uma placa VENDIDO.) Consultor: Vender pelo valor certo, sem meses à espera.",
+      "→ (Batida. O Colega abre os braços numa sala.) Colega: Um quarto a mais para o bebé.",
+      "→ (Batida. O Consultor bate na parede.) Consultor: Uma casa sem humidade.",
+      "Colega: (aparte para a câmara) O meu era ele parar de fazer trends.",
+      "Consultor: E o seu desejo de casa para 2027? Diga-me nos comentários."
+     ],
+     "textoCompleto": "Qual é o seu desejo de casa para 2027 em [Região]?\n\n(Primeira batida: o Consultor olha para a câmara, com o texto «Qual é o seu desejo para 2027?». Em cada batida seguinte, corte para um desejo.)\n\nConsultor: Em [Região], cada família tem um desejo de casa para 2027. Quatro deles:\n\n→ (Batida. O Colega levanta uma chave.) Colega: A primeira casa antes dos 35.\n\n→ (Batida. O Consultor mostra uma placa VENDIDO.) Consultor: Vender pelo valor certo, sem meses à espera.\n\n→ (Batida. O Colega abre os braços numa sala.) Colega: Um quarto a mais para o bebé.\n\n→ (Batida. O Consultor bate na parede.) Consultor: Uma casa sem humidade.\n\nColega: (aparte para a câmara) O meu era ele parar de fazer trends.\n\nConsultor: E o seu desejo de casa para 2027? Diga-me nos comentários.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": null,
+     "palavras": 72,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": null,
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Trend já a cair: publicar até 1 jan. Depois disso, usar só como «desejos para 2027» sem o áudio da trend."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Trend do TikTok: a pessoa aparece com o texto «what's your wish for 2027?» e, na batida, corta para o desejo (normalmente dinheiro ou luxo).",
+     "sinal": "Virlo, 28 dez: \"fresh\", visto pela primeira vez a 21 dez, 214 criadores e 16,9 milhões de visualizações em 7 dias. Já a perder força: 94 criadores a 23 dez, 1 a 27 dez, 0 a 28 dez. Gravar já e publicar até ao Ano Novo. Vídeo de referência: 160,4 mil gostos e 956 comentários.",
+     "comoAdaptar": "Em vez de dinheiro, o desejo é de casa: a primeira casa, vender pelo valor certo, um quarto a mais. Cada desejo entra na batida."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@darkchocolate974",
+      "url": "https://www.tiktok.com/@darkchocolate974/video/7722048941889441042",
+      "legenda": "\"what's your wish for 2027?\"",
+      "metrica": "160,4 mil gostos (28 dez)",
+      "data": "22 dez 2026"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "TikTok, @darkchocolate974, 22 dez 2026",
+      "url": "https://www.tiktok.com/@darkchocolate974/video/7722048941889441042"
+     },
+     {
+      "nome": "Virlo, What's your wish for 2027?",
+      "url": "https://virlo.ai/trends/whats-your-wish-for-2027"
+     },
+     {
+      "nome": "Metodologia de Scripting NPMedia 5.0",
+      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
+     }
+    ]
    }
   ],
   "ganchosVisuais": [
@@ -2760,6 +2985,26 @@
     "como": "Um carimbo («ISENTO», «APROVADO») aparece no ecrã e começa a tremer, ganhando um ponto de interrogação.",
     "adaptar": "Regras que ainda não estão certas, como a isenção de mais-valias no Tribunal Constitucional.",
     "origem": "Ideia de edição para notícias com dúvida (BR2 desta semana)."
+   },
+   {
+    "nome": "Lista que se marca",
+    "como": "Cada número dito em voz alta aparece no ecrã como uma linha de lista que recebe um visto na hora. A última linha fica a cinzento até ao fim.",
+    "adaptar": "Balanço do ano do consultor ou checklist para vender casa: o visto marca cada passo.",
+    "origem": "TikTok, @sarabarbosasoeiro, 18 dez (\"O meu 2026 em números\").",
+    "exemplo": {
+     "url": "https://www.tiktok.com/@sarabarbosasoeiro/video/7720705988831087905",
+     "label": "TikTok"
+    }
+   },
+   {
+    "nome": "Palavra que brilha",
+    "como": "Uma palavra irónica (ex.: «Aparentemente») aparece grande e a brilhar no ecrã cada vez que é dita, sempre com o mesmo som.",
+    "adaptar": "Desmontar mitos de casas com humor: a palavra volta no fim como remate.",
+    "origem": "TikTok, @diogoroque.consultor, 19 dez.",
+    "exemplo": {
+     "url": "https://www.tiktok.com/@diogoroque.consultor/video/7721091789985238305",
+     "label": "TikTok"
+    }
    }
   ]
  },
