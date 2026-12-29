@@ -996,32 +996,33 @@
     "subtema": null,
     "regiao": "nacional",
     "forcaSinal": "forte",
-    "nome": "O riso que dá quando a casa vende em [Região]",
+    "nome": "3 coisas que fazem vender a casa mais depressa em [Região]",
     "tendencia": "Trend \"Orochimaru evil laugh meme\": riso maléfico agudo com filtro de queixo largo, para uma pequena vitória marota",
     "porqueFunciona": "Humor rápido com um áudio que está a subir esta semana. As situações são verdadeiras para quem vende casa e mostram o consultor com graça, sem perder o critério.",
-    "ideia": "Três momentos do dia a dia do consultor com o riso maléfico que está nas redes. É curto, engraçado e mostra quem vê os bastidores de uma venda, sem dizer nada de mal de ninguém.",
+    "ideia": "O riso maléfico que está em todo o lado serve de gancho para três dicas reais de quem vende: preço, fotografias e visitas. Quem vê ri-se e leva uma lista para aplicar na sua casa.",
     "exemploCopy": [
-     "(Plano fechado do Consultor, sério. O texto aparece no ecrã; na batida, entra o riso do trend com o filtro.)",
-     "→ (Texto) «Quando o proprietário aceita o preço certo… e a casa vende na primeira semana em [Região].» (Riso.)",
-     "→ (Texto) «Quando o comprador diz \"vou pensar\" e já tenho mais duas visitas marcadas.» (Riso.)",
-     "→ (Texto) «Quando o vizinho diz que vendeu mais caro… e eu sei o valor da escritura.» (Riso.)"
+     "(Plano fechado do consultor, sério, em [Região]. O texto aparece no ecrã; a cada ponto entra o riso maléfico do trend, com o filtro.)",
+     "Consultor: Vai vender casa em [Região]? Estas três coisas ajudam-na a vender mais depressa. (Riso.)",
+     "→ (Texto) «Preço certo desde o primeiro dia.» Consultor: Quem começa alto acaba a baixar. (Riso.)",
+     "→ (Texto) «Fotografias de dia, com a luz toda acesa.» Consultor: É com elas que decidem se vão ver. (Riso.)"
     ],
     "adicionadoEm": "2026-12-28",
     "copy": {
-     "titulo": "O riso que dá quando a casa vende em [Região]",
+     "titulo": "3 coisas que fazem vender a casa mais depressa em [Região]",
      "subtitulo": null,
      "corpo": [
-      "(Plano fechado do Consultor, sério. O texto aparece no ecrã; na batida, entra o riso do trend com o filtro.)",
-      "→ (Texto) «Quando o proprietário aceita o preço certo… e a casa vende na primeira semana em [Região].» (Riso.)",
-      "→ (Texto) «Quando o comprador diz \"vou pensar\" e já tenho mais duas visitas marcadas.» (Riso.)",
-      "→ (Texto) «Quando o vizinho diz que vendeu mais caro… e eu sei o valor da escritura.» (Riso.)",
-      "Colega: (entra no plano, com ar de reprovação) Isso não se faz.",
-      "Consultor: (volta a ficar sério, para a câmara) Qual destas já lhe aconteceu? Diga-me nos comentários."
+      "(Plano fechado do consultor, sério, em [Região]. O texto aparece no ecrã; a cada ponto entra o riso maléfico do trend, com o filtro.)",
+      "Consultor: Vai vender casa em [Região]? Estas três coisas ajudam-na a vender mais depressa. (Riso.)",
+      "→ (Texto) «Preço certo desde o primeiro dia.» Consultor: Quem começa alto acaba a baixar. (Riso.)",
+      "→ (Texto) «Fotografias de dia, com a luz toda acesa.» Consultor: É com elas que decidem se vão ver. (Riso.)",
+      "→ (Texto) «Visitas marcadas no mesmo dia.» Consultor: O comprador vê que há mais interessados. (Riso.)",
+      "Colega: (Entra no plano, com ar de reprovação.) Isso é jogar sujo.",
+      "Consultor: (Volta a ficar sério, para a câmara.) É só método. Qual destas já fez? Diga-me nos comentários."
      ],
-     "textoCompleto": "O riso que dá quando a casa vende em [Região]\n\n(Plano fechado do Consultor, sério. O texto aparece no ecrã; na batida, entra o riso do trend com o filtro.)\n\n→ (Texto) «Quando o proprietário aceita o preço certo… e a casa vende na primeira semana em [Região].» (Riso.)\n\n→ (Texto) «Quando o comprador diz \"vou pensar\" e já tenho mais duas visitas marcadas.» (Riso.)\n\n→ (Texto) «Quando o vizinho diz que vendeu mais caro… e eu sei o valor da escritura.» (Riso.)\n\nColega: (entra no plano, com ar de reprovação) Isso não se faz.\n\nConsultor: (volta a ficar sério, para a câmara) Qual destas já lhe aconteceu? Diga-me nos comentários.",
+     "textoCompleto": "3 coisas que fazem vender a casa mais depressa em [Região]\n\n(Plano fechado do consultor, sério, em [Região]. O texto aparece no ecrã; a cada ponto entra o riso maléfico do trend, com o filtro.)\n\nConsultor: Vai vender casa em [Região]? Estas três coisas ajudam-na a vender mais depressa. (Riso.)\n\n→ (Texto) «Preço certo desde o primeiro dia.» Consultor: Quem começa alto acaba a baixar. (Riso.)\n\n→ (Texto) «Fotografias de dia, com a luz toda acesa.» Consultor: É com elas que decidem se vão ver. (Riso.)\n\n→ (Texto) «Visitas marcadas no mesmo dia.» Consultor: O comprador vê que há mais interessados. (Riso.)\n\nColega: (Entra no plano, com ar de reprovação.) Isso é jogar sujo.\n\nConsultor: (Volta a ficar sério, para a câmara.) É só método. Qual destas já fez? Diga-me nos comentários.",
      "ctaAlternativo": null,
      "titulosAlternativos": null,
-     "palavras": 66,
+     "palavras": 81,
      "limitePalavras": 125
     },
     "gravacao": {
@@ -1071,32 +1072,33 @@
     "subtema": null,
     "regiao": "nacional",
     "forcaSinal": "forte",
-    "nome": "Sol, lua, bons momentos: um dia numa casa de [Região]",
+    "nome": "Vai mudar-se para [Região]? 4 sítios para conhecer",
     "tendencia": "Trend \"Sunshine Moonlight Good Times Boogie\": slideshow na batida, uma palavra por imagem",
     "porqueFunciona": "Formato muito simples (fotos ou planos curtos) que mostra a região pelos olhos do consultor. Branding de proximidade, fácil de fazer numa sessão.",
-    "ideia": "Quatro momentos da região, cada um numa batida da música, com as recomendações do consultor. Quem vê conhece o consultor como alguém da terra, e o final engraçado fica na memória.",
+    "ideia": "Para quem está a pensar mudar-se: quatro sítios da região mostrados na batida de uma trend. Dá valor real a quem procura casa e mostra que o consultor conhece a terra.",
     "exemploCopy": [
-     "(Quatro planos na batida, com a palavra no ecrã. O Consultor fala por cima, em voz off.)",
-     "→ «Sol»: (plano do Consultor numa esplanada de [Região]) Consultor: O meu café da manhã em [local].",
-     "→ «Lua»: (plano de uma rua iluminada à noite) Consultor: O passeio da noite em [local].",
-     "→ «Bons momentos»: (plano do Colega a brindar) Colega: Jantar no [restaurante]."
+     "(Quatro planos na batida, com a palavra no ecrã. O consultor fala por cima, em voz off.)",
+     "Consultor: Vai mudar-se para [Região]? Quatro sítios que tem de conhecer.",
+     "→ «Sol»: (esplanada de [Região]) Consultor: O melhor café da manhã: [local].",
+     "→ «Lua»: (rua iluminada à noite) Consultor: O passeio da noite: [local]."
     ],
     "adicionadoEm": "2026-12-28",
     "copy": {
-     "titulo": "Sol, lua, bons momentos: um dia numa casa de [Região]",
+     "titulo": "Vai mudar-se para [Região]? 4 sítios para conhecer",
      "subtitulo": null,
      "corpo": [
-      "(Quatro planos na batida, com a palavra no ecrã. O Consultor fala por cima, em voz off.)",
-      "→ «Sol»: (plano do Consultor numa esplanada de [Região]) Consultor: O meu café da manhã em [local].",
-      "→ «Lua»: (plano de uma rua iluminada à noite) Consultor: O passeio da noite em [local].",
-      "→ «Bons momentos»: (plano do Colega a brindar) Colega: Jantar no [restaurante].",
-      "→ «Festa»: (os dois a fazer um passo de dança desajeitado) Consultor: Vender casa em [Região]. (O Colega para e olha para a câmara.)",
+      "(Quatro planos na batida, com a palavra no ecrã. O consultor fala por cima, em voz off.)",
+      "Consultor: Vai mudar-se para [Região]? Quatro sítios que tem de conhecer.",
+      "→ «Sol»: (esplanada de [Região]) Consultor: O melhor café da manhã: [local].",
+      "→ «Lua»: (rua iluminada à noite) Consultor: O passeio da noite: [local].",
+      "→ «Bons momentos»: (o colega a brindar) Colega: O jantar que não falha: [restaurante].",
+      "→ «Festa»: (os dois a fazer um passo de dança desajeitado) Consultor: E para tratar da casa, estou cá. (O colega para e olha para a câmara.)",
       "Consultor: Qual é o seu sítio preferido em [Região]? Diga-me nos comentários."
      ],
-     "textoCompleto": "Sol, lua, bons momentos: um dia numa casa de [Região]\n\n(Quatro planos na batida, com a palavra no ecrã. O Consultor fala por cima, em voz off.)\n\n→ «Sol»: (plano do Consultor numa esplanada de [Região]) Consultor: O meu café da manhã em [local].\n\n→ «Lua»: (plano de uma rua iluminada à noite) Consultor: O passeio da noite em [local].\n\n→ «Bons momentos»: (plano do Colega a brindar) Colega: Jantar no [restaurante].\n\n→ «Festa»: (os dois a fazer um passo de dança desajeitado) Consultor: Vender casa em [Região]. (O Colega para e olha para a câmara.)\n\nConsultor: Qual é o seu sítio preferido em [Região]? Diga-me nos comentários.",
+     "textoCompleto": "Vai mudar-se para [Região]? 4 sítios para conhecer\n\n(Quatro planos na batida, com a palavra no ecrã. O consultor fala por cima, em voz off.)\n\nConsultor: Vai mudar-se para [Região]? Quatro sítios que tem de conhecer.\n\n→ «Sol»: (esplanada de [Região]) Consultor: O melhor café da manhã: [local].\n\n→ «Lua»: (rua iluminada à noite) Consultor: O passeio da noite: [local].\n\n→ «Bons momentos»: (o colega a brindar) Colega: O jantar que não falha: [restaurante].\n\n→ «Festa»: (os dois a fazer um passo de dança desajeitado) Consultor: E para tratar da casa, estou cá. (O colega para e olha para a câmara.)\n\nConsultor: Qual é o seu sítio preferido em [Região]? Diga-me nos comentários.",
      "ctaAlternativo": null,
      "titulosAlternativos": null,
-     "palavras": 50,
+     "palavras": 62,
      "limitePalavras": 125
     },
     "gravacao": {
