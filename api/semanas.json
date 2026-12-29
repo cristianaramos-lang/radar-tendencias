@@ -4,7 +4,7 @@
   "inicio": "2026-12-28",
   "fim": "2027-01-03",
   "titulo": "28 dez 2026 a 3 jan 2027",
-  "atualizadoEm": "2026-12-28",
+  "atualizadoEm": "2026-12-29",
   "itens": [
    {
     "id": "GA1",
@@ -2703,6 +2703,245 @@
       "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
      }
     ]
+   },
+   {
+    "id": "BR6",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "novo",
+    "nome": "Herdou casa sem acordo? A 1 de janeiro isto muda",
+    "tendencia": "Heranças indivisas: um só herdeiro passa a poder pedir a venda em tribunal a partir de 1 de janeiro de 2027",
+    "porqueFunciona": "A lei entra em vigor na semana do Ano Novo, quando as famílias acabaram de se juntar. O consultor explica sem juridiquês e mostra que o acordo continua a ser a melhor saída.",
+    "ideia": "Uma lei nova entra em vigor a 1 de janeiro e mexe com milhares de casas herdadas paradas. O consultor explica em linguagem simples, com humor, e fica como a pessoa a quem se liga quando a família quer vender.",
+    "exemploCopy": [
+     "(O Colega entra com uma pasta cheia de papéis e pousa-a na mesa com estrondo.)",
+     "Colega: A casa da minha avó em [Região]. Somos quatro herdeiros e ninguém se entende.",
+     "Consultor: Então ouve isto. Sou [Nome], consultor em [Região]. A partir de 1 de janeiro, um só herdeiro pode pedir ao tribunal que a casa seja vendida. (No ecrã: «1 DE JANEIRO» a crescer com os dedos.)",
+     "Colega: (aparte para a câmara) Os meus primos vão adorar."
+    ],
+    "adicionadoEm": "2026-12-29",
+    "copy": {
+     "titulo": "Herdou casa sem acordo? A 1 de janeiro isto muda",
+     "subtitulo": null,
+     "corpo": [
+      "(O Colega entra com uma pasta cheia de papéis e pousa-a na mesa com estrondo.)",
+      "Colega: A casa da minha avó em [Região]. Somos quatro herdeiros e ninguém se entende.",
+      "Consultor: Então ouve isto. Sou [Nome], consultor em [Região]. A partir de 1 de janeiro, um só herdeiro pode pedir ao tribunal que a casa seja vendida. (No ecrã: «1 DE JANEIRO» a crescer com os dedos.)",
+      "Colega: (aparte para a câmara) Os meus primos vão adorar.",
+      "Consultor: Vamos por partes. → Sem inventário, tem de esperar dois anos depois da abertura da herança.",
+      "→ A casa de morada de família do viúvo fica protegida.",
+      "→ O preço vem de avaliações independentes. Se duas avaliações forem muito diferentes, faz-se uma terceira.",
+      "Consultor: Agora o lado menos bonito: tribunal é tempo e desgaste. Um acordo entre a família vende melhor.",
+      "Colega: (fecha a pasta) Vou ligar à prima.",
+      "Consultor: Tem uma casa de herança parada? Diga-me nos comentários."
+     ],
+     "textoCompleto": "Herdou casa sem acordo? A 1 de janeiro isto muda\n\n(O Colega entra com uma pasta cheia de papéis e pousa-a na mesa com estrondo.)\n\nColega: A casa da minha avó em [Região]. Somos quatro herdeiros e ninguém se entende.\n\nConsultor: Então ouve isto. Sou [Nome], consultor em [Região]. A partir de 1 de janeiro, um só herdeiro pode pedir ao tribunal que a casa seja vendida. (No ecrã: «1 DE JANEIRO» a crescer com os dedos.)\n\nColega: (aparte para a câmara) Os meus primos vão adorar.\n\nConsultor: Vamos por partes. → Sem inventário, tem de esperar dois anos depois da abertura da herança.\n\n→ A casa de morada de família do viúvo fica protegida.\n\n→ O preço vem de avaliações independentes. Se duas avaliações forem muito diferentes, faz-se uma terceira.\n\nConsultor: Agora o lado menos bonito: tribunal é tempo e desgaste. Um acordo entre a família vende melhor.\n\nColega: (fecha a pasta) Vou ligar à prima.\n\nConsultor: Tem uma casa de herança parada? Diga-me nos comentários.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": null,
+     "palavras": 125,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": null,
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Atenção: W44 GA5/BR9 e W50 GA3 já falaram de heranças. A novidade é a entrada em vigor a 1 de janeiro e as regras da avaliação.",
+      "Confirmar no diploma publicado (o ComparaJá cita o Decreto-Lei n.º 233/2026, de 18 de dezembro) antes de gravar.",
+      "Regra da avaliação (terceira avaliação se a diferença passar 20%) lida no ECO."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Notícias e vídeos de consultores explicam o novo processo judicial que permite vender a casa de uma herança sem acordo de todos os herdeiros.",
+     "sinal": "TikTok, @rodrigocpardal, 23 dez (há 6 dias a 29 dez): 156 comentários, gostos n/d; cita o Público. ECO e ComparaJá explicam as regras.",
+     "comoAdaptar": "Conversa entre consultor e colega herdeiro, com a data a aparecer no ecrã e o lado sensível: o tribunal não é o melhor caminho."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@rodrigocpardal",
+      "url": "https://www.tiktok.com/@rodrigocpardal/video/7722195540091424033",
+      "legenda": "Herdaste uma casa e não há acordo para vender? A lei muda a 1 de janeiro.",
+      "metrica": "156 comentários, gostos n/d (29 dez)",
+      "data": "23 dez 2026"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "TikTok, @rodrigocpardal, 23 dez 2026",
+      "url": "https://www.tiktok.com/@rodrigocpardal/video/7722195540091424033"
+     },
+     {
+      "nome": "ECO, Heranças indivisas: quem vai poder forçar a venda",
+      "url": "https://eco.sapo.pt/descodificador/herancas-indivisas-quem-vai-poder-forcar-a-venda-de-imoveis-e-quais-os-limites/"
+     },
+     {
+      "nome": "ComparaJá, Herdeiros podem forçar venda de imóveis indivisos",
+      "url": "https://www.comparaja.pt/credito-habitacao/noticias/herdeiros-forcar-venda-imoveis-indivisos-janeiro-2027"
+     },
+     {
+      "nome": "Metodologia de Scripting NPMedia 5.0",
+      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
+     }
+    ]
+   },
+   {
+    "id": "BR7",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "medio",
+    "nome": "Esta casa existe mesmo? Anúncios feitos com IA",
+    "tendencia": "Anúncios imobiliários com imagens geradas por inteligência artificial",
+    "porqueFunciona": "A IA nos anúncios está a gerar desconfiança. O consultor que defende fotografias verdadeiras ganha confiança de quem compra e de quem vende, e a dinâmica das placas dá um vídeo leve.",
+    "ideia": "Há anúncios com casas que não existem, feitas com inteligência artificial. O consultor ensina três sinais para não cair, com placas e humor, e mostra que trabalha com fotografias verdadeiras.",
+    "exemploCopy": [
+     "(Os dois lado a lado. O Colega mostra o telemóvel à câmara com uma casa de sonho.)",
+     "Colega: Olha esta moradia em [Região]. Piscina, vista para o mar, tudo novo.",
+     "Consultor: (pega numa placa «IA») Essa casa não existe. Sou [Nome], consultor em [Região], e já há anúncios com imagens feitas por inteligência artificial.",
+     "Colega: (aparte para a câmara) E eu já tinha escolhido o quarto."
+    ],
+    "adicionadoEm": "2026-12-29",
+    "copy": {
+     "titulo": "Esta casa existe mesmo? Anúncios feitos com IA",
+     "subtitulo": null,
+     "corpo": [
+      "(Os dois lado a lado. O Colega mostra o telemóvel à câmara com uma casa de sonho.)",
+      "Colega: Olha esta moradia em [Região]. Piscina, vista para o mar, tudo novo.",
+      "Consultor: (pega numa placa «IA») Essa casa não existe. Sou [Nome], consultor em [Região], e já há anúncios com imagens feitas por inteligência artificial.",
+      "Colega: (aparte para a câmara) E eu já tinha escolhido o quarto.",
+      "Consultor: Três sinais para confirmar. → Céu perfeito, luz igual em todas as divisões e nenhum fio, tomada ou objeto à vista.",
+      "→ Nenhuma fotografia da rua ou da fachada real.",
+      "→ Preço muito acima das casas vizinhas.",
+      "Consultor: Quem vende também perde: o comprador chega à visita e sente-se enganado. As fotografias têm de ser verdadeiras.",
+      "Consultor: Já viu algum anúncio assim? Diga-me nos comentários."
+     ],
+     "textoCompleto": "Esta casa existe mesmo? Anúncios feitos com IA\n\n(Os dois lado a lado. O Colega mostra o telemóvel à câmara com uma casa de sonho.)\n\nColega: Olha esta moradia em [Região]. Piscina, vista para o mar, tudo novo.\n\nConsultor: (pega numa placa «IA») Essa casa não existe. Sou [Nome], consultor em [Região], e já há anúncios com imagens feitas por inteligência artificial.\n\nColega: (aparte para a câmara) E eu já tinha escolhido o quarto.\n\nConsultor: Três sinais para confirmar. → Céu perfeito, luz igual em todas as divisões e nenhum fio, tomada ou objeto à vista.\n\n→ Nenhuma fotografia da rua ou da fachada real.\n\n→ Preço muito acima das casas vizinhas.\n\nConsultor: Quem vende também perde: o comprador chega à visita e sente-se enganado. As fotografias têm de ser verdadeiras.\n\nConsultor: Já viu algum anúncio assim? Diga-me nos comentários.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": null,
+     "palavras": 106,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": null,
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Não dizer que é ilegal: a fonte não o afirma. Falar só de confiança e de confirmar.",
+      "Placas REAL / IA; a imagem do telemóvel pode ser uma imagem de exemplo gerada pela equipa e assinalada no ecrã como «exemplo»."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Vídeos denunciam anúncios que mostram projetos ou casas que não existem, feitos com imagens de IA, com preços muito acima do mercado.",
+     "sinal": "TikTok, @joaointech, 24 dez (há 5 dias a 29 dez): 654 gostos, 9 comentários, 31 guardados. Fala de um terreno anunciado com imagem de hotel de luxo feita com o ChatGPT.",
+     "comoAdaptar": "Lado a lado com placas REAL e IA: o colega mostra imagens no telemóvel e o consultor ensina a reconhecer o truque e a confirmar."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@joaointech",
+      "url": "https://www.tiktok.com/@joaointech/video/7722484235734404391",
+      "legenda": "A especulação imobiliária chegou a um novo nível. Já nem é preciso construir um hotel de luxo para o mostrar num anúncio. Basta um terreno e o ChatGPT.",
+      "metrica": "654 gostos, 9 comentários, 31 guardados (29 dez)",
+      "data": "24 dez 2026"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "TikTok, @joaointech, 24 dez 2026",
+      "url": "https://www.tiktok.com/@joaointech/video/7722484235734404391"
+     },
+     {
+      "nome": "Metodologia de Scripting NPMedia 5.0",
+      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
+     }
+    ]
+   },
+   {
+    "id": "BD5",
+    "categoria": "branding",
+    "tipo": "dinamica",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "medio",
+    "nome": "12 passas, 12 segundos: desejos para a casa em [Região]",
+    "tendencia": "\"12 passas, 12 desejos\": vídeos de contagem decrescente com um desejo por passa antes da meia-noite",
+    "porqueFunciona": "É a tradição da semana e toda a gente a conhece. Em 12 segundos o consultor deixa conselhos úteis disfarçados de desejos e o público ri-se do ritmo.",
+    "ideia": "O consultor come as 12 passas contra o relógio e diz um desejo para a casa por cada uma. É a tradição da semana, rápida de gravar, e cada desejo é um conselho útil para quem vende.",
+    "exemploCopy": [
+     "(Taça com 12 passas na mesa. No ecrã, relógio em contagem decrescente de 12 segundos.)",
+     "Videógrafo: [Nome], 12 passas, 12 desejos para quem tem casa em [Região]. Já!",
+     "→ Consultor: (come uma passa) Que a avaliação seja realista.",
+     "→ (outra passa) Certificado energético em dia."
+    ],
+    "adicionadoEm": "2026-12-29",
+    "copy": {
+     "titulo": "12 passas, 12 segundos: desejos para a casa em [Região]",
+     "subtitulo": null,
+     "corpo": [
+      "(Taça com 12 passas na mesa. No ecrã, relógio em contagem decrescente de 12 segundos.)",
+      "Videógrafo: [Nome], 12 passas, 12 desejos para quem tem casa em [Região]. Já!",
+      "→ Consultor: (come uma passa) Que a avaliação seja realista.",
+      "→ (outra passa) Certificado energético em dia.",
+      "→ (outra) Humidade resolvida antes das fotografias.",
+      "→ (outra) Que a primeira proposta seja boa.",
+      "→ (outra) Escrituras sem papéis em falta.",
+      "(Freeze frame a preto e branco quando se engasga na sétima passa. Volta a cores.)",
+      "Consultor: (de boca cheia) O resto fica para os comentários. Qual é o seu desejo para a casa?"
+     ],
+     "textoCompleto": "12 passas, 12 segundos: desejos para a casa em [Região]\n\n(Taça com 12 passas na mesa. No ecrã, relógio em contagem decrescente de 12 segundos.)\n\nVideógrafo: [Nome], 12 passas, 12 desejos para quem tem casa em [Região]. Já!\n\n→ Consultor: (come uma passa) Que a avaliação seja realista.\n\n→ (outra passa) Certificado energético em dia.\n\n→ (outra) Humidade resolvida antes das fotografias.\n\n→ (outra) Que a primeira proposta seja boa.\n\n→ (outra) Escrituras sem papéis em falta.\n\n(Freeze frame a preto e branco quando se engasga na sétima passa. Volta a cores.)\n\nConsultor: (de boca cheia) O resto fica para os comentários. Qual é o seu desejo para a casa?",
+     "ctaAlternativo": null,
+     "titulosAlternativos": null,
+     "palavras": 62,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": null,
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Atenção: W50 BR6 «Um desejo para 2027» é próximo. A novidade é o formato contra o relógio, com as 12 passas.",
+      "Gravar antes de 31 dez; publicar até 1 de janeiro."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Na semana da passagem de ano, multiplicam-se vídeos com as 12 passas: um desejo por passa, com relógio em contagem decrescente.",
+     "sinal": "TikTok, pesquisa «12 passas desejos 2027» (29 dez): vários vídeos publicados nas últimas horas em português e espanhol; @memorias.portuguesas, 27 dez, «Doze segundos para doze desejos», gostos n/d.",
+     "comoAdaptar": "O videógrafo põe um relógio de 12 segundos e o consultor tem de dizer um desejo para a casa por cada passa que come. Erros e engasgos fazem parte."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@memorias.portuguesas",
+      "url": "https://www.tiktok.com/@memorias.portuguesas/video/7723732970334424359",
+      "legenda": "As 12 passas. Boas entradas para todos!",
+      "metrica": "n/d (29 dez)",
+      "data": "27 dez 2026"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "TikTok, @memorias.portuguesas, 27 dez 2026",
+      "url": "https://www.tiktok.com/@memorias.portuguesas/video/7723732970334424359"
+     },
+     {
+      "nome": "TikTok, pesquisa «12 passas desejos 2027»",
+      "url": "https://www.tiktok.com/search/video?q=12%20passas%20desejos%202027"
+     },
+     {
+      "nome": "Metodologia de Scripting NPMedia 5.0",
+      "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
+     }
+    ]
    }
   ],
   "ganchosVisuais": [
@@ -2744,6 +2983,16 @@
     "exemplo": {
      "url": "https://www.instagram.com/p/DhccsV5B0rx/",
      "label": "Instagram"
+    }
+   },
+   {
+    "nome": "Doze segundos, doze desejos",
+    "como": "Relógio em contagem decrescente no ecrã enquanto a pessoa come uma passa por cada desejo, a correr contra o tempo.",
+    "adaptar": "Desejos ou conselhos rápidos para quem tem casa; o engasgo vira freeze frame a preto e branco.",
+    "origem": "Vídeos «12 passas, 12 desejos» no TikTok (pesquisa de 29 dez 2026).",
+    "exemplo": {
+     "url": "https://www.tiktok.com/@memorias.portuguesas/video/7723732970334424359",
+     "label": "TikTok"
     }
    }
   ]
