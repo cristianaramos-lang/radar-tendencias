@@ -425,7 +425,7 @@ function card(d,i,k,tot){
   inner+='<span class="mchip">'+chip+'</span>'+(play?'<span class="mplay">'+PLAY+'</span>':'')+'<p class="mhook">'+esc(d.nome||d.tendencia)+'</p>';
   if(m.url) h+='<a class="media'+(th?' has':'')+'" href="'+esc(m.url)+'" target="_blank" rel="noopener" aria-label="Abrir '+(play?'o vídeo':'a fonte')+'">'+inner+'</a>';
   else h+='<div class="media'+(th?' has':'')+'">'+inner+'</div>';
-  var exl=(d.exemplo&&d.exemplo.length?d.exemplo:(d.script.corpo||[]).slice(0,4)).map(function(l){return '<span class="exl'+(/^\s*\(/.test(l)?' dir':'')+'">'+esc(l)+'</span>'}).join('');
+  var exl=(d.script.corpo||[]).map(function(l){return '<span class="exl'+(/^\s*\(/.test(l)?' dir':'')+'">'+esc(l)+'</span>'}).join('');
   h+='<div class="cap"><div class="line"><span class="lb">A ideia</span><p>'+esc(d.ideia||frase(d))+'</p></div><div class="line ex"><span class="lb">Exemplo de copy</span><p>'+exl+'</p></div></div>';
   h+='<div class="acts"><button class="btn" data-copy="'+d.code+'">Copiar script</button><button class="btn ghost" data-more="'+d.code+'" aria-expanded="false">Ver script completo</button></div>';
   return h+maisHTML(d)+'</article>';
