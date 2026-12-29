@@ -387,7 +387,7 @@ function maisHTML(d){
   if(s.notas&&s.notas.length){h+='<ul class="notas">';s.notas.forEach(function(n){h+='<li>'+md(n)+'</li>'});h+='</ul>'}
   if(s.fontes) h+='<p class="small"><strong>Fontes do script:</strong> '+md(s.fontes)+'</p>';
   h+='</div><div><p class="lbl">Contexto da tendência</p><p class="txt">'+esc(d.desc)+'</p><p class="sinal">'+esc(d.sinal)+'</p>';
-  h+='<p class="lbl">Como adaptar</p><p class="txt" style="margin-bottom:14px">'+esc(d.adaptar)+'</p><p class="lbl">Vídeos de referência</p>';
+  h+='<p class="lbl">Vídeos de referência</p>';
   if(d.videos.length){h+='<div class="tiles">'+d.videos.map(tile).join('')+'</div>'}
   else{h+='<div class="nov">Sem vídeo de referência esta semana. É um tema de notícia ou uma ideia original: consulta as fontes.</div>'}
   if(d.fontes.length){h+='<div class="src">'+d.fontes.map(function(f){return '<a href="'+esc(f[1])+'" target="_blank" rel="noopener">'+esc(f[0])+'</a>'}).join('')+'</div>'}
