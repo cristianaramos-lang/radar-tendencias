@@ -4,7 +4,7 @@
   "inicio": "2026-12-28",
   "fim": "2027-01-03",
   "titulo": "28 dez 2026 a 3 jan 2027",
-  "atualizadoEm": "2026-12-29",
+  "atualizadoEm": "2026-12-30",
   "itens": [
    {
     "id": "GA1",
@@ -2944,6 +2944,146 @@
       "url": "https://docs.google.com/document/d/1wnQIquUpaaZIRpbT2a0oxXniv15abyCBHwQZ-eQiSnk"
      }
     ]
+   },
+   {
+    "id": "BR8",
+    "categoria": "branding",
+    "tipo": "branding-extenso",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "forte",
+    "nome": "Como comprar casa 101: 3 papéis antes da proposta",
+    "tendencia": "«Como ser adulto 101»: vídeos curtos que explicam, em linguagem simples, uma regra da vida adulta (impostos, apoios, casa)",
+    "porqueFunciona": "A série portuguesa passa os 6 mil gostos por episódio porque explica a vida adulta sem jargão. O consultor entrega uma checklist concreta e fica como a pessoa que explica as coisas a quem vai comprar a primeira casa.",
+    "ideia": "O consultor faz uma mini-aula de 40 segundos, como as séries «Como ser adulto 101» que estão a ter milhares de gostos: três papéis a pedir antes de fazer proposta numa casa. Quem vai comprar guarda o vídeo e lembra-se de quem o ensinou.",
+    "exemploCopy": null,
+    "adicionadoEm": "2026-12-30",
+    "copy": {
+     "titulo": "Como comprar casa 101: 3 papéis antes da proposta",
+     "subtitulo": null,
+     "corpo": [
+      "(Consultor e Colega sentados à mesa. No ecrã, um caderno com «Como comprar casa 101» escrito à mão.)",
+      "Consultor: Vai comprar casa em [Região] em 2027? Antes de fazer proposta, há três papéis que tem de ver. Sou [Nome], consultor imobiliário em [Região].",
+      "Colega: (aparte para a câmara) Isto é o que ninguém nos ensinou na escola.",
+      "Consultor: Vamos por partes. (Bate na mesa com o primeiro papel.) Um: a certidão permanente do registo predial. Diz quem é o dono e se a casa tem hipotecas ou penhoras.",
+      "Colega: E se tiver?",
+      "Consultor: Fica a saber antes de assinar, não depois. (Segundo papel.) Dois: a caderneta predial. Confirme a área e a tipologia que lá estão.",
+      "(Freeze frame a preto e branco na cara do Colega, que conta pelos dedos as divisões da casa. Volta a cores.)",
+      "Consultor: (Terceiro papel.) Três: o certificado energético. Diz quanto a casa gasta e é obrigatório para vender.",
+      "Colega: Só três?",
+      "Consultor: Para começar, sim. Qual é o papel que mais o assusta? Diga-me nos comentários."
+     ],
+     "textoCompleto": "Como comprar casa 101: 3 papéis antes da proposta\n\n(Consultor e Colega sentados à mesa. No ecrã, um caderno com «Como comprar casa 101» escrito à mão.)\n\nConsultor: Vai comprar casa em [Região] em 2027? Antes de fazer proposta, há três papéis que tem de ver. Sou [Nome], consultor imobiliário em [Região].\n\nColega: (aparte para a câmara) Isto é o que ninguém nos ensinou na escola.\n\nConsultor: Vamos por partes. (Bate na mesa com o primeiro papel.) Um: a certidão permanente do registo predial. Diz quem é o dono e se a casa tem hipotecas ou penhoras.\n\nColega: E se tiver?\n\nConsultor: Fica a saber antes de assinar, não depois. (Segundo papel.) Dois: a caderneta predial. Confirme a área e a tipologia que lá estão.\n\n(Freeze frame a preto e branco na cara do Colega, que conta pelos dedos as divisões da casa. Volta a cores.)\n\nConsultor: (Terceiro papel.) Três: o certificado energético. Diz quanto a casa gasta e é obrigatório para vender.\n\nColega: Só três?\n\nConsultor: Para começar, sim. Qual é o papel que mais o assusta? Diga-me nos comentários.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "Como vender casa 101: 3 papéis que o comprador lhe vai pedir",
+     "palavras": 119,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": null,
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Novo formato em série: pode repetir-se com outras regras práticas (uma por vídeo), sempre gravadas na mesma sessão.",
+      "Confirmar com o consultor a linguagem dos documentos; não acrescentar prazos nem custos sem fonte."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Série portuguesa de vídeos curtos em que uma criadora explica, como numa aula, uma coisa da vida adulta que ninguém ensinou: Porta 65, IMT Jovem, o Orçamento do Estado.",
+     "sinal": "TikTok, pesquisa «como ser adulto 101» (30 dez): @marianaoribeiro com 6130 gostos no episódio sobre o Orçamento do Estado 2027 (18 dez), 38,3 mil no do Porta 65 (13 jul) e 7488 no do IMT Jovem (20 jul). A série continua ativa.",
+     "comoAdaptar": "O consultor faz o seu episódio «Como comprar casa 101» com uma regra prática por vídeo. Este primeiro: os três documentos a ver antes de fazer uma proposta."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@marianaoribeiro",
+      "url": "https://www.tiktok.com/@marianaoribeiro/video/7720614217899986198",
+      "legenda": "Como ser adulta 101: as novidades e o que se mantém com o novo Orçamento do Estado para 2027",
+      "metrica": "6130 gostos (30 dez)",
+      "data": "18 dez 2026"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "TikTok, @marianaoribeiro, 18 dez 2026",
+      "url": "https://www.tiktok.com/@marianaoribeiro/video/7720614217899986198"
+     },
+     {
+      "nome": "TikTok, pesquisa «como ser adulto 101»",
+      "url": "https://www.tiktok.com/search/video?q=como%20ser%20adulto%20101"
+     }
+    ]
+   },
+   {
+    "id": "INT-BD3",
+    "categoria": "branding",
+    "tipo": "dinamica",
+    "tema": "imobiliario",
+    "subtema": null,
+    "regiao": "nacional",
+    "forcaSinal": "forte",
+    "nome": "2026 ou 2027: a sua casa já mudou de ano?",
+    "tendencia": "«2026 vs 2027»: vídeos de design de interiores que mostram lado a lado o detalhe que fica para trás e o que vem a seguir",
+    "porqueFunciona": "O formato está a circular lá fora em plena viragem do ano e é fácil de gravar. Cada linha é uma dica prática para quem vai vender, e a pergunta final puxa comentários sem esforço.",
+    "ideia": "Dois consultores lado a lado, um com a etiqueta 2026 e outro com 2027, mostram como se vendia uma casa e como se deve vender agora. É a trend de fim de ano dos decoradores, mas cada linha é uma dica útil para quem quer vender.",
+    "exemploCopy": null,
+    "adicionadoEm": "2026-12-30",
+    "copy": {
+     "titulo": "2026 ou 2027: a sua casa já mudou de ano?",
+     "subtitulo": null,
+     "corpo": [
+      "(Os dois lado a lado. Na edição, etiqueta «2026» por cima do Colega e «2027» por cima do Consultor. O videógrafo lê cada linha.)",
+      "Videógrafo: Vender casa em [Região]: 2026 ou 2027?",
+      "→ Colega: Fotografias tiradas com o telemóvel. Consultor: Fotografias com luz natural e a casa arrumada.",
+      "→ Colega: Anúncio sem planta. Consultor: Anúncio com planta, para o comprador imaginar a casa.",
+      "→ Colega: «Logo se vê o preço.» Consultor: Preço definido com a avaliação e as vendas da zona.",
+      "→ Colega: Papéis tratados na véspera da escritura. Consultor: Certificado energético e documentos prontos antes do anúncio.",
+      "(Freeze frame a preto e branco no Colega, de braços cruzados. Volta a cores quando o Consultor estala os dedos.)",
+      "Consultor: E na sua casa, ainda está em 2026 ou já passou para 2027? Diga-me nos comentários."
+     ],
+     "textoCompleto": "2026 ou 2027: a sua casa já mudou de ano?\n\n(Os dois lado a lado. Na edição, etiqueta «2026» por cima do Colega e «2027» por cima do Consultor. O videógrafo lê cada linha.)\n\nVideógrafo: Vender casa em [Região]: 2026 ou 2027?\n\n→ Colega: Fotografias tiradas com o telemóvel. Consultor: Fotografias com luz natural e a casa arrumada.\n\n→ Colega: Anúncio sem planta. Consultor: Anúncio com planta, para o comprador imaginar a casa.\n\n→ Colega: «Logo se vê o preço.» Consultor: Preço definido com a avaliação e as vendas da zona.\n\n→ Colega: Papéis tratados na véspera da escritura. Consultor: Certificado energético e documentos prontos antes do anúncio.\n\n(Freeze frame a preto e branco no Colega, de braços cruzados. Volta a cores quando o Consultor estala os dedos.)\n\nConsultor: E na sua casa, ainda está em 2026 ou já passou para 2027? Diga-me nos comentários.",
+     "ctaAlternativo": null,
+     "titulosAlternativos": "Comprar casa em [Região]: 2026 ou 2027?",
+     "palavras": 95,
+     "limitePalavras": 125
+    },
+    "gravacao": {
+     "cena": null,
+     "objetivo": null,
+     "formato": null,
+     "notas": [
+      "Respostas rápidas, 5 a 10 segundos cada.",
+      "Publicar até meados de janeiro, enquanto a viragem do ano ainda está fresca."
+     ]
+    },
+    "textoLegal": null,
+    "tendenciaDetalhe": {
+     "descricao": "Arquitetos e decoradores de vários países publicam comparações rápidas «2026 vs 2027»: um detalhe antigo e o novo, com o ano escrito na imagem.",
+     "sinal": "TikTok, pesquisa «casa 2026 vs 2027» (30 dez): @odmconstruction com 3692 gostos (12 dez); vários vídeos em inglês, espanhol e neerlandês publicados de novembro até esta semana, um deles há segundos. Tema de fim de ano: perde força depois das primeiras semanas de janeiro.",
+     "comoAdaptar": "Em vez de detalhes de decoração, o «antes e depois» é a forma de vender: o que se fazia em 2026 e o que o consultor recomenda para 2027. Dois consultores lado a lado, com etiquetas."
+    },
+    "videos": [
+     {
+      "plataforma": "TikTok",
+      "autor": "@odmconstruction",
+      "url": "https://www.tiktok.com/@odmconstruction/video/7718209017641848077",
+      "legenda": "2026 vs. 2027",
+      "metrica": "3692 gostos (30 dez)",
+      "data": "12 dez 2026"
+     }
+    ],
+    "fontes": [
+     {
+      "nome": "TikTok, @odmconstruction, 12 dez 2026",
+      "url": "https://www.tiktok.com/@odmconstruction/video/7718209017641848077"
+     },
+     {
+      "nome": "TikTok, pesquisa «casa 2026 vs 2027»",
+      "url": "https://www.tiktok.com/search/video?q=casa%202026%20vs%202027"
+     }
+    ]
    }
   ],
   "ganchosVisuais": [
@@ -2994,6 +3134,16 @@
     "origem": "Vídeos «12 passas, 12 desejos» no TikTok (pesquisa de 29 dez 2026).",
     "exemplo": {
      "url": "https://www.tiktok.com/@memorias.portuguesas/video/7723732970334424359",
+     "label": "TikTok"
+    }
+   },
+   {
+    "nome": "Etiqueta de ano por cima de cada pessoa",
+    "como": "Duas pessoas lado a lado, com «2026» e «2027» escritos por cima na edição; cada uma responde à mesma situação à sua maneira.",
+    "adaptar": "O que se fazia antes e o que se recomenda agora para vender ou comprar casa.",
+    "origem": "Vídeos «2026 vs 2027» de design de interiores no TikTok (pesquisa de 30 dez 2026).",
+    "exemplo": {
+     "url": "https://www.tiktok.com/@odmconstruction/video/7718209017641848077",
      "label": "TikTok"
     }
    }
